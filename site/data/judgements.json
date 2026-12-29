@@ -1,0 +1,5 @@
+{
+  "fa99a21461": { "right": true, "why": "The change deliberately removed handling that an earlier fix had added. The author meant it, so they would add an allow line." },
+  "30294b48c3": { "right": false, "why": "A library upgrade renamed a type. The code went back to how it looked before the fix, but the fix's purpose was not lost." },
+  "b8dc4d7dc9": { "right": false, "why": "The fix moved into a new helper function and was shortened on the way, so Mendhold did not recognise it." }
+}

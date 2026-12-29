@@ -1,0 +1,806 @@
+{
+ "repo": "gin-gonic/gin",
+ "asked": 100,
+ "changes": [
+  {
+   "sha": "83c3daf634",
+   "date": "2026-12-27",
+   "subject": "fix(render): keep the DataFromReader headers map read-only (fixes #4899) (#4905)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f8b21b878c",
+   "date": "2026-12-27",
+   "subject": "fix(binding): avoid panic when validating nil pointers (#4888)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4886642619",
+   "date": "2026-12-27",
+   "subject": "fix(gin): root the trailing-slash redirect after X-Forwarded-Prefix is sanitized (#4923)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "97b7759887",
+   "date": "2026-12-27",
+   "subject": "fix(auth): reject colon in BasicAuth username to prevent credential collision (#5053)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c9eae4dc40",
+   "date": "2026-12-27",
+   "subject": "chore(deps): bump go.mongodb.org/mongo-driver/v2 to v2.11.0 (#5056)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "27797b1555",
+   "date": "2026-12-26",
+   "subject": "test(tree): add multi-byte wildcard parameter tests (#4696)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "403b7c41c3",
+   "date": "2026-12-26",
+   "subject": "test(utils): cover EncodeToken error path in H.MarshalXML (#4739)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6e41110930",
+   "date": "2026-12-26",
+   "subject": "docs(test): document status code flushing behavior in CreateTestContext (#4801)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cde788c137",
+   "date": "2026-12-26",
+   "subject": "docs(recovery): clarify RecoveryWithWriter only uses the first RecoveryFunc (#4610)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e5e393a89c",
+   "date": "2026-12-26",
+   "subject": "docs: drop unnecessary braces in grouping routes example (#4857)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7460a33e5b",
+   "date": "2026-12-26",
+   "subject": "chore(deps): bump github.com/mattn/go-isatty from 0.0.20 to 0.0.24 (#5028)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c88cfc6321",
+   "date": "2026-12-26",
+   "subject": "fix(binding): guard against nil request and body in body binders (#5025)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ff07c561cb",
+   "date": "2026-12-26",
+   "subject": "fix(context): apply SetSameSite to cookies without SameSite in SetCookieData (#5032)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cd8bc830c1",
+   "date": "2026-12-26",
+   "subject": "fix(binding): leave file fields unset for a file part with an empty filename (#5017)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9bc6427b1f",
+   "date": "2026-12-26",
+   "subject": "fix(router): return 404 for directories with OnlyFilesFS values (#5030)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e8929ce165",
+   "date": "2026-12-26",
+   "subject": "fix(binding): report the real type in the plain binding error (#5023)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "04a1c26cc5",
+   "date": "2026-12-26",
+   "subject": "docs: document and finalize Gin v1.13.0 release (#5034)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "23562e80d4",
+   "date": "2026-12-26",
+   "subject": "fix(binding): read urlencoded body of QUERY requests (#4997)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "294e5adb36",
+   "date": "2026-12-26",
+   "subject": "fix(context): trust forwarded scheme headers only from trusted proxies (#5024)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6d7c947802",
+   "date": "2026-12-26",
+   "subject": "fix(binding): stop infinite recursion on self-referencing structs (#4916)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7fe565b4ab",
+   "date": "2026-12-26",
+   "subject": "fix(mode): select test mode automatically under go test (#5033)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "66ab5aaabc",
+   "date": "2026-12-26",
+   "subject": "fix(render): correctly escape non-BMP Unicode in AsciiJSON (#4693)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4e5ed1830a",
+   "date": "2026-12-26",
+   "subject": "fix(gin): trust the host for IPv4-mapped trusted proxy addresses (#5000)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a798373ac8",
+   "date": "2026-12-26",
+   "subject": "fix(context): encode spaces as %20 in FileAttachment filename* (#4951)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9d45d27114",
+   "date": "2026-12-26",
+   "subject": "fix(binding): skip empty value slices when binding to a string map (#4984)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8312354643",
+   "date": "2026-12-26",
+   "subject": "fix(engine): apply ReadHeaderTimeout in RunUnix (#4950)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e27261eb9b",
+   "date": "2026-12-26",
+   "subject": "fix(context): handle nil request body in ShouldBindBodyWith (#4841)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2c62da15d1",
+   "date": "2026-12-26",
+   "subject": "fix(context): copy SameSite mode in Copy() (#4961)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "21aa83ff44",
+   "date": "2026-12-26",
+   "subject": "fix(binding): apply collection defaults to pointer fields (#4837)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "78e23777fe",
+   "date": "2026-12-25",
+   "subject": "docs: add the validator_novalidatefn build tag (#5021)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5474b3a81e",
+   "date": "2026-12-25",
+   "subject": "test: skip TestFileDescriptor on Windows (#4953)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9b77302c0a",
+   "date": "2026-12-25",
+   "subject": "test: restore package-level debug globals after each test (#4970)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fe01438fb5",
+   "date": "2026-12-25",
+   "subject": "docs(context): clarify path parameter examples (#4954)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d7f389d9d7",
+   "date": "2026-12-25",
+   "subject": "docs: fix broken link to assets-in-binary example (#4757)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "18a20742b9",
+   "date": "2026-12-25",
+   "subject": "docs: fix JSONP example output (#4966)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "45dfce7326",
+   "date": "2026-12-25",
+   "subject": "docs: fix ShouldBindBodyWith example using binding.Form (#4766)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a993762616",
+   "date": "2026-12-25",
+   "subject": "docs: fix \"detail information\" wording in doc.md (#4846)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6619c40c4f",
+   "date": "2026-12-25",
+   "subject": "test: add zero boundary assertions to TestSafeInt8 and TestSafeUint16 (#4810)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "23192bc6ea",
+   "date": "2026-12-25",
+   "subject": "test(binding): check bad bodies with the binding under test (#4874)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "45d5a57889",
+   "date": "2026-12-25",
+   "subject": "docs: add missing comments to exported Handler, MapFormWithTag and ContextRequestKey (#4955)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f8032c6ea8",
+   "date": "2026-12-25",
+   "subject": "ci(test): make race jobs run the tests (#5022)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "69f6a43952",
+   "date": "2026-12-24",
+   "subject": "refactor: adopt modern Go 1.26 idioms (#5015)",
+   "undone": 0,
+   "noted": 4,
+   "fixes": []
+  },
+  {
+   "sha": "dd330f4d35",
+   "date": "2026-12-24",
+   "subject": "docs(context): show how to bind custom dates from query parameters and JSON (#5014)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b50dc9bcd2",
+   "date": "2026-12-24",
+   "subject": "perf(logger): build default log line without fmt.Sprintf (#4925)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "75ac4e9518",
+   "date": "2026-12-24",
+   "subject": "docs(test): show how to set up a request for redirects with CreateTestContext (#5008)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1c52130253",
+   "date": "2026-12-24",
+   "subject": "docs(context): illustrate how Next controls middleware execution order (#5013)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "13b886109a",
+   "date": "2026-12-24",
+   "subject": "fix(binding): validate struct tags in BSON binding (#4985)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fb80bbdcf8",
+   "date": "2026-12-19",
+   "subject": "build(deps): upgrade golang.org/x/net to v0.64.0 (#4980)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c46982bef4",
+   "date": "2026-12-14",
+   "subject": "docs: fix article in Error type godoc (#4938)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "06a734e495",
+   "date": "2026-12-14",
+   "subject": "docs: remove Go Report Card badge from README (#4976)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "be25bc22a6",
+   "date": "2026-12-13",
+   "subject": "perf(logger): use io.WriteString for log output (#4652)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ef44f50a32",
+   "date": "2026-12-13",
+   "subject": "build(deps): upgrade golang.org/x/net to v0.62.0 (#4972)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3d62405c35",
+   "date": "2026-12-13",
+   "subject": "chore(lint): tighten golangci-lint rules and fix findings (#4971)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "eb4d4b52e5",
+   "date": "2026-11-28",
+   "subject": "build(deps): upgrade golang.org/x/net to v0.60.0 (#4881)",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "0f09c3a9b4",
+   "date": "2026-10-10",
+   "subject": "docs: include HTTP QUERY method in RouterGroup.Any (#4879)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ea9fab99e0",
+   "date": "2026-10-10",
+   "subject": "fix(tree): grow skippedNodes when pooled capacity is stale (#4852)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e8f24969d5",
+   "date": "2026-10-10",
+   "subject": "feat(routergroup): include HTTP QUERY method in Any (#4878)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "43fe48e8a0",
+   "date": "2026-09-29",
+   "subject": "docs: fix SecureJSON default prefix and default-binding example output (#4861)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1bd0ecf2d3",
+   "date": "2026-09-25",
+   "subject": "fix(context): load Keys under the mutex in Copy (#4854)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3b08cd7235",
+   "date": "2026-09-19",
+   "subject": "fix: reset skipped-nodes stack on getValue entry to prevent slice overflow panic [#4818] (#4819)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d8f2d588d7",
+   "date": "2026-09-19",
+   "subject": "fix(engine): add default ReadHeaderTimeout to http.Server in Run methods (#4800)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8ad9f9cbea",
+   "date": "2026-09-19",
+   "subject": "docs: fix the graceful shutdown example (#4809)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b1f77cf536",
+   "date": "2026-09-19",
+   "subject": "feat(gin): add support for the HTTP QUERY method (RFC 10008) (#4806)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "05b14df992",
+   "date": "2026-09-19",
+   "subject": "chore(deps): bump github.com/stretchr/testify to v1.12.1 (#4822)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e318c6add8",
+   "date": "2026-09-19",
+   "subject": "docs: align function comments with names (#4814)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3329b63aa7",
+   "date": "2026-09-19",
+   "subject": "ci(codecov): fix stale comparison base and invalid config (#4823)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5c6a15f8f9",
+   "date": "2026-09-16",
+   "subject": "fix(context): handle missing HTML renderer (#4805)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "bc141b4dbf",
+   "date": "2026-09-16",
+   "subject": "fix(deps)!: patch x/crypto vulnerabilities (#4832)",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "b52df1fe77",
+   "date": "2026-09-16",
+   "subject": "docs: document panic conditions in Handle, StaticFS, and Bind (#4797)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2a1a14ff37",
+   "date": "2026-09-16",
+   "subject": "feat(router): add QUERY method shortcut for RFC 10008 (#4830)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "dcaa4296d1",
+   "date": "2026-08-15",
+   "subject": "docs(path): fix malformed comment in cleanPath (#4723)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8dd20118ba",
+   "date": "2026-08-15",
+   "subject": "fix(deps): bump golang.org/x/net and golang.org/x/text to patched versions (#4807)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "00cfe5aac2",
+   "date": "2026-08-15",
+   "subject": "chore(deps): bump the actions group across 1 directory with 4 updates (#4787)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "34dac209ff",
+   "date": "2026-06-27",
+   "subject": "docs: fix `BindXML` comment referencing nonexistent `binding.BindXML` (#4717)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "03f3e420a3",
+   "date": "2026-06-23",
+   "subject": "update validator library to version 10.30.3 (#4707)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d9307dbcbb",
+   "date": "2026-06-22",
+   "subject": "fix(context): skip chmod on pre-existing dirs in SaveUploadedFile (#4702)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "da1e108614",
+   "date": "2026-06-22",
+   "subject": "test(context): use t.TempDir() for SaveUploadedFile permission test on WSL (#4709)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "074b669a95",
+   "date": "2026-06-22",
+   "subject": "test(response_writer): add tests for Flush() with and without http.Flusher (#4699)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4a3eb31fb1",
+   "date": "2026-06-22",
+   "subject": "fix(recovery): record recovered panics in c.Errors (#4698)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "293ad7edeb",
+   "date": "2026-06-22",
+   "subject": "fix(context): Copy() copies Errors and Accepted fields (#4695)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2e4d4f3896",
+   "date": "2026-06-22",
+   "subject": "chore(deps): bump github.com/quic-go/quic-go to v0.60.0 (#4713)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d75fcd4c9a",
+   "date": "2026-06-02",
+   "subject": "fix(response): panic on Hijack/CloseNotify when wrapper unsupported (#4645)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8d0468f728",
+   "date": "2026-06-02",
+   "subject": "chore(deps): bump golang.org/x/net to v0.55.0 (#4678)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "88c4263538",
+   "date": "2026-06-02",
+   "subject": "docs(context): align inline comments in GetPostForm example (#4675)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "96ece6a141",
+   "date": "2026-06-02",
+   "subject": "feat(context): add Scheme() with proper reverse proxy support (#4655)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c79f5d466e",
+   "date": "2026-06-02",
+   "subject": "refactor: optimize error message concatenation in default_validator (#4685)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5f4f964325",
+   "date": "2026-05-09",
+   "subject": "chore(deps): bump the actions group across 1 directory with 2 updates (#4640)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d3ffc99852",
+   "date": "2026-03-16",
+   "subject": "test(engine): add regression tests for HandleContext with NoRoute (#4571)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ecd26c8835",
+   "date": "2026-03-15",
+   "subject": "docs(readme): update benchmark results with latest data (#4583)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a749e4d33c",
+   "date": "2026-03-15",
+   "subject": "docs: replace AUTHORS.md with link to GitHub contributors page (#4582)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "65d1c470ec",
+   "date": "2026-03-15",
+   "subject": "docs(benchmarks): update benchmark report with Gin v1.12.0 results (#4581)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6d880724cc",
+   "date": "2026-03-13",
+   "subject": "refactor(test): use the built-in max/min to simplify the code (#4576)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "48667a2dd1",
+   "date": "2026-03-13",
+   "subject": "chore(deps): upgrade Go dependencies and CI action versions (#4580)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d4672219fc",
+   "date": "2026-03-13",
+   "subject": "docs: reorganize doc.md TOC into thematic groups (#4579)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3e44fdc4d1",
+   "date": "2026-03-04",
+   "subject": "chore(deps): bump aquasecurity/trivy-action in the actions group (#4557)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cb2b764cc8",
+   "date": "2026-02-28",
+   "subject": "test(make): modify test folder and test command in Makefile (#4465)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a39670fb7b",
+   "date": "2026-02-28",
+   "subject": "docs(license): update license period (#4130)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "052d1a79aa",
+   "date": "2026-02-28",
+   "subject": "feat(render): add PDF renderer and tests (#4491)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ff00c01e67",
+   "date": "2026-02-28",
+   "subject": "docs: revise and expand Gin 1.12.0 release announcement (#4554)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "73726dc606",
+   "date": "2026-02-28",
+   "subject": "docs: update documentation to reflect Go version changes (#4552)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  }
+ ]
+}

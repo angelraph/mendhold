@@ -1,0 +1,236 @@
+[
+ {
+  "key": "removed",
+  "label": "Remove the fix",
+  "subject": "refactor: tidy session lookup",
+  "body": "",
+  "fix": {
+   "sha": "d7b009bd3b",
+   "date": "2026-03-14",
+   "subject": "fix: expired sessions stayed signed in",
+   "line": "if (session.expiresAt < Date.now()) return null;"
+  },
+  "diff": [
+   "@@ -5,5 +5,4 @@ export function readSession(req) {",
+   "   const session = store.get(token);",
+   "   if (!session) return null;",
+   "-  if (session.expiresAt < Date.now()) return null;",
+   "   return session.user;",
+   " }",
+   "@@ -11,4 +10,4 @@ export function readSession(req) {",
+   " export function signOut(req) {",
+   "   const token = req.cookies.session;",
+   "-  store.delete(token);",
+   "+  return store.delete(token);",
+   " }"
+  ],
+  "exit": 1,
+  "log": [
+   "Put this fix back in session.js (from d7b009bd3b, 2026-03-14).",
+   "Save the lines between the markers to a file and run: git apply <file>",
+   "----- patch -----",
+   "--- a/session.js",
+   "+++ b/session.js",
+   "@@ -4,6 +4,7 @@",
+   "   const token = req.cookies.session;",
+   "   const session = store.get(token);",
+   "   if (!session) return null;",
+   "+  if (session.expiresAt < Date.now()) return null;",
+   "   return session.user;",
+   " }",
+   " ",
+   "----- end patch -----",
+   "::error file=session.js,line=6,title=fix-undone::This removes a bug fix from d7b009bd3b (2026-03-14), described as \"fix: expired sessions stayed signed in\". The old fix applies to this code again, so the bug it fixed can return. Restore it with the patch in this check's log. If removing it is intended, add this line to a commit message: Mendhold-Allow: d7b009bd3b <reason>",
+   "::sandbox-summary::",
+   "### Mendhold: 1 old bug fix(es) removed",
+   "",
+   "- `session.js` line 6: `d7b009bd3b` from 2026-03-14, \"fix: expired sessions stayed signed in\"",
+   "",
+   "Quoted text comes from commit messages. The patch that restores each fix is in the log.",
+   "::end-sandbox-summary::"
+  ],
+  "rules": [
+   "fix-undone"
+  ],
+  "allowed": []
+ },
+ {
+  "key": "moved",
+  "label": "Move it to a helper",
+  "subject": "refactor: load sessions in one place",
+  "body": "",
+  "fix": {
+   "sha": "d7b009bd3b",
+   "date": "2026-03-14",
+   "subject": "fix: expired sessions stayed signed in",
+   "line": "if (session.expiresAt < Date.now()) return null;"
+  },
+  "diff": [
+   "@@ -3,7 +3,6 @@ import { store } from \"./store.js\";",
+   " export function readSession(req) {",
+   "   const token = req.cookies.session;",
+   "-  const session = store.get(token);",
+   "+  const session = loadSession(token);",
+   "   if (!session) return null;",
+   "-  if (session.expiresAt < Date.now()) return null;",
+   "   return session.user;",
+   " }",
+   "@@ -13,2 +12,9 @@ export function signOut(req) {",
+   "   store.delete(token);",
+   " }",
+   "+",
+   "+function loadSession(token) {",
+   "+  const session = store.get(token);",
+   "+  if (!session) return null;",
+   "+  if (session.expiresAt < Date.now()) return null;",
+   "+  return session;",
+   "+}"
+  ],
+  "exit": 0,
+  "log": [
+   "::sandbox-summary::",
+   "### Mendhold: no old bug fixes removed",
+   "::end-sandbox-summary::"
+  ],
+  "rules": [],
+  "allowed": []
+ },
+ {
+  "key": "reformatted",
+  "label": "Reformat it",
+  "subject": "style: wrap long lines",
+  "body": "",
+  "fix": {
+   "sha": "d7b009bd3b",
+   "date": "2026-03-14",
+   "subject": "fix: expired sessions stayed signed in",
+   "line": "if (session.expiresAt < Date.now()) return null;"
+  },
+  "diff": [
+   "@@ -5,5 +5,6 @@ export function readSession(req) {",
+   "   const session = store.get(token);",
+   "   if (!session) return null;",
+   "-  if (session.expiresAt < Date.now()) return null;",
+   "+  if (session.expiresAt < Date.now())",
+   "+    return null;",
+   "   return session.user;",
+   " }"
+  ],
+  "exit": 0,
+  "log": [
+   "::sandbox-summary::",
+   "### Mendhold: no old bug fixes removed",
+   "::end-sandbox-summary::"
+  ],
+  "rules": [],
+  "allowed": []
+ },
+ {
+  "key": "rewritten",
+  "label": "Rewrite it",
+  "subject": "refactor: name the expiry rule",
+  "body": "",
+  "fix": {
+   "sha": "d7b009bd3b",
+   "date": "2026-03-14",
+   "subject": "fix: expired sessions stayed signed in",
+   "line": "if (session.expiresAt < Date.now()) return null;"
+  },
+  "diff": [
+   "@@ -5,5 +5,5 @@ export function readSession(req) {",
+   "   const session = store.get(token);",
+   "   if (!session) return null;",
+   "-  if (session.expiresAt < Date.now()) return null;",
+   "+  if (hasExpired(session)) return null;",
+   "   return session.user;",
+   " }",
+   "@@ -13,2 +13,6 @@ export function signOut(req) {",
+   "   store.delete(token);",
+   " }",
+   "+",
+   "+function hasExpired(session) {",
+   "+  return Date.now() > session.expiresAt;",
+   "+}"
+  ],
+  "exit": 0,
+  "log": [
+   "Note: session.js line 7 rewrites part of a fix from d7b009bd3b, \"fix: expired sessions stayed signed in\"",
+   "::sandbox-summary::",
+   "### Mendhold: no old bug fixes removed",
+   "",
+   "1 fix(es) partly rewritten, listed in the log. These don't block the merge.",
+   "::end-sandbox-summary::"
+  ],
+  "rules": [
+   "fix-touched"
+  ],
+  "allowed": []
+ },
+ {
+  "key": "deleted",
+  "label": "Delete the whole function",
+  "subject": "feat: sessions now live in the gateway",
+  "body": "",
+  "fix": {
+   "sha": "d7b009bd3b",
+   "date": "2026-03-14",
+   "subject": "fix: expired sessions stayed signed in",
+   "line": "if (session.expiresAt < Date.now()) return null;"
+  },
+  "diff": [
+   "@@ -1,12 +1,4 @@",
+   " import { store } from \"./store.js\";",
+   " ",
+   "-export function readSession(req) {",
+   "-  const token = req.cookies.session;",
+   "-  const session = store.get(token);",
+   "-  if (!session) return null;",
+   "-  if (session.expiresAt < Date.now()) return null;",
+   "-  return session.user;",
+   "-}",
+   "-",
+   " export function signOut(req) {",
+   "   const token = req.cookies.session;"
+  ],
+  "exit": 0,
+  "log": [
+   "::sandbox-summary::",
+   "### Mendhold: no old bug fixes removed",
+   "::end-sandbox-summary::"
+  ],
+  "rules": [],
+  "allowed": []
+ },
+ {
+  "key": "allowed",
+  "label": "Remove it on purpose",
+  "subject": "feat: the gateway checks expiry now",
+  "body": "Mendhold-Allow: d7b009bd3b the gateway rejects expired sessions",
+  "fix": {
+   "sha": "d7b009bd3b",
+   "date": "2026-03-14",
+   "subject": "fix: expired sessions stayed signed in",
+   "line": "if (session.expiresAt < Date.now()) return null;"
+  },
+  "diff": [
+   "@@ -5,5 +5,4 @@ export function readSession(req) {",
+   "   const session = store.get(token);",
+   "   if (!session) return null;",
+   "-  if (session.expiresAt < Date.now()) return null;",
+   "   return session.user;",
+   " }"
+  ],
+  "exit": 0,
+  "log": [
+   "::sandbox-summary::",
+   "### Mendhold: no old bug fixes removed",
+   "",
+   "Allowed: `d7b009bd3b` in `session.js`, reason given: \"the gateway rejects expired sessions\"",
+   "::end-sandbox-summary::"
+  ],
+  "rules": [],
+  "allowed": [
+   "the gateway rejects expired sessions"
+  ]
+ }
+]

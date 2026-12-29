@@ -1,0 +1,10 @@
+<!doctype html><!-- Source of og.png, the picture shown when the site is shared. -->
+<style>body{margin:0;width:1200px;height:630px;overflow:hidden;background:#1d2c66;color:#fff;font-family:"Hanken Grotesk",Arial;position:relative}
+@font-face{font-family:"Hanken Grotesk";src:url(../node_modules/@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2);font-weight:100 900}
+canvas{position:absolute;right:0;top:0}h1{position:absolute;left:64px;top:150px;margin:0;font-size:84px;line-height:1.02;font-weight:500;letter-spacing:-.03em;width:540px}
+p{position:absolute;left:64px;bottom:56px;margin:0;font-size:30px;font-weight:600}</style>
+<canvas width="560" height="630"></canvas><h1>Keeps old bug fixes fixed</h1><p>Mendhold</p>
+<script>const x=document.querySelector("canvas").getContext("2d"),G=40,C=[1,0,0,1,0,1,1,0,1,0,0,1,1,0,1],R=[0,1,1,0,1,0,0,1,0,1,1,0,1,0,1,1,0];
+x.fillStyle="#2a3c86";for(let r=0;r<16;r++){let on=0;for(let k=0;k<=r;k++)on^=R[k]^1;for(let c=0;c<14;c++){on^=(r&1)===C[c]?1:0;if(on)x.fillRect(c*G,r*G,G,G)}}
+x.lineCap="round";x.lineWidth=5;const s=(a,b,c,d,h)=>{x.strokeStyle=h?"#ff6a55":"#e6ebff";x.beginPath();x.moveTo(a,b);x.lineTo(c,d);x.stroke()};
+for(let c=0;c<15;c++)for(let k=C[c];k<16;k+=2)c===7&&k>8||s(c*G,k*G+5,c*G,k*G+G-5,c===7);for(let r=0;r<17;r++)for(let k=R[r];k<14;k+=2)s(k*G+5,r*G,k*G+G-5,r*G)</script>

@@ -1,0 +1,806 @@
+{
+ "repo": "pallets/flask",
+ "asked": 100,
+ "changes": [
+  {
+   "sha": "49943b5a94",
+   "date": "2026-10-30",
+   "subject": "add `versionchanged` for ctx signature change (#6176)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d04a0c15a8",
+   "date": "2026-10-30",
+   "subject": "fix example typo",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f2ef7a553e",
+   "date": "2026-10-30",
+   "subject": "werkzeug 3.2 compat",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d086db856b",
+   "date": "2026-10-07",
+   "subject": "fix typing",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "329c32b916",
+   "date": "2026-10-07",
+   "subject": "fix dev",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "41cb747cd5",
+   "date": "2026-10-07",
+   "subject": "fix link",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "728c5e440a",
+   "date": "2026-10-07",
+   "subject": "drop support for Python 3.10 (#6168)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d73fa1cdcb",
+   "date": "2026-09-08",
+   "subject": "fix docs ref",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d318b68347",
+   "date": "2026-08-16",
+   "subject": "explain seek",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2a8a38b051",
+   "date": "2026-08-11",
+   "subject": "support query in methodview",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d8eaaba824",
+   "date": "2026-08-11",
+   "subject": "add `app.query` route decorator (#6133)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3596b1ab61",
+   "date": "2026-08-11",
+   "subject": "add entry",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "05e9c6bd63",
+   "date": "2026-08-11",
+   "subject": "Fix `.partition(\":\")` usage on potential IPv6 addresses (#6096)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "514fc6b3e8",
+   "date": "2026-08-11",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8b4fd5d186",
+   "date": "2026-08-10",
+   "subject": "use header properties",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6a2f545bfd",
+   "date": "2026-07-30",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "36e4a824f3",
+   "date": "2026-05-31",
+   "subject": "Any for  CertParamType type",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "954f5684e4",
+   "date": "2026-05-18",
+   "subject": "update dev dependencies",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9fcd34c9f3",
+   "date": "2026-05-13",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7374c85dde",
+   "date": "2026-05-02",
+   "subject": "remove leftover setuptools",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "dcbede0cb0",
+   "date": "2026-05-01",
+   "subject": "autoescape selection uses case-insensitive comparison (#6013)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "06ea505ce2",
+   "date": "2026-05-01",
+   "subject": "separate copy per call",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2ac89889f4",
+   "date": "2026-04-08",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "258d68b6ff",
+   "date": "2026-04-05",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e4e4bf6543",
+   "date": "2026-04-05",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7ef2946fb5",
+   "date": "2026-03-24",
+   "subject": "remove unicode host test (#5962)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4cae5d8e41",
+   "date": "2026-03-08",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3a9d54f3da",
+   "date": "2026-03-04",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c34d6e81fd",
+   "date": "2026-02-19",
+   "subject": "all teardown callbacks are called despite errors (#5928)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7b0088693e",
+   "date": "2026-02-19",
+   "subject": "fix typing",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a411a2434b",
+   "date": "2026-02-19",
+   "subject": "add back opening session on context push",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "daca74d93a",
+   "date": "2026-02-18",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d98eb69a35",
+   "date": "2026-02-12",
+   "subject": "revert cli test change",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "12e95c93b4",
+   "date": "2026-02-12",
+   "subject": "fix provide_automatic_options override (#5917)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d3b78fd18a",
+   "date": "2026-02-06",
+   "subject": "Merge remote-tracking branch 'origin/stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "663198d7b4",
+   "date": "2026-02-03",
+   "subject": "update dev dependencies",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "976459f7cb",
+   "date": "2026-02-03",
+   "subject": "fix editable werkzeug",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5e621a2801",
+   "date": "2026-02-03",
+   "subject": "update domain matching tests for Werkzeug 3.2",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "798e006f43",
+   "date": "2026-01-25",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "23df07d799",
+   "date": "2026-01-24",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4b8bde97d4",
+   "date": "2026-01-24",
+   "subject": "deprecate `should_ignore_error` (#5899)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0292047b22",
+   "date": "2026-01-24",
+   "subject": "remove unused ruff check rule",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9b74a90dd3",
+   "date": "2026-01-24",
+   "subject": "fix codespell findings",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5880befcd2",
+   "date": "2026-01-24",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "809d5a8869",
+   "date": "2026-01-24",
+   "subject": "redirect defaults to 303 (#5898)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "eb58d862cc",
+   "date": "2026-01-24",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2579ce9f18",
+   "date": "2025-11-17",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "218880c7fd",
+   "date": "2025-11-17",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "96a01e420b",
+   "date": "2025-11-17",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "70d04b5a26",
+   "date": "2025-11-17",
+   "subject": "pass context through dispatch methods (#5818)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "88a65bb374",
+   "date": "2025-10-14",
+   "subject": "Docs typo/markup fixes (#5829)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "adf363679d",
+   "date": "2025-09-19",
+   "subject": "merge app and request context (#5812)",
+   "undone": 0,
+   "noted": 3,
+   "fixes": []
+  },
+  {
+   "sha": "330123258e",
+   "date": "2025-08-19",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "ed1c9e953e",
+   "date": "2025-08-19",
+   "subject": "support call template_filter without parens (#5736)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "85c5d93cbd",
+   "date": "2025-06-12",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "284273e3c5",
+   "date": "2025-06-10",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d6009c0aeb",
+   "date": "2025-06-09",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "211cce038a",
+   "date": "2025-06-09",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e974128863",
+   "date": "2025-06-08",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a5f9742398",
+   "date": "2025-05-13",
+   "subject": "drop end of life python versions (#5731)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e7e5380776",
+   "date": "2025-05-13",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "bc143499cf",
+   "date": "2025-05-11",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "11c45eeba3",
+   "date": "2025-05-11",
+   "subject": "update dev dependencies",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b78b5a210b",
+   "date": "2025-03-30",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f61172b8dd",
+   "date": "2025-01-05",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "60a11a730e",
+   "date": "2025-01-05",
+   "subject": "use global contributing guide",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6b361ce06b",
+   "date": "2025-01-05",
+   "subject": "markdown formatting",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6b054f8f38",
+   "date": "2024-11-23",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d5b7a05ab2",
+   "date": "2024-11-23",
+   "subject": "remove previously deprecated code (#5648)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4fec712f32",
+   "date": "2024-11-23",
+   "subject": "start version 3.2.0",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "bc098406af",
+   "date": "2024-11-13",
+   "subject": "release version 3.1.0 (#5640)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "70602a196a",
+   "date": "2024-11-13",
+   "subject": "remove test pypi",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6748a09341",
+   "date": "2024-11-13",
+   "subject": "update dev dependencies",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "22c48a738b",
+   "date": "2024-11-13",
+   "subject": "Merge remote-tracking branch 'origin/stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2eab96a32a",
+   "date": "2024-11-13",
+   "subject": "use generic bases for session (#5638)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7b21d43d4c",
+   "date": "2024-11-12",
+   "subject": "configure and check `request.trusted_hosts` (#5637)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "10bdf61a0f",
+   "date": "2024-11-12",
+   "subject": "setting `SERVER_NAME` does not restrict routing for both `subdomain_matching` and `host_matching` (#5634)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "07c7d5730a",
+   "date": "2024-11-08",
+   "subject": "update min blinker version (#5633)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a20bcff8dc",
+   "date": "2024-11-08",
+   "subject": "enable secret key rotation (#5632)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7522c4bcdb",
+   "date": "2024-11-07",
+   "subject": "update env file precedence (#5630)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ce08bc704e",
+   "date": "2024-11-01",
+   "subject": "add SESSION_COOKIE_PARTITIONED config (#5499)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6f2014d353",
+   "date": "2024-11-01",
+   "subject": "add config and docs for limits (#5626)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "62c56e08c4",
+   "date": "2024-10-31",
+   "subject": "update minimum dependencies (#5624)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "99ce7ed0e4",
+   "date": "2024-10-31",
+   "subject": "drop support for Python 3.8 (#5623)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e8b91cd38a",
+   "date": "2024-10-24",
+   "subject": "fix pyright type errors (#5620)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "5e8cb74018",
+   "date": "2024-10-24",
+   "subject": "update test workflow trigger",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2778b7c23f",
+   "date": "2024-10-24",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9b5549313e",
+   "date": "2024-10-23",
+   "subject": "Merge branch '3.0.x'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "dffe303482",
+   "date": "2024-10-18",
+   "subject": "fix mypy findings",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c5a5576522",
+   "date": "2024-10-18",
+   "subject": "update CHANGES.rst",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "bca18041b0",
+   "date": "2024-10-18",
+   "subject": "Merge branch '3.0.x'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2fec0b206c",
+   "date": "2024-09-01",
+   "subject": "set up pre-commit lite workflow",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "111e5bd312",
+   "date": "2024-09-01",
+   "subject": "set up pre-commit lite workflow",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "db49548d71",
+   "date": "2024-09-01",
+   "subject": "set up pre-commit lite workflow",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f93dd6e826",
+   "date": "2024-08-23",
+   "subject": "remove pre-commit.ci update",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7e53070307",
+   "date": "2024-08-23",
+   "subject": "Merge branch '3.0.x'",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "eeb5f95a0f",
+   "date": "2024-08-23",
+   "subject": "Merge branch '3.0.x'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4e6384da32",
+   "date": "2024-08-23",
+   "subject": "Merge branch '3.0.x'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8a6cdf1e2a",
+   "date": "2024-08-06",
+   "subject": "[pre-commit.ci] pre-commit autoupdate (#5541)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a791997041",
+   "date": "2024-08-03",
+   "subject": "Bump the github-actions group with 3 updates (#5539)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  }
+ ]
+}

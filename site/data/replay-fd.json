@@ -1,0 +1,806 @@
+{
+ "repo": "sharkdp/fd",
+ "asked": 100,
+ "changes": [
+  {
+   "sha": "5affead914",
+   "date": "2026-12-29",
+   "subject": "Use Path components for piped path separator output",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "e3886d571f",
+   "date": "2026-12-29",
+   "subject": "docs: add changelog entry for #2271",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "14aa8d6e3f",
+   "date": "2026-12-29",
+   "subject": "fix: preserve raw bytes with --path-separator on pipes",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "d5e53849ce",
+   "date": "2026-12-12",
+   "subject": "build(deps): bump softprops/action-gh-release from 3.0.4 to 3.0.5",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5c8c805082",
+   "date": "2026-12-09",
+   "subject": "docs: note new terminal after Windows package install",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "33051e0320",
+   "date": "2026-12-09",
+   "subject": "docs: update Scoop link to HTTPS",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f16b1d7c8c",
+   "date": "2026-12-09",
+   "subject": "Merge pull request #2229 from Tegrask/docs/722-windows-exec-placeholders",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "10f33263de",
+   "date": "2026-12-06",
+   "subject": "Merge pull request #2221 from tmccombs/remove-unnecessary-workaround",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "14ae93a16c",
+   "date": "2026-12-05",
+   "subject": "Merge pull request #2247 from sharkdp/dependabot/cargo/test-case-3.4.1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e9c8159979",
+   "date": "2026-12-05",
+   "subject": "Merge pull request #2250 from sharkdp/dependabot/cargo/ctrlc-3.5.3",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e6d20995b0",
+   "date": "2026-12-04",
+   "subject": "Merge pull request #2249 from sharkdp/dependabot/cargo/anyhow-1.0.105",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "84821c4fb5",
+   "date": "2026-12-03",
+   "subject": "Merge pull request #2244 from Aadithya-kl/fix/issue-2235-size-filter-file-type",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c7b1b2ea36",
+   "date": "2026-12-01",
+   "subject": "Merge pull request #2245 from sharkdp/dependabot/github_actions/msys2/setup-msys2-2.34.0",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5ecf759a7c",
+   "date": "2026-12-01",
+   "subject": "Merge pull request #2246 from pei711/fix/exec-noext-dash-path-2236",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "240f5f872a",
+   "date": "2026-12-01",
+   "subject": "Merge pull request #2251 from sharkdp/dependabot/cargo/clap_complete-4.6.12",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "da7064fdb2",
+   "date": "2026-12-01",
+   "subject": "Merge pull request #2248 from sharkdp/dependabot/cargo/jiff-1.0.3",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c74413f501",
+   "date": "2026-11-27",
+   "subject": "Merge pull request #2243 from r00tkrnl/fix-dash-prefix-in-placeholders",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e794378b98",
+   "date": "2026-11-27",
+   "subject": "Merge pull request #2105 from nikolauspschuetz/fix-sanitize-line-separators",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2e8648f10f",
+   "date": "2026-11-24",
+   "subject": "Merge pull request #2241 from Dani-Google/patch-1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "610a2af366",
+   "date": "2026-11-24",
+   "subject": "Merge pull request #2240 from tmccombs/jiff-update",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b6bcfa249f",
+   "date": "2026-11-24",
+   "subject": "Merge pull request #2224 from DawnofGenX/fix/validate-threads-2078",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f8d4e0e7de",
+   "date": "2026-11-21",
+   "subject": "Merge pull request #2223 from sharkdp/dependabot/github_actions/softprops/action-gh-release-3.0.4",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b80cd53e65",
+   "date": "2026-11-18",
+   "subject": "Merge pull request #2100 from jaideeppyne/fix/type-modifier-union",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6cf330283c",
+   "date": "2026-11-13",
+   "subject": "Merge pull request #2124 from pederbe/learn/2113-strip-prefix-search-paths",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "24d90b28d2",
+   "date": "2026-11-08",
+   "subject": "Merge pull request #2222 from azchohfi/windows-delay-load",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "39886c0cb3",
+   "date": "2026-11-07",
+   "subject": "Merge pull request #2219 from tmccombs/release-10.5.2",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e5849a085a",
+   "date": "2026-11-06",
+   "subject": "Merge pull request #2093 from sharkdp/dependabot/github_actions/actions/attest-4.2.2",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "edc62af8ad",
+   "date": "2026-11-06",
+   "subject": "docs: update Guix package link",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3a8edbecfd",
+   "date": "2026-11-06",
+   "subject": "Merge pull request #2197 from BTF-Kabir-2020/fix/format-raw-bytes-piped",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ef6d6b15f7",
+   "date": "2026-11-06",
+   "subject": "Merge pull request #2182 from tmccombs/smart-case-docs",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4bb679ed87",
+   "date": "2026-11-06",
+   "subject": "Merge pull request #2218 from tmccombs/zsh-fix",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "193d0df1d0",
+   "date": "2026-11-04",
+   "subject": "Merge pull request #2214 from sharkdp/release-10.5.1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cc4e40fa4e",
+   "date": "2026-11-01",
+   "subject": "Merge pull request #2164 from paoValle/fix/2121-mimalloc-ld-preload",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e40fab1fad",
+   "date": "2026-10-31",
+   "subject": "Merge pull request #2208 from Duo-ee/fix-2207-verbatim-prefix",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8b14e8dc5f",
+   "date": "2026-10-30",
+   "subject": "Merge pull request #2202 from meop/ci/windows-arm64-gnullvm",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5e10274e35",
+   "date": "2026-10-28",
+   "subject": "Merge pull request #2191 from tmccombs/pattern-refactor",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "b7a0a29d07",
+   "date": "2026-10-28",
+   "subject": "Merge pull request #2203 from tmccombs/changelog-fix",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1a07935edc",
+   "date": "2026-10-28",
+   "subject": "Merge pull request #2178 from ump45nose/zsh-format-option",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "434d80ef92",
+   "date": "2026-10-27",
+   "subject": "Merge pull request #2146 from sharkdp/dependabot/cargo/test-case-3.4.0",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3c784f63b8",
+   "date": "2026-10-27",
+   "subject": "Merge pull request #2193 from NavpreetSSidhu/unrestricted-overrides",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "22d11e1352",
+   "date": "2026-10-27",
+   "subject": "Merge pull request #2162 from ump45nose/completion-no-ignore-parent-desc",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "87c69e8f9b",
+   "date": "2026-10-27",
+   "subject": "Merge pull request #2157 from ump45nose/doc-no-ignore-typo",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "afcefdd4ed",
+   "date": "2026-10-27",
+   "subject": "Merge pull request #2183 from tmccombs/zsh-updates",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d76b4e3e5b",
+   "date": "2026-10-27",
+   "subject": "Merge pull request #2196 from parneetsingh022/main",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c44735ec0f",
+   "date": "2026-10-24",
+   "subject": "Merge pull request #2172 from ump45nose/completion-type-dir-alias",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "08a3a48a5a",
+   "date": "2026-10-23",
+   "subject": "Merge pull request #2190 from NavpreetSSidhu/man-type-list-indent",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e3eead9da7",
+   "date": "2026-10-23",
+   "subject": "Merge pull request #2185 from mabunemeh/fix-inline-flags-smart-case",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9e904639ae",
+   "date": "2026-10-22",
+   "subject": "Merge pull request #2187 from ump45nose/docs/threads-default-cap",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8888f6d9df",
+   "date": "2026-10-21",
+   "subject": "Merge pull request #1739 from adamnemecek/master",
+   "undone": 0,
+   "noted": 4,
+   "fixes": []
+  },
+  {
+   "sha": "cfed17a2bc",
+   "date": "2026-10-21",
+   "subject": "Merge pull request #2165 from ump45nose/completion-and-takes-a-pattern",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c3dccad245",
+   "date": "2026-10-20",
+   "subject": "Merge pull request #2160 from sharkdp/dependabot/github_actions/actions/upload-artifact-7.0.2",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "41ee5e954c",
+   "date": "2026-10-20",
+   "subject": "Merge pull request #2173 from manish-9245/fix/382-filetypes-ctor",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "dbfe46bd1d",
+   "date": "2026-10-17",
+   "subject": "Merge pull request #2168 from ump45nose/completion-gibibytes",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "91f5abbfa5",
+   "date": "2026-10-17",
+   "subject": "Merge pull request #2179 from ump45nose/man-no-ignore-parent",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b6ca4e0216",
+   "date": "2026-10-17",
+   "subject": "Merge pull request #2152 from sharkdp/dependabot/github_actions/vedantmgoyal9/winget-releaser-b7370d4d152efdce803a26cc6c",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "14dcd92fb7",
+   "date": "2026-10-05",
+   "subject": "Merge pull request #2144 from sharkdp/dependabot/cargo/normpath-1.5.2",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "24c8a829f6",
+   "date": "2026-10-05",
+   "subject": "Merge pull request #2145 from sharkdp/dependabot/cargo/jiff-0.2.37",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c71afdf0c5",
+   "date": "2026-10-05",
+   "subject": "Merge pull request #2147 from sharkdp/dependabot/cargo/globset-0.4.20",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b010841c6d",
+   "date": "2026-10-05",
+   "subject": "Merge pull request #2150 from nyurik/binstall",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9fe5cb7860",
+   "date": "2026-10-04",
+   "subject": "Merge pull request #2143 from tmccombs/broken-symlink-refactor",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3460b1e96c",
+   "date": "2026-10-02",
+   "subject": "Merge pull request #2148 from sharkdp/dependabot/cargo/crossbeam-channel-0.5.17",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ce97e473eb",
+   "date": "2026-09-24",
+   "subject": "Merge pull request #2039 from hexbinoct/fix/min-depth-broken-symlink",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2797c4a6d5",
+   "date": "2026-09-24",
+   "subject": "test: run test_exec_with_separator on Windows when echo is available",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e46230b2c3",
+   "date": "2026-09-24",
+   "subject": "test: Don't fail on Windows without `echo` and GNU `ls`",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9e8927e8f3",
+   "date": "2026-09-20",
+   "subject": "build(deps): bump clap_complete from 4.6.5 to 4.6.9",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "19a55aadcd",
+   "date": "2026-09-20",
+   "subject": "docs(help): pattern is mandatory for path",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5bbfa3eb1d",
+   "date": "2026-09-16",
+   "subject": "docs(exec): explain repeated commands for each file",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "468cd4371a",
+   "date": "2026-09-16",
+   "subject": "docs(exec): clarify command ordering and output grouping for -x/--exec",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0e01c8ce19",
+   "date": "2026-09-15",
+   "subject": "build(deps): bump softprops/action-gh-release from 3.0.2 to 3.0.3",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "24198d904a",
+   "date": "2026-09-15",
+   "subject": "fix: Better sanitizing",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "b422e5d8c9",
+   "date": "2026-09-08",
+   "subject": "fix: allow hyphen-leading --format templates",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "bb80489efb",
+   "date": "2026-09-06",
+   "subject": "build(deps): bump regex from 1.12.4 to 1.13.1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "bc5a8159bb",
+   "date": "2026-09-06",
+   "subject": "build(deps): bump aho-corasick from 1.1.4 to 1.1.5",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d9506eb2d4",
+   "date": "2026-09-06",
+   "subject": "build(deps): bump ignore from 0.4.31 to 0.4.33",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d6040b6b8f",
+   "date": "2026-09-06",
+   "subject": "build(deps): bump jiff from 0.2.29 to 0.2.35",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1765d0817b",
+   "date": "2026-09-02",
+   "subject": "fix: Re-enable jemalloc by default",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1e07fcb744",
+   "date": "2026-09-02",
+   "subject": "Merge pull request #2106 from tmccombs/fix-error-newlines",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cdea7f5633",
+   "date": "2026-08-27",
+   "subject": "Merge pull request #1943 from tmccombs/archive-script",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fe0e455fee",
+   "date": "2026-08-26",
+   "subject": "Merge pull request #2102 from tmccombs/changelog-update",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4f81778774",
+   "date": "2026-08-26",
+   "subject": "Merge pull request #2101 from tmccombs/release-10.5.0",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ee20f426dd",
+   "date": "2026-08-09",
+   "subject": "Merge pull request #2091 from sharkdp/dependabot/github_actions/actions/attest-4.2.1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0b10bf2665",
+   "date": "2026-08-09",
+   "subject": "Merge pull request #2086 from sharkdp/dependabot/cargo/crossbeam-channel-0.5.16",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "aaecbc0a58",
+   "date": "2026-08-09",
+   "subject": "Merge pull request #2085 from sharkdp/dependabot/cargo/ignore-0.4.31",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cb4069ec55",
+   "date": "2026-08-09",
+   "subject": "Merge pull request #2087 from sharkdp/dependabot/cargo/globset-0.4.19",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "69a25907ab",
+   "date": "2026-08-09",
+   "subject": "Merge pull request #2084 from sharkdp/dependabot/cargo/anyhow-1.0.104",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "868c3a34e2",
+   "date": "2026-08-09",
+   "subject": "Merge pull request #2083 from sharkdp/dependabot/cargo/libc-0.2.189",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ee195f4dd6",
+   "date": "2026-08-09",
+   "subject": "Merge pull request #2082 from nikolauspschuetz/fix-changed-time-overflow-panic",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0f1f9676dc",
+   "date": "2026-08-06",
+   "subject": "Merge pull request #2068 from tmccombs/fix-clippy",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "41532d114e",
+   "date": "2026-07-27",
+   "subject": "Merge pull request #2075 from cmelaro/fix-readme-example",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ca51233d27",
+   "date": "2026-07-24",
+   "subject": "Merge pull request #2073 from sharkdp/dependabot/github_actions/actions/checkout-7.0.1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3381ab89d7",
+   "date": "2026-07-24",
+   "subject": "Merge pull request #2070 from sharkdp/dependabot/github_actions/actions/attest-4.2.0",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "eead1886cd",
+   "date": "2026-07-23",
+   "subject": "Merge pull request #2066 from sharkdp/dependabot/github_actions/softprops/action-gh-release-3.0.2",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1bfeea237a",
+   "date": "2026-07-15",
+   "subject": "Merge pull request #2063 from kobihikri/docs-msrv",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "369a71a4c5",
+   "date": "2026-07-15",
+   "subject": "Merge pull request #2064 from WilliamLeony/fix-readme-bash-fence",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5a5852e15b",
+   "date": "2026-07-07",
+   "subject": "Merge pull request #2052 from sharkdp/dependabot/github_actions/actions/attest-4.1.1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "dda13cccf6",
+   "date": "2026-07-06",
+   "subject": "Merge pull request #2047 from sharkdp/dependabot/cargo/nix-0.31.3",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "aa41f342b5",
+   "date": "2026-07-04",
+   "subject": "Merge pull request #2050 from sharkdp/dependabot/cargo/jiff-0.2.29",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cffed27a2e",
+   "date": "2026-07-04",
+   "subject": "Merge pull request #2049 from sharkdp/dependabot/cargo/regex-1.12.4",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6b5d1ac9d6",
+   "date": "2026-07-04",
+   "subject": "Merge pull request #2048 from sharkdp/dependabot/cargo/ignore-0.4.26",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fb1486f210",
+   "date": "2026-07-01",
+   "subject": "Merge pull request #1905 from tmccombs/release-automation",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  }
+ ]
+}

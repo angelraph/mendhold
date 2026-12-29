@@ -1,0 +1,163 @@
+{
+ "repo": "no-phux/phux",
+ "pr": 3338,
+ "sha": "40eab78c5eba18e3f3fa04305a997a10ae247c1a",
+ "subject": "feat(rune): paste where people look and more rows on the phone (#3338)",
+ "findings": 41,
+ "fixes": [
+  "8f7282fa34"
+ ],
+ "fix_pr": 3332,
+ "fix_subject": "fix(cli): say what happened and what to run next on cli errors (#3332)",
+ "files": [
+  {
+   "path": "crates/phux/src/commands/watch.rs",
+   "count": 9,
+   "lines": [
+    220,
+    234,
+    241,
+    250,
+    282,
+    290,
+    297,
+    312,
+    323
+   ]
+  },
+  {
+   "path": "crates/phux/src/commands/pair/mint.rs",
+   "count": 6,
+   "lines": [
+    119,
+    125,
+    136,
+    167,
+    186,
+    199
+   ]
+  },
+  {
+   "path": "crates/phux/src/commands/new/create.rs",
+   "count": 4,
+   "lines": [
+    164,
+    168,
+    175,
+    180
+   ]
+  },
+  {
+   "path": "crates/phux-client/src/contract.rs",
+   "count": 2,
+   "lines": [
+    233,
+    247
+   ]
+  },
+  {
+   "path": "crates/phux-client/src/org/inventory.rs",
+   "count": 2,
+   "lines": [
+    7,
+    183
+   ]
+  },
+  {
+   "path": "crates/phux/src/commands/json_err.rs",
+   "count": 2,
+   "lines": [
+    95,
+    221
+   ]
+  },
+  {
+   "path": "crates/phux/src/commands/pair/paired_mode.rs",
+   "count": 2,
+   "lines": [
+    173,
+    181
+   ]
+  },
+  {
+   "path": "crates/phux/src/commands/stall_peer.rs",
+   "count": 2,
+   "lines": [
+    42,
+    78
+   ]
+  },
+  {
+   "path": "crates/phux/src/commands/targets.rs",
+   "count": 2,
+   "lines": [
+    220,
+    222
+   ]
+  },
+  {
+   "path": "crates/phux/src/commands/wait.rs",
+   "count": 2,
+   "lines": [
+    134,
+    137
+   ]
+  },
+  {
+   "path": "crates/phux-client/src/contract/tests.rs",
+   "count": 1,
+   "lines": [
+    232
+   ]
+  },
+  {
+   "path": "crates/phux-client/src/org.rs",
+   "count": 1,
+   "lines": [
+    36
+   ]
+  },
+  {
+   "path": "crates/phux-client/src/org/tests.rs",
+   "count": 1,
+   "lines": [
+    174
+   ]
+  },
+  {
+   "path": "crates/phux/src/commands/doctor/checklist.rs",
+   "count": 1,
+   "lines": [
+    266
+   ]
+  },
+  {
+   "path": "crates/phux/src/commands/doctor/checklist/tests.rs",
+   "count": 1,
+   "lines": [
+    166
+   ]
+  },
+  {
+   "path": "crates/phux/src/commands/new/tests.rs",
+   "count": 1,
+   "lines": [
+    191
+   ]
+  },
+  {
+   "path": "crates/phux/src/commands/run.rs",
+   "count": 1,
+   "lines": [
+    127
+   ]
+  },
+  {
+   "path": "crates/phux/src/commands/watch/tests.rs",
+   "count": 1,
+   "lines": [
+    342
+   ]
+  }
+ ]
+}

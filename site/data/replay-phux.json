@@ -1,0 +1,810 @@
+{
+ "repo": "no-phux/phux",
+ "asked": 100,
+ "changes": [
+  {
+   "sha": "f3601fde66",
+   "date": "2026-12-29",
+   "subject": "chore: release main (#4082)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7ef6c703be",
+   "date": "2026-12-28",
+   "subject": "fix(server): answer a hub's inventory when one satellite goes quiet (#4027)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "65fefe2242",
+   "date": "2026-12-28",
+   "subject": "chore(rune): release 0.1.110 (#4025)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0e977eaead",
+   "date": "2026-12-27",
+   "subject": "ci(release): hold a stable release while main is red (#3959)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3fa86e6bfd",
+   "date": "2026-12-27",
+   "subject": "chore: release main (#4020)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d9f98cb35f",
+   "date": "2026-12-27",
+   "subject": "fix(rune): let a phone type into a screen it drives (#3904)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "14cbf0404a",
+   "date": "2026-12-27",
+   "subject": "chore(rune): release 0.1.109 (#4016)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e8d9c6eeaf",
+   "date": "2026-12-27",
+   "subject": "perf(client-runtime): re-attach the session at once on the same server (#3905)",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "300e794a2c",
+   "date": "2026-12-27",
+   "subject": "fix(rune): name the missing fields when a plugin pane launch is refused (#4012)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ddb7a31910",
+   "date": "2026-12-27",
+   "subject": "chore: release main (#4014)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "30294b48c3",
+   "date": "2026-12-27",
+   "subject": "fix(deps): move zbus to 6.9.0 (#4013)",
+   "undone": 2,
+   "noted": 5,
+   "fixes": [
+    "93bc51d750 fix(rune): separate large-text phone theme names from their labels"
+   ]
+  },
+  {
+   "sha": "d35763e94d",
+   "date": "2026-12-27",
+   "subject": "test(nvim): wait for the line of a spawned pane, not for its file (#4009)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6685f9d820",
+   "date": "2026-12-27",
+   "subject": "chore(rune): release 0.1.108 (#4008)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "76d4e8d3fd",
+   "date": "2026-12-27",
+   "subject": "chore: release main (#4005)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b940cfded8",
+   "date": "2026-12-26",
+   "subject": "ci(ffi): fetch only the commit that the framework is built from (#4006)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d0e1f64648",
+   "date": "2026-12-27",
+   "subject": "fix(server): start in a runtime directory an older phux left group-writable (#4003)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6af9d45b82",
+   "date": "2026-12-27",
+   "subject": "fix(rune): scroll the onboarding themes with a mouse wheel (#4002)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8738a8dd73",
+   "date": "2026-12-27",
+   "subject": "chore: release main (#4000)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "58f51522d6",
+   "date": "2026-12-26",
+   "subject": "fix(integrations): report agents to a 2.0 server (#3990)",
+   "undone": 0,
+   "noted": 9,
+   "fixes": []
+  },
+  {
+   "sha": "44ab53a43c",
+   "date": "2026-12-26",
+   "subject": "chore: release main (#3993)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9290b9b7d9",
+   "date": "2026-12-26",
+   "subject": "fix(tui): keep what is typed while a pane closes (#3963)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d35bb32785",
+   "date": "2026-12-26",
+   "subject": "test: wait for what a script wrote, not for its file (#3967)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ddfb3521c0",
+   "date": "2026-12-26",
+   "subject": "test(rune): judge letters without macOS's font smoothing (#3989)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2e1617ae51",
+   "date": "2026-12-26",
+   "subject": "chore: release main (#3988)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "60e39423a1",
+   "date": "2026-12-26",
+   "subject": "chore(rune): release 0.1.107 (#3986)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6109a11094",
+   "date": "2026-12-26",
+   "subject": "fix(terminal): never wait for a full PTY on the server's thread (#3987)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2cf3de26f8",
+   "date": "2026-12-26",
+   "subject": "chore: release main (#3982)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "26d9d3f44e",
+   "date": "2026-12-26",
+   "subject": "test(rune): exercise task titles in crowded split rows",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "faaefdde6f",
+   "date": "2026-12-26",
+   "subject": "fix(tui): name agent tabs and split panes after their task",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b4d7a2127e",
+   "date": "2026-12-26",
+   "subject": "chore: move film production out of the product tree",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f8b3a50178",
+   "date": "2026-12-26",
+   "subject": "ci: build nothing for a film, and mend guards on main (#3980)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ba518ad3cd",
+   "date": "2026-12-26",
+   "subject": "film: make The Interval, a procedural study of one keystroke",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6e35e56ce5",
+   "date": "2026-12-26",
+   "subject": "chore: release main (#3978)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "623a73cea5",
+   "date": "2026-12-26",
+   "subject": "fix(server): lose no output and no keys in an upgrade in place (#3977)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "e108b580a4",
+   "date": "2026-12-25",
+   "subject": "ci: take out what only a merge queue needed (#3976)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "dda80ec8af",
+   "date": "2026-12-26",
+   "subject": "ci(rune): do each thing once on the Mac (#3975)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "49fc367aea",
+   "date": "2026-12-26",
+   "subject": "ci(rune): start the Mac runs only for what they are built from (#3974)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cb958c31ae",
+   "date": "2026-12-25",
+   "subject": "chore(rune): release 0.1.106 (#3968)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "88544ca7d5",
+   "date": "2026-12-25",
+   "subject": "chore: release main (#3949)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5347eebe98",
+   "date": "2026-12-25",
+   "subject": "fix(rune): pinch zooms the galaxy on the phone (#3673)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1d9fdad6c5",
+   "date": "2026-12-25",
+   "subject": "perf(rune-ios): start the link back as the app comes to the front (#3792)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "12bbf47d5a",
+   "date": "2026-12-25",
+   "subject": "ci(windows): check the engine runtime and rune on windows (#3767)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "381c3b0ffd",
+   "date": "2026-12-25",
+   "subject": "perf(client-runtime): keep the inventory subscriptions across ATTACH (#3901)",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "d30ecaa95f",
+   "date": "2026-12-25",
+   "subject": "fix(producer): keep a launched browser painting while its window is covered (#3902)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d82c7ba90f",
+   "date": "2026-12-25",
+   "subject": "feat(web): pick a session and open one by ?session= (#3908)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2544cb03d7",
+   "date": "2026-12-25",
+   "subject": "fix(ask): bound and escape question suggestions (#3958)",
+   "undone": 0,
+   "noted": 4,
+   "fixes": []
+  },
+  {
+   "sha": "2639fda478",
+   "date": "2026-12-25",
+   "subject": "ci: package Rune as it ships only when its packaging changed (#3957)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cc778063e8",
+   "date": "2026-12-25",
+   "subject": "fix(crash): name the functions in a crash report (#3954)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0de92d88fa",
+   "date": "2026-12-25",
+   "subject": "fix(server): give back the size that a closed view gave a pane (#3955)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4125633437",
+   "date": "2026-12-25",
+   "subject": "ci: try the four-hourly run a second time (#3956)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "384117beb1",
+   "date": "2026-12-25",
+   "subject": "ci: more test shards, a smaller test archive, fewer caches (#3953)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e1d5ee3788",
+   "date": "2026-12-25",
+   "subject": "chore(rune): release 0.1.105 (#3926)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b9751dbbe8",
+   "date": "2026-12-25",
+   "subject": "ci: less waiting, and two Mac runners per run (#3951)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b7719ff05d",
+   "date": "2026-12-25",
+   "subject": "build: move to mbx 2.5.1 (#3948)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0ce41bb9a9",
+   "date": "2026-12-25",
+   "subject": "ci: move to cachix-action 18 (#3947)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9879b811ba",
+   "date": "2026-12-24",
+   "subject": "perf(server): let only a full queue pay for waiting (#3946)",
+   "undone": 0,
+   "noted": 4,
+   "fixes": []
+  },
+  {
+   "sha": "4f86f99a51",
+   "date": "2026-12-24",
+   "subject": "build: move to bun 1.5.0, just 1.60.0 and usage 7.7.0 (#3945)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b3873b8e15",
+   "date": "2026-12-24",
+   "subject": "fix(server): keep a client's queue moving while its replies are held back (#3944)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5257ddf5c2",
+   "date": "2026-12-24",
+   "subject": "perf(server): send the replies to a pipelined burst together (#3903)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "37d3774fa8",
+   "date": "2026-12-24",
+   "subject": "feat(rune): find Close by \"kill\" and Liquid Glass by \"transparent\" (#3927)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c081068b37",
+   "date": "2026-12-24",
+   "subject": "feat(tui): go to another session in 2.0 (#3942)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "37f455b343",
+   "date": "2026-12-24",
+   "subject": "feat(server): call the methods of a 2.0 block, and signal its program (#3941)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f0a230c0e2",
+   "date": "2026-12-24",
+   "subject": "fix(rec): take marks in a recording of one pane (#3940)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "faa914d786",
+   "date": "2026-12-24",
+   "subject": "fix(server): show a 2.0 pane whose images are large (#3939)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c9b626acd4",
+   "date": "2026-12-24",
+   "subject": "fix(server): wait for the verdict on an answer only so long in 2.0 (#3938)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4a2a125c5a",
+   "date": "2026-12-24",
+   "subject": "feat(server): let one client alone type into a 2.0 block (#3936)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a739ec7575",
+   "date": "2026-12-24",
+   "subject": "feat(tui): ask before a program copies in a 2.0 session (#3937)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "288c98c18b",
+   "date": "2026-12-24",
+   "subject": "feat(server): take the answer to a block's question in 2.0 (#3935)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "dca11c6218",
+   "date": "2026-12-24",
+   "subject": "fix(attach): keep the forward of a loopback link running under dash (#3934)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7b4b1425e8",
+   "date": "2026-12-24",
+   "subject": "test(server): count what a key costs over the quietest of five batches (#3933)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c585a07b2b",
+   "date": "2026-12-23",
+   "subject": "fix(server): lose no copy when a 2.0 pane is resized (#3932)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0eaf520596",
+   "date": "2026-12-24",
+   "subject": "chore: release main (#3886)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "61486275f5",
+   "date": "2026-12-24",
+   "subject": "feat(tui): search in the copy mode of a 2.0 session (#3931)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8f7f9a9eb9",
+   "date": "2026-12-24",
+   "subject": "fix(attach): reconnect after a broken wss link, and stop at a changed certificate (#3929)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "93f554ad12",
+   "date": "2026-12-24",
+   "subject": "feat(tui): choose from all commands in a 2.0 session (#3928)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "eca741b19e",
+   "date": "2026-12-23",
+   "subject": "feat(protocol): say in 2.0 what a second client had to guess (#3924)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f7bf92d347",
+   "date": "2026-12-23",
+   "subject": "feat(rune): mark a background tab whose output nobody has seen (#3912)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b6bcb01431",
+   "date": "2026-12-24",
+   "subject": "test(tui): start the clock before the wait it measures (#3925)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "46ac3782a8",
+   "date": "2026-12-24",
+   "subject": "feat: pass on the bell, notifications and copies of 2.0 terminals (#3923)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "78e1e6345d",
+   "date": "2026-12-23",
+   "subject": "feat(tui): select and copy in a 2.0 session (#3922)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a3092e70b4",
+   "date": "2026-12-23",
+   "subject": "feat(inbox): recap a finished agent's turn with its last reply and files changed (#3784)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f0f6be89bf",
+   "date": "2026-12-23",
+   "subject": "test: start a test server whatever the umask is (#3919)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "51739feca4",
+   "date": "2026-12-23",
+   "subject": "feat(rune): hold an inbox answer 1.5 s with undo (#3778)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "1a4c93248b",
+   "date": "2026-12-23",
+   "subject": "test(client): let a tab nobody looks at wait for an undo (#3920)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "dbf897a191",
+   "date": "2026-12-23",
+   "subject": "fix(server): draw a busy pane once after a resize (#3917)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "b7cc2ce374",
+   "date": "2026-12-23",
+   "subject": "feat(server): follow the person's shell and go on in the last directory in 2.0 (#3916)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "191ae767f7",
+   "date": "2026-12-23",
+   "subject": "fix(client): let a divider go when its answer was lost with the connection (#3914)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6192810e59",
+   "date": "2026-12-23",
+   "subject": "feat(tui): show the bar in a 2.0 session",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a4de0a36c0",
+   "date": "2026-12-23",
+   "subject": "fix(server): close a 2.0 pane without a warning",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a22bde118f",
+   "date": "2026-12-23",
+   "subject": "feat(rune): look around a demo host before pairing a phone (#3777)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b8dc4d7dc9",
+   "date": "2026-12-23",
+   "subject": "fix(crash): restore the terminal from a signal that comes too early (#3915)",
+   "undone": 1,
+   "noted": 1,
+   "fixes": [
+    "f9bfe2b844 fix(crash): restore the terminal when stderr is a file"
+   ]
+  },
+  {
+   "sha": "b4c6fe67be",
+   "date": "2026-12-23",
+   "subject": "feat(rune): mark a sidebar row whose output nobody has seen (#3913)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "487a7abe2e",
+   "date": "2026-12-23",
+   "subject": "fix(rune): ask for notification permission on the onboarding permissions step (#3897)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a35994536c",
+   "date": "2026-12-23",
+   "subject": "fix(rune): keep a routine update in the titlebar pill, off the terminal (#3909)",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "e7b257568d",
+   "date": "2026-12-23",
+   "subject": "feat(rune): show the pairing confirmation code while the phone enrolls (#3819)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f56b31f009",
+   "date": "2026-12-23",
+   "subject": "fix(tui): keep a divider where the keys put it while the server catches up (#3907)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0c979fb257",
+   "date": "2026-12-23",
+   "subject": "feat(rune): read a phone agent pane as a chat (#3775)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fb8d8729b1",
+   "date": "2026-12-23",
+   "subject": "fix(rune): option+left/right jump words instead of printing ;3D (#3789)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "72dc04d2c2",
+   "date": "2026-12-23",
+   "subject": "feat(server): show a flood as screens to clients that opt in (#3741)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "578d780482",
+   "date": "2026-12-23",
+   "subject": "feat(rune): say what is in an update with a What's new button on its card (#3898)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  }
+ ]
+}

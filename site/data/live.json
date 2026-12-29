@@ -1,0 +1,361 @@
+{
+ "at": "2026-12-29T09:43:37.583Z",
+ "projects": 10,
+ "commits": 200,
+ "fixes": [
+  {
+   "repo": "django/django",
+   "sha": "6b0452f386cb9109b113cfb6715fe33b45c3eec0",
+   "date": "2026-12-29T07:54:38Z",
+   "subject": "Fixed nondeterministic ordering in test_range_exclude_current()."
+  },
+  {
+   "repo": "rails/rails",
+   "sha": "1f565902032ce73ce8488eae2055fabb1b47c74f",
+   "date": "2026-12-29T07:32:58Z",
+   "subject": "Don't touch associations again when applying a deferred touch"
+  },
+  {
+   "repo": "rails/rails",
+   "sha": "4634a1457333cd67f0249aa30e5ad9ab651edb53",
+   "date": "2026-12-29T06:36:25Z",
+   "subject": "Restore the timestamps written by a rolled back deferred touch"
+  },
+  {
+   "repo": "rails/rails",
+   "sha": "836e0beb2fb160241aeb0ed23f31b876496f8b25",
+   "date": "2026-12-29T05:48:37Z",
+   "subject": "Fix #60342: Discard deferred touches on rollback"
+  },
+  {
+   "repo": "neovim/neovim",
+   "sha": "9e12583694a2458e713123b716b23839eac9c93e",
+   "date": "2026-12-29T03:54:43Z",
+   "subject": "fix(health): request emoji presentation for OK and ERROR icons #43564"
+  },
+  {
+   "repo": "django/django",
+   "sha": "15f641edbb3f1b056edcd8960e73e861bf4a7de0",
+   "date": "2026-12-29T02:45:29Z",
+   "subject": "Fixed #37607 -- Added `IS NULL` check to `__in` lookup with `None` and unhashable items."
+  },
+  {
+   "repo": "neovim/neovim",
+   "sha": "2ebff808c5b062202c8bf9c253bf638ba697416d",
+   "date": "2026-12-29T02:16:05Z",
+   "subject": "fix(diagnostic): virtual_lines error after deleting lines #43517"
+  },
+  {
+   "repo": "neovim/neovim",
+   "sha": "cfe2936be16311f9efe5867fe93bff592b1085be",
+   "date": "2026-12-29T02:01:52Z",
+   "subject": "fix(eval): msgpackdump() writes invalid ext value #43542"
+  },
+  {
+   "repo": "neovim/neovim",
+   "sha": "e6fb804bf30dabdb5fe76884154992eab7910eb5",
+   "date": "2026-12-28T22:51:45Z",
+   "subject": "fix(mpack): memory leak in Session:receive()"
+  },
+  {
+   "repo": "neovim/neovim",
+   "sha": "84294b67f0e8ed29a1dcc18fae44b1f28868ea0f",
+   "date": "2026-12-28T22:51:45Z",
+   "subject": "fix(mpack): memory leak on incomplete strings"
+  },
+  {
+   "repo": "neovim/neovim",
+   "sha": "9c253fcaff2e71071a03207ed05a92c83fe64662",
+   "date": "2026-12-28T22:33:44Z",
+   "subject": "fix(path): combining characters ignored if 'fileignorecase' is set #43547"
+  },
+  {
+   "repo": "neovim/neovim",
+   "sha": "6d6e9246dbc977c297c7015c62b76b4513c435dc",
+   "date": "2026-12-28T16:40:25Z",
+   "subject": "fix(func): _memoize() returns nil on luajit #43535"
+  },
+  {
+   "repo": "django/django",
+   "sha": "7f097d7c2c20b1cd09754ee737665317f1ccb17e",
+   "date": "2026-12-28T16:34:49Z",
+   "subject": "Fixed #37672 -- Imported Haitian Creole translations from Transifex."
+  },
+  {
+   "repo": "neovim/neovim",
+   "sha": "482861b77c1fa80c26ca91a92bf247ba0dfc689a",
+   "date": "2026-12-28T16:00:23Z",
+   "subject": "fix(filetype): file named \"~\" is detected as a directory #43494"
+  },
+  {
+   "repo": "neovim/neovim",
+   "sha": "0fe86191c067c70dff96bb668e5297b66d1782ce",
+   "date": "2026-12-28T14:57:22Z",
+   "subject": "fix(ui): restore the Normal mode cursor after a filter operator #43527"
+  },
+  {
+   "repo": "neovim/neovim",
+   "sha": "33b979740e9efeda78f3716090c40eb6fd1c175c",
+   "date": "2026-12-28T14:47:52Z",
+   "subject": "fix(ops): use the operator range for external filters on textobjects #43528"
+  },
+  {
+   "repo": "neovim/neovim",
+   "sha": "b7aa5fea989c9bc209356ace06dbf410a4193313",
+   "date": "2026-12-28T14:20:35Z",
+   "subject": "fix(window): closing a window resizes 'winfixwidth' window (#43522)"
+  },
+  {
+   "repo": "denoland/deno",
+   "sha": "5dc81de6790f4e801eb44cc78f2a313ed11b31f7",
+   "date": "2026-12-28T13:46:04Z",
+   "subject": "fix(ext/node): guard active statements against closure and re-entry in sqlite (#37456)"
+  },
+  {
+   "repo": "vercel/next.js",
+   "sha": "d3e92c6005d918ad8f0f5e57cc6b29cbe4b086d0",
+   "date": "2026-12-28T13:03:30Z",
+   "subject": "fix(next-codemod): skip JS files in types-react-codemod and warn on client imports in proxy (#103893)"
+  },
+  {
+   "repo": "denoland/deno",
+   "sha": "72792abf2efe73049763a13dba1068cc5849726c",
+   "date": "2026-12-28T12:50:38Z",
+   "subject": "fix(cli): allow --env-file/--env before the subcommand (#37440)"
+  },
+  {
+   "repo": "denoland/deno",
+   "sha": "7dd2f2cbf1e97d1b40132a0e4202a22e172be81e",
+   "date": "2026-12-28T12:50:09Z",
+   "subject": "fix(ext/node): keep http2 reentrancy guards visible across nghttp2 calls (#37455)"
+  },
+  {
+   "repo": "denoland/deno",
+   "sha": "5ab50febe61f7aafbc13f102f5a2af7b17d601f8",
+   "date": "2026-12-28T12:49:52Z",
+   "subject": "fix(ext/node): keep TLS transport handles alive while attached (#37454)"
+  },
+  {
+   "repo": "vercel/next.js",
+   "sha": "517236e676113805d93a76a5dfbe7c6f314d55be",
+   "date": "2026-12-27T21:45:00Z",
+   "subject": "fix(next-codemod): write Yarn resolutions to workspace root package.json (#103891)"
+  },
+  {
+   "repo": "vercel/next.js",
+   "sha": "9ebcacdd201082f292e00239620d1606deffdf01",
+   "date": "2026-12-27T21:44:31Z",
+   "subject": "fix(next-codemod): report clear error when react is aliased via npm: (#103890)"
+  },
+  {
+   "repo": "gin-gonic/gin",
+   "sha": "83c3daf63456e7c05774e27678c345cad2f11a8d",
+   "date": "2026-12-27T04:00:25Z",
+   "subject": "fix(render): keep the DataFromReader headers map read-only (fixes #4899) (#4905)"
+  },
+  {
+   "repo": "gin-gonic/gin",
+   "sha": "f8b21b878c985ffba6fd48a99ccabb78acb0407d",
+   "date": "2026-12-27T03:51:37Z",
+   "subject": "fix(binding): avoid panic when validating nil pointers (#4888)"
+  },
+  {
+   "repo": "gin-gonic/gin",
+   "sha": "4886642619ebd17d088cb456569f2f873bd9ed20",
+   "date": "2026-12-27T03:50:17Z",
+   "subject": "fix(gin): root the trailing-slash redirect after X-Forwarded-Prefix is sanitized (#4923)"
+  },
+  {
+   "repo": "gin-gonic/gin",
+   "sha": "97b77598878866b4d89207ca1771f73760fbe7dd",
+   "date": "2026-12-27T03:49:59Z",
+   "subject": "fix(auth): reject colon in BasicAuth username to prevent credential collision (#5053)"
+  },
+  {
+   "repo": "gin-gonic/gin",
+   "sha": "c88cfc6321f35a69b5e2d0b0c112d18f9ec9ec5e",
+   "date": "2026-12-26T07:31:33Z",
+   "subject": "fix(binding): guard against nil request and body in body binders (#5025)"
+  },
+  {
+   "repo": "gin-gonic/gin",
+   "sha": "ff07c561cba12d3cfc7e879c43cc0fa38cd2b214",
+   "date": "2026-12-26T07:31:27Z",
+   "subject": "fix(context): apply SetSameSite to cookies without SameSite in SetCookieData (#5032)"
+  },
+  {
+   "repo": "gin-gonic/gin",
+   "sha": "cd8bc830c1d1323f982ab311a7726d14a1f0817a",
+   "date": "2026-12-26T07:31:21Z",
+   "subject": "fix(binding): leave file fields unset for a file part with an empty filename (#5017)"
+  },
+  {
+   "repo": "gin-gonic/gin",
+   "sha": "9bc6427b1f7eea77cf553b41d83deef627d2380f",
+   "date": "2026-12-26T07:31:15Z",
+   "subject": "fix(router): return 404 for directories with OnlyFilesFS values (#5030)"
+  },
+  {
+   "repo": "gin-gonic/gin",
+   "sha": "e8929ce165ce9d36e56f95d3ccd458369e7b40eb",
+   "date": "2026-12-26T07:31:10Z",
+   "subject": "fix(binding): report the real type in the plain binding error (#5023)"
+  },
+  {
+   "repo": "gin-gonic/gin",
+   "sha": "23562e80d4a66b75890d1c44d09a1023bdab888c",
+   "date": "2026-12-26T04:59:48Z",
+   "subject": "fix(binding): read urlencoded body of QUERY requests (#4997)"
+  },
+  {
+   "repo": "gin-gonic/gin",
+   "sha": "294e5adb365873884c1327efa1435ea3f33af4f3",
+   "date": "2026-12-26T04:57:29Z",
+   "subject": "fix(context): trust forwarded scheme headers only from trusted proxies (#5024)"
+  },
+  {
+   "repo": "gin-gonic/gin",
+   "sha": "6d7c947802bbaf484a7cf86fcf4a538a223983f4",
+   "date": "2026-12-26T04:36:18Z",
+   "subject": "fix(binding): stop infinite recursion on self-referencing structs (#4916)"
+  },
+  {
+   "repo": "rust-lang/rust-analyzer",
+   "sha": "c6763c2a2bc464d6d9d59e9cb66e49ec3ba7014a",
+   "date": "2026-12-25T15:25:39Z",
+   "subject": "fix: use attach_db_allow_change in analysis-stats --parallel"
+  },
+  {
+   "repo": "rust-lang/rust-analyzer",
+   "sha": "d3f105cea61c018403a56f02829c865e3353a94e",
+   "date": "2026-12-25T05:01:05Z",
+   "subject": "fix: Expand macro and go to definition on a derive inside cfg_attr."
+  },
+  {
+   "repo": "vitejs/vite",
+   "sha": "690cb74d7eb0e8fef467e9064998681091e39a45",
+   "date": "2026-12-24T08:13:23Z",
+   "subject": "fix(bundled-dev): respect `server.hmr` config (#23784)"
+  },
+  {
+   "repo": "vitejs/vite",
+   "sha": "2475ec6d0395afc5b5ae6e2b334f7bdec1cf52a2",
+   "date": "2026-12-24T07:23:29Z",
+   "subject": "fix(manifest): key virtual entries by their id instead of resolving them against the cwd (#24233)"
+  },
+  {
+   "repo": "astral-sh/uv",
+   "sha": "088beee13e32d7c6c15ec163c8df6bda1a120311",
+   "date": "2026-12-23T18:17:42Z",
+   "subject": "Create cache lock directories asynchronously (#23827)"
+  },
+  {
+   "repo": "denoland/deno",
+   "sha": "6f5e8eb1a04c12ef91d19ae31d4e1bd148302392",
+   "date": "2026-12-23T14:26:09Z",
+   "subject": "fix(npm): make Windows .cmd shim work when invoked with a quoted name (#37414)"
+  },
+  {
+   "repo": "denoland/deno",
+   "sha": "1032d5c1a356f0b566f861b4981c885b7f5b24c5",
+   "date": "2026-12-22T09:11:58Z",
+   "subject": "fix(ext/node): preserve onread user buffer window on resizable ArrayBuffer (#37411)"
+  },
+  {
+   "repo": "denoland/deno",
+   "sha": "3979279d9addb764b226b4a103298ea58f84887a",
+   "date": "2026-12-22T09:02:37Z",
+   "subject": "fix(node/http): stop freed HTTP parser from delivering pipelined requests (#37408)"
+  },
+  {
+   "repo": "denoland/deno",
+   "sha": "16077ad39a6f71f40e3a1efcc4ea144818badc12",
+   "date": "2026-12-22T09:02:04Z",
+   "subject": "fix(ext/node): ignore user-supplied cachedData in node:vm (#37410)"
+  },
+  {
+   "repo": "denoland/deno",
+   "sha": "c7d3718981c0baec6dac349d6ac8e9782cb2fcee",
+   "date": "2026-12-21T19:09:23Z",
+   "subject": "fix: keep cache and lockfile keys stable across url 2.5.9 (#37409)"
+  },
+  {
+   "repo": "denoland/deno",
+   "sha": "686784ed6630855ed4f63f36f249eaeac47dd3de",
+   "date": "2026-12-21T17:52:32Z",
+   "subject": "fix(ext/http): make native response handles GC-owned (#37404)"
+  },
+  {
+   "repo": "denoland/deno",
+   "sha": "07205f38503f1c56fb2b385b7ab6a5369038f773",
+   "date": "2026-12-21T15:21:04Z",
+   "subject": "fix: track module provenance in the module map (#37406)"
+  },
+  {
+   "repo": "denoland/deno",
+   "sha": "11118665ac2db4fdaf35b2cc032c6acf7d87ef86",
+   "date": "2026-12-21T15:20:41Z",
+   "subject": "fix(core): keep tick/immediate/timer info backing stores (#37405)"
+  },
+  {
+   "repo": "django/django",
+   "sha": "75c356457b9c742933124e6dc2eb7422135c5c30",
+   "date": "2026-12-18T08:44:49Z",
+   "subject": "Fixed #37511 -- Updated admin's jQuery to 3.8.0."
+  },
+  {
+   "repo": "django/django",
+   "sha": "27f4a03918208f8dcf6a5479cc3177e7576f6f2f",
+   "date": "2026-12-18T08:44:05Z",
+   "subject": "Fixed #37604 -- Fixed bound method paths in listurls."
+  },
+  {
+   "repo": "django/django",
+   "sha": "f608b2407eb85b6874ba1b80c7fd4967bfef8164",
+   "date": "2026-12-11T13:04:02Z",
+   "subject": "Fixed #37519, Refs #31317 -- Preserved unrelated deferred SQL when removing unique_together."
+  },
+  {
+   "repo": "denoland/deno",
+   "sha": "cce553420133a4c6369cf56a3105df85cf0746a8",
+   "date": "2026-12-11T09:01:47Z",
+   "subject": "fix(ext/crypto): validate raw EC public keys on import (#37211)"
+  },
+  {
+   "repo": "pallets/flask",
+   "sha": "d086db856be187255b8ec61ef409357393020f32",
+   "date": "2026-10-07T14:02:54Z",
+   "subject": "fix typing"
+  },
+  {
+   "repo": "pallets/flask",
+   "sha": "329c32b916938d33fec41f40eb7ed854bf0b3e2b",
+   "date": "2026-10-07T14:01:40Z",
+   "subject": "fix dev"
+  },
+  {
+   "repo": "pallets/flask",
+   "sha": "41cb747cd5a9b43da43bf809ad974722542603db",
+   "date": "2026-10-07T13:56:56Z",
+   "subject": "fix link"
+  },
+  {
+   "repo": "pallets/flask",
+   "sha": "05e9c6bd630ecf4ec0ec884b1fc7901663737bc7",
+   "date": "2026-08-11T19:48:40Z",
+   "subject": "Fix `.partition(\":\")` usage on potential IPv6 addresses (#6096)"
+  },
+  {
+   "repo": "pallets/flask",
+   "sha": "7203feabf723edae0286ae5dc64fec8ac4c91735",
+   "date": "2026-08-11T19:44:45Z",
+   "subject": "Fix IPv6 server name parsing"
+  },
+  {
+   "repo": "pallets/flask",
+   "sha": "de8429ffda8cfb54db175529e2bae72a24e1fa7e",
+   "date": "2026-08-11T19:44:45Z",
+   "subject": "Fix IPv6 session transactions"
+  }
+ ]
+}

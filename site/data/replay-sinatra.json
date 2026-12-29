@@ -1,0 +1,808 @@
+{
+ "repo": "sinatra/sinatra",
+ "asked": 100,
+ "changes": [
+  {
+   "sha": "2e3f791391",
+   "date": "2026-11-18",
+   "subject": "Remove dead rubydoc links to Rack classes (#2202)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "37de93b9ef",
+   "date": "2026-11-17",
+   "subject": "change links from http to https",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3d3c094d76",
+   "date": "2026-11-17",
+   "subject": "change links from sinatrarb.com to sinatra.run, see #2197",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ebcaff20b3",
+   "date": "2026-11-17",
+   "subject": "4.2.2 release",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a13a32157c",
+   "date": "2026-11-17",
+   "subject": "Set policy headers on rejected responses",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1416df2512",
+   "date": "2026-11-17",
+   "subject": "Normalize the path before other protections run",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "041cf95822",
+   "date": "2026-11-17",
+   "subject": "Match the normalized path in QuietLogger",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "bc8830e794",
+   "date": "2026-11-17",
+   "subject": "Document that static files follow symlinks",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7813162355",
+   "date": "2026-11-17",
+   "subject": "Keep CookieTossing's bad cookies per request",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "34b3bfdbc5",
+   "date": "2026-11-17",
+   "subject": "Honor Sec-Fetch-Site when the Referer is missing",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f0e8cb3407",
+   "date": "2026-11-17",
+   "subject": "Require a dot boundary for leading-dot hosts",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c297ef135c",
+   "date": "2026-11-17",
+   "subject": "Test that invalid capture names don't compile",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "055fa776fc",
+   "date": "2026-11-17",
+   "subject": "Pin commonmarker to 2.0.1 on Ruby 3.1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "86b56be34c",
+   "date": "2026-11-17",
+   "subject": "Skip sass-embedded on Ruby 3.1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0630a97783",
+   "date": "2026-11-17",
+   "subject": "Skip eventmachine and yajl-ruby on Ruby 4.1+",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "13e574621f",
+   "date": "2026-11-17",
+   "subject": "CI: Test with Ruby 4.1.0-preview1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cb22afd790",
+   "date": "2026-07-20",
+   "subject": "Fix markdown tests for commonmarker 2.9.0's heading anchor markup (#2182)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0c88089be7",
+   "date": "2026-07-14",
+   "subject": "Fix typos in rack-protection comments",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "946812bdec",
+   "date": "2026-07-08",
+   "subject": "Some slight doc improvements in rack-protection (#2072)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "276d392c9d",
+   "date": "2026-07-08",
+   "subject": "Slightly improve `Rack::Protection::CookieTossing` docs (#2094)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "44a6b2b7d1",
+   "date": "2026-07-08",
+   "subject": "Document options and behavior for `Rack::Protection::EscapedParams` (#2095)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9bd9328f3c",
+   "date": "2026-07-08",
+   "subject": "slightly improve docs for `Rack::Protection::FrameOptions` (#2096)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "057ce52af1",
+   "date": "2026-07-08",
+   "subject": "slight improvements in `Rack::Protection::HostAuthorization` docs (#2097)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c9ab29398f",
+   "date": "2026-07-08",
+   "subject": "Improve docs for `Rack::Protection::HttpOrigin` (#2098)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3f09c974fc",
+   "date": "2026-07-08",
+   "subject": "slight improvement to `Rack::Protection::ReferrerPolicy` docs (#2099)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "241519fe02",
+   "date": "2026-07-08",
+   "subject": "slight improvement to `Rack::Protection::StrictTransport` docs (#2101)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0ae7eb2987",
+   "date": "2026-07-08",
+   "subject": "docs: replace dead Sinatra book link in contributing guide (#2155)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b29fe0b7f6",
+   "date": "2026-07-08",
+   "subject": "docs: add more Rack::Protection usage examples (#2158)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5236d3459b",
+   "date": "2026-04-29",
+   "subject": "CI: drop Bundler 2 pin for Ruby 4.0 / ruby-head",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a0ed7f4cd5",
+   "date": "2026-04-29",
+   "subject": "Fix integration test corrupting Gemfile.lock under Bundler 4",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f891dd2b6f",
+   "date": "2026-03-02",
+   "subject": "Fix bundler vendoring/caching (#2144)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9e5c4ec8ad",
+   "date": "2026-01-10",
+   "subject": "Avoid \"method redefined\" warnings in Delegator (#2139)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e9722778e7",
+   "date": "2026-01-07",
+   "subject": "Remove dead code in `redirect` method (#2141)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "25fb00130c",
+   "date": "2026-01-06",
+   "subject": "Exclude testing with commonmarker on ruby-head (#2140)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "074d876e0c",
+   "date": "2025-12-28",
+   "subject": "CI: Test rack-protection with Ruby 4.0 (#2137)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3a382e2690",
+   "date": "2025-12-27",
+   "subject": "CI: Test with Ruby 4.0.0 (#2136)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0135c85402",
+   "date": "2025-12-25",
+   "subject": "Update tests for Haml v7",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6f487886c1",
+   "date": "2025-12-25",
+   "subject": "Improve `test_app_start_without_rackup`",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8b1c32641f",
+   "date": "2025-12-25",
+   "subject": "Fix RDoc 6.16+ compatibility by relaxing the check",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4062e3669c",
+   "date": "2025-10-11",
+   "subject": "CI: bump actions/checkout",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "03f159d467",
+   "date": "2025-10-11",
+   "subject": "CI: add Rack 3.1.x jobs",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "dd855e9b78",
+   "date": "2025-10-11",
+   "subject": "CI: use Ruby 3.4 instead of Ruby 3.2",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "599a007a77",
+   "date": "2025-10-10",
+   "subject": "4.2.1 release (#2125)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2c7f8db854",
+   "date": "2025-10-10",
+   "subject": "Revert \"`PATH_INFO` can never be empty.\" (#2124)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f2ad45f7d2",
+   "date": "2025-10-08",
+   "subject": "4.2.0 release (#2122)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3fe8c38dc4",
+   "date": "2025-10-08",
+   "subject": "Fix regex in `etag_matches?` to prevent ReDoS (#2121)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fa99a21461",
+   "date": "2025-08-02",
+   "subject": "`PATH_INFO` can never be empty. (#2114)",
+   "undone": 1,
+   "noted": 0,
+   "fixes": [
+    "49d470255d handle empty route patterns as expected without breaking rails 3 compatibility, fixes #231"
+   ]
+  },
+  {
+   "sha": "ea0d3fae36",
+   "date": "2025-07-30",
+   "subject": "Skip broken tests. (#2115)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5e1598501e",
+   "date": "2025-05-24",
+   "subject": "Sync changelog for v4.0.1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "91cfb548c9",
+   "date": "2025-04-25",
+   "subject": "Add :static_headers setting for custom headers in static file responses (#2089)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c918134b0a",
+   "date": "2025-04-22",
+   "subject": "Set `rubygems_mfa_required` for the `sinatra` gem (#2087)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ac3ff2363b",
+   "date": "2025-04-21",
+   "subject": "README: Remove duplicate mention of installing puma (#2091)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cfcc70dee1",
+   "date": "2025-03-16",
+   "subject": "CI: don't use `Rack::Lint` on invalid hostname (#2086)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c235249aba",
+   "date": "2025-02-09",
+   "subject": "CI: Test with Ruby 3.4 (#2083)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "025e8c5ead",
+   "date": "2025-02-09",
+   "subject": "Fix malformed Content-Type headers (#2081)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c4b7c04e6d",
+   "date": "2025-01-29",
+   "subject": "Avoid crash for integer values in `content_type` parameters (#2078)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7b50a1bbb5",
+   "date": "2024-11-20",
+   "subject": "4.1.1 release (#2068)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3f6c57780b",
+   "date": "2024-11-19",
+   "subject": "Restore WEBrick support (#2067)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "38cd68778f",
+   "date": "2024-11-18",
+   "subject": "Multiple `<dd>` tags breaks the website HTML (#2066)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "80c3ad6fa8",
+   "date": "2024-11-18",
+   "subject": "Update CHANGELOG with correct CVE (#2064)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "73f3291d11",
+   "date": "2024-11-18",
+   "subject": "4.1.0 release (#2063)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cd3e00de20",
+   "date": "2024-11-18",
+   "subject": "Add `HostAuthorization` rack-protection middleware (#2053)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8c4cd0ba05",
+   "date": "2024-11-08",
+   "subject": "Return an instance of `Sinatra::IndifferentHash` when calling `#except` (#2044)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3c888f7c74",
+   "date": "2024-11-07",
+   "subject": "Address `URI` depreciation (#2060)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0d33ef8924",
+   "date": "2024-11-07",
+   "subject": "CI: don't test falcon on Ruby 2.7",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4a558503a0",
+   "date": "2024-11-07",
+   "subject": "Remove WEBrick",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "955682e141",
+   "date": "2024-11-07",
+   "subject": "CI: unset `RUBYOPT` for JRuby jobs",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2d0b347c93",
+   "date": "2024-11-07",
+   "subject": "Support Zeitwerk 2.7.0+ (#2050)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6569ff8ad2",
+   "date": "2024-11-07",
+   "subject": "Revert \"CI: document the `console` gem issue\"",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "77df658cab",
+   "date": "2024-11-07",
+   "subject": "CI: document the `console` gem issue",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "31d85fe3b5",
+   "date": "2024-11-07",
+   "subject": "CI: run tests on the old rackup for now",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "724bbb8c7e",
+   "date": "2024-11-07",
+   "subject": "CI: use latest (available) rubygems for 3.1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ef00c6a0db",
+   "date": "2024-10-21",
+   "subject": "Fix `Sinatra::HamlHelpers` docs (#2046)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f2fe3e3a1b",
+   "date": "2024-10-21",
+   "subject": "CI: Avoid Zeitwerk 2.7.0+ for testes, for now (#2048)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "973c936319",
+   "date": "2024-07-11",
+   "subject": "Fix compatibility with `--enable-frozen-string-literal` (#2033)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "319af3a298",
+   "date": "2024-07-11",
+   "subject": "Declare missing dependencies for Ruby 3.5 (#2032)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4def0aa68a",
+   "date": "2024-07-11",
+   "subject": "Fix warning about Hash construction. (#2028)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "aa7d44ae2a",
+   "date": "2024-07-11",
+   "subject": "CI: use Rack 3.1 (stable) for most jobs",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a39c0c928c",
+   "date": "2024-07-11",
+   "subject": "Don't delete `content-length` header when `Rack::Files` is used",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cbd733cf1b",
+   "date": "2024-07-11",
+   "subject": "Don't depend on `Rack::Logger`",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "8d0095fc8c",
+   "date": "2024-07-11",
+   "subject": "Adjust `CookieTossing` spec for Rack 3.1+",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a095f96bf7",
+   "date": "2024-07-11",
+   "subject": "CI: allow JRuby to fail, can be flaky",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "afe9238b14",
+   "date": "2024-07-11",
+   "subject": "CI: run against both Rack 3.0 and Rack 3.1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5640495bab",
+   "date": "2024-03-27",
+   "subject": "Fix typos in changelog, readme and code comments (#2006)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "97bb04933b",
+   "date": "2024-03-27",
+   "subject": "README: the minimal example needs `rackup` (#2009)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f7089115b0",
+   "date": "2024-03-27",
+   "subject": "CI: allow `truffleruby` to fail (#2008)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b626e2d82c",
+   "date": "2024-01-19",
+   "subject": "4.0.0 release (#1996)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e56f657bed",
+   "date": "2024-01-16",
+   "subject": "Require Ruby 2.7.8 as minimum Ruby version (#1993)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "99938296cd",
+   "date": "2024-01-15",
+   "subject": "CI: remove rack monkey patches",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "09f1c2b0fa",
+   "date": "2024-01-15",
+   "subject": "CI: `rdiscount` 2.2.7.3 resolved the TruffleRuby issue",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c43e097de5",
+   "date": "2024-01-15",
+   "subject": "CI: use the released version of `childprocess`",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "739eaa03bb",
+   "date": "2024-01-15",
+   "subject": "CI: no need to set `RUBY_ENGINE`",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d87205786f",
+   "date": "2024-01-15",
+   "subject": "CI: no need to set `Encoding.default_external`",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9c147640d0",
+   "date": "2024-01-15",
+   "subject": "Remove `Rack::Protection::EncryptedCookie` (#1989)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "667056c1c4",
+   "date": "2024-01-10",
+   "subject": "CI: allow ruby-head to fail",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "393bb7c11e",
+   "date": "2024-01-10",
+   "subject": "Avoid using deprecated `Rack::Response#header`",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "db79236b71",
+   "date": "2024-01-10",
+   "subject": "Address missing session secret warning",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fa5a1399b6",
+   "date": "2024-01-05",
+   "subject": "CI: test `rack-session` head, test only latest JRuby (#1986)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "157e307c24",
+   "date": "2024-01-05",
+   "subject": "Make `session_hijacking` an optional protection (#1984)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ceb14edabe",
+   "date": "2024-01-05",
+   "subject": "Remove the `IndifferentHash` initializer (#1982)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  }
+ ]
+}
