@@ -207,7 +207,7 @@ class Innocent(Case):
         guard = "    if cart is None:\n        return 0\n"
         other = "\n\ndef count(cart):\n" + guard + "    return len(cart.items)\n"
         self.history(start=BUGGY + other, fixed=FIXED + other)
-        self.commit("refactor: one guard", cart__py=(BUGGY + other).replace(guard, "    cart = safe(cart)\n")
+        self.commit("refactor: one guard", cart__py=(FIXED + other).replace(guard, "    cart = safe(cart)\n")
                     + "\n\ndef safe(cart):\n" + guard)
         self.assertNotIn("fix-undone", self.verdicts())
 
