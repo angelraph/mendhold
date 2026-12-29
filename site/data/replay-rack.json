@@ -1,0 +1,806 @@
+{
+ "repo": "rack/rack",
+ "asked": 100,
+ "changes": [
+  {
+   "sha": "9ea4721aa5",
+   "date": "2026-12-17",
+   "subject": "Use the correct Rack 2 class name in the upgrade guide",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "11a10ea694",
+   "date": "2026-12-13",
+   "subject": "Make Rack::Builder#freeze_app also freeze apps inside map (#2597)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1effca0e8b",
+   "date": "2026-12-12",
+   "subject": "Fix typos in documentation",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2e175f4a69",
+   "date": "2026-11-30",
+   "subject": "Have gemspec documentation_uri use Rack's documentation site",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e2fd6b0991",
+   "date": "2026-11-30",
+   "subject": "Fix Rack::ShowExceptions name in README middleware list",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b432304e8d",
+   "date": "2026-11-20",
+   "subject": "Update security-triage and release skills from the November 2026 release.",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fa949f88c2",
+   "date": "2026-11-20",
+   "subject": "Drop Ruby 2.7.3 CI",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "addd20bcdf",
+   "date": "2026-11-20",
+   "subject": "Update changelog.",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e72e023885",
+   "date": "2026-11-20",
+   "subject": "Avoid regexp backtracking when stripping spaces after query separators. (GHSA-f7cc-57h7-qrcg)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fc22587604",
+   "date": "2026-11-20",
+   "subject": "Unfold the Content-ID header before using it as a multipart part name. (GHSA-frgv-948x-h96g)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "21f0571dac",
+   "date": "2026-11-20",
+   "subject": "Normalize the path before accessing the filesystem in Rack::Directory. (GHSA-mhj6-xc86-54m8)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "08e712e259",
+   "date": "2026-11-20",
+   "subject": "Only call Encoding.find for known multipart charset names. (GHSA-58mf-c3jj-277p)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "07de23cdef",
+   "date": "2026-11-20",
+   "subject": "Use a RFC 9110-based parser for the multipart boundary. (GHSA-r243-pfwh-7rpx)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "da90464e3f",
+   "date": "2026-11-01",
+   "subject": "Only use a parameter named boundary as the multipart boundary. (#2542)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "0bf4c1eca7",
+   "date": "2026-10-30",
+   "subject": "Take CVE assignment off the security release critical path. (#2538)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fe34c935a0",
+   "date": "2026-10-30",
+   "subject": "Update changelog.",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9ba957bd73",
+   "date": "2026-10-30",
+   "subject": "Merge commit from fork",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a54a42a2fc",
+   "date": "2026-10-30",
+   "subject": "Merge commit from fork",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6e7dcaded0",
+   "date": "2026-10-30",
+   "subject": "Merge commit from fork",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "c608b267a4",
+   "date": "2026-10-30",
+   "subject": "Merge commit from fork",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "58e5d2222a",
+   "date": "2026-10-29",
+   "subject": "Require the CVE before merging a security fix to main. (#2537)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e024099a98",
+   "date": "2026-10-29",
+   "subject": "Describe how temporary private fork pull requests behave. (#2533)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "364814defd",
+   "date": "2026-10-29",
+   "subject": "Add release skill documenting the patch release process. (#2536)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ea2f5ad57c",
+   "date": "2026-10-28",
+   "subject": "Update CHANGELOG for request multipart_parser changes",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7414362203",
+   "date": "2026-10-28",
+   "subject": "Allow disabling multipart parsing by setting rack.request.config :multipart_parser to nil",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8224fac997",
+   "date": "2026-10-28",
+   "subject": "Do not call into the multipart parser for non-multipart requests",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "323f367d7a",
+   "date": "2026-10-29",
+   "subject": "Describe how to handle duplicate security reports. (#2532)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "63f8f1b48c",
+   "date": "2026-10-29",
+   "subject": "Add security-triage skill documenting the advisory handling process. (#2531)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "13abc061f9",
+   "date": "2026-10-28",
+   "subject": "Add tests to get back to 100% line/branch coverage",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f0faf85312",
+   "date": "2026-10-28",
+   "subject": "Skip coverage for load-time only branches",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "739c2f3994",
+   "date": "2026-10-28",
+   "subject": "Drop the Covered group from coverage",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5241462e7f",
+   "date": "2026-10-28",
+   "subject": "Update coverage code to support simplecov 1.x",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9475eb0beb",
+   "date": "2026-10-28",
+   "subject": "Support rack.request.config :authority key",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8de49de016",
+   "date": "2026-10-28",
+   "subject": "Support rack.request.config :multipart_parser",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "412b7e5250",
+   "date": "2026-10-19",
+   "subject": "Document rake test command consistently",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a9833c8f3b",
+   "date": "2026-09-08",
+   "subject": "Copy missing 3.2.7, 3.1.22 and 2.2.24 entries to changelog. (#2506)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2c98a0385c",
+   "date": "2026-09-07",
+   "subject": "Rescue `Rack::BadRequest` in `Rack::MethodOverride`. (#2505)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8bf4eb0784",
+   "date": "2026-08-13",
+   "subject": "Allow disabling the query bytesize limit via nil",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e76e40c1a4",
+   "date": "2026-08-14",
+   "subject": "Fix UploadedFile changelog references",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ad27aed513",
+   "date": "2026-08-14",
+   "subject": "Require Ruby 2.7.3 and remove `ruby2_keywords`. (#2499)",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "c9145c9adc",
+   "date": "2026-08-13",
+   "subject": "Enable warnings for test:regular",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2b0f5aae32",
+   "date": "2026-08-13",
+   "subject": "Remove unused local variable in spec",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4693b47c17",
+   "date": "2026-08-13",
+   "subject": "Update version support section of README",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8dda0fa7eb",
+   "date": "2026-08-13",
+   "subject": "Bump actions/dependency-review-action from 4 to 5",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f5e600409e",
+   "date": "2026-08-13",
+   "subject": "Bump actions/upload-pages-artifact from 4 to 5",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "41b9007ca6",
+   "date": "2026-08-13",
+   "subject": "Switch some multipart specs to test the entire params hash (#2457)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2c1eb195eb",
+   "date": "2026-08-13",
+   "subject": "Make `Rack::Request` shape friendly (#2461)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c58853d56c",
+   "date": "2026-08-13",
+   "subject": "Mention query parser limits can affect request bodies in README (#2460)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "dc83fc006c",
+   "date": "2026-08-13",
+   "subject": "Add getting started with Rack guide. (#2438)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7ff327f48d",
+   "date": "2026-08-12",
+   "subject": "Allow configuring forwarded_priority/x_forwarded_proto_priority via rack.request.config",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9e69dde8d6",
+   "date": "2026-08-12",
+   "subject": "Allow Rack::Request query parser to be set via rack.request.config",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f76f416f0c",
+   "date": "2026-08-12",
+   "subject": "Add Rack::Request#config_value private method",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3f003e049f",
+   "date": "2026-08-12",
+   "subject": "Switch rack.request.trusted_proxy to rack.request.config",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b48e0303a6",
+   "date": "2026-07-31",
+   "subject": "Make TempfileReaper compatible with Ractors (#2489)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "dcb696234a",
+   "date": "2026-07-30",
+   "subject": "Make rack/ractorize idempotent (#2488)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0a07b6e74c",
+   "date": "2026-07-13",
+   "subject": "Add support for HTTP `QUERY` method. (#2474)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0e454ec4cd",
+   "date": "2026-07-13",
+   "subject": "Cleanup unused requires (#2479)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f52cf2d2fd",
+   "date": "2026-07-10",
+   "subject": "Add opt-in Ractor compat via rack/ractorize (#2480)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "af7f4d00ea",
+   "date": "2026-07-08",
+   "subject": "Fix CHANGELOG for TEMPFILE_FACTORY Ractor compat",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f1a240d07f",
+   "date": "2026-07-08",
+   "subject": "Enable configuring MethodOverride Ractor safely (#2475)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "bd9db1ac67",
+   "date": "2026-07-08",
+   "subject": "Remove guard for requiring Multipart in Request (#2478)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "046a7051c5",
+   "date": "2026-07-08",
+   "subject": "Limit rdoc version to < 8 to attempt to fix CI issue on jruby-head (#2476)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1e622323fe",
+   "date": "2026-06-11",
+   "subject": "Freeze more internal constants and improve Ractor compatibility (#2428)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "63fe9e568e",
+   "date": "2026-06-05",
+   "subject": "Make Rack::Files ractor safe. (#2469)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1551230b98",
+   "date": "2026-05-02",
+   "subject": "Remove unused local variables in specs",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "85a7ae09cc",
+   "date": "2026-04-30",
+   "subject": "Consider forwarded_priority and x_forwarded_proto_priority for x-forwarded-ssl",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "3628cea311",
+   "date": "2026-04-28",
+   "subject": "Fix the mime type for .pem",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "68fbb71d88",
+   "date": "2026-04-28",
+   "subject": "Add Rack::Request#headers for getting access to HTTP headers",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "343fe66ebf",
+   "date": "2026-04-28",
+   "subject": "Do not ignore Ruby 2.4/2.5 errors in CI",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "96beb21959",
+   "date": "2026-04-24",
+   "subject": "fix: Use Minitest must_raise correctly and handle error message",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ca8a404704",
+   "date": "2026-04-03",
+   "subject": "Fix `FORWARDED` typo.",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "70f592e454",
+   "date": "2026-04-02",
+   "subject": "Restore Ruby 2.4/2.5 compatibility",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b5dd897dc5",
+   "date": "2026-04-02",
+   "subject": "Clarify timing of patch releases and advisories",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8d618f8377",
+   "date": "2026-04-02",
+   "subject": "Update changelog.",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8548330377",
+   "date": "2026-04-01",
+   "subject": "Undeprecate Rack::Auth::AbstractRequest#request",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8bf1049837",
+   "date": "2026-04-01",
+   "subject": "Fix typo in test.",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ebc7a8106b",
+   "date": "2026-04-01",
+   "subject": "Fix test expectation.",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6cb140f6f9",
+   "date": "2026-04-01",
+   "subject": "Add Ruby v4.0 to external tests.",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "bc74e65306",
+   "date": "2026-04-01",
+   "subject": "Implement OBS unfolding for multipart requests per RFC 5322 2.2.3",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b26a3148f2",
+   "date": "2026-04-01",
+   "subject": "Limit the number of quoted escapes during multipart parsing",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "263c86766d",
+   "date": "2026-04-01",
+   "subject": "Add Content-Length size check in Rack::Multipart::Parser",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6d434bbccd",
+   "date": "2026-04-01",
+   "subject": "Fix root prefix bug in Rack::Static",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cee26c217a",
+   "date": "2026-04-01",
+   "subject": "Only do a simple substitution on the x-accel-mapping paths",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "32d583c69f",
+   "date": "2026-04-01",
+   "subject": "Change Rack::Request::AUTHORITY to only match RFC allowed characters",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "7bb45b0839",
+   "date": "2026-04-01",
+   "subject": "Use a default limit of 100 byte ranges",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8979a1689b",
+   "date": "2026-04-01",
+   "subject": "Use `String#bytesize` for `Content-Length` in error responses.",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d3fd399641",
+   "date": "2026-04-01",
+   "subject": "Fix `header_rules` bypass via URL-encoded paths.",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d2d6c7c8ae",
+   "date": "2026-04-01",
+   "subject": "Bump actions/deploy-pages from 4 to 5",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "84af7babe5",
+   "date": "2026-03-31",
+   "subject": "Raise error for multipart requests with multiple boundary parameters",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "979fecda76",
+   "date": "2026-03-31",
+   "subject": "Parse Forwarded header instead of using regexp scan",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "ca0c4d9f52",
+   "date": "2026-03-31",
+   "subject": "Avoid O(n^2) algorithm in Rack::Utils.select_best_encoding",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "83fff58206",
+   "date": "2026-03-31",
+   "subject": "Add nil guards in multipart parser for missing semicolon and equals",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "939f2f81b6",
+   "date": "2026-03-31",
+   "subject": "Escape non-printable characters in dump_exception output",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b65da3a298",
+   "date": "2026-03-31",
+   "subject": "Add missing releases to changelog.",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c9f5565942",
+   "date": "2026-03-31",
+   "subject": "Root directory disclosure via unescaped regex interpolation in `Rack::Directory`.",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e20172c6e1",
+   "date": "2026-03-27",
+   "subject": "Remove incorrect documentation for Rack::Request",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2920b8380e",
+   "date": "2026-03-11",
+   "subject": "Avoid unnecessary gsub in Rack::ShowExceptions",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a3a836aa25",
+   "date": "2026-03-11",
+   "subject": "Use \\A instead of ^ when matching beginning of string",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "75c5745c28",
+   "date": "2026-02-16",
+   "subject": "Prevent directory traversal via root prefix bypass.",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f2f225f297",
+   "date": "2026-02-16",
+   "subject": "XSS injection via malicious filename in `Rack::Directory`.",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  }
+ ]
+}

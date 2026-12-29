@@ -1,6 +1,6 @@
 """Replay merged changes from a real project and show what Mendhold would have said.
 
-    python bench/replay.py CLONE [--last N] [--commits SHA ...] [--seconds N]
+    python bench/replay.py CLONE [--last N] [--skip N] [--commits SHA ...] [--seconds N]
 
 Each commit on the main line is treated as a pull request against its first parent.
 """
@@ -16,6 +16,7 @@ import mendhold as m  # noqa: E402
 p = argparse.ArgumentParser()
 p.add_argument("clone")
 p.add_argument("--last", type=int, default=100)
+p.add_argument("--skip", type=int, default=0)
 p.add_argument("--commits", nargs="*", default=[])
 p.add_argument("--seconds", type=float, default=55)
 a = p.parse_args()
@@ -24,7 +25,7 @@ repo = m.Repo(a.clone)
 if a.commits:
     shas = [repo.git("rev-parse", x).strip() for x in a.commits]
 else:
-    shas = repo.git("log", "--first-parent", f"-n{a.last}", "--format=%H", "HEAD").split()
+    shas = repo.git("log", "--first-parent", f"-n{a.last}", f"--skip={a.skip}", "--format=%H", "HEAD").split()
 start, done, blocked, noticed, slowest = time.time(), 0, 0, 0, 0
 for sha in shas:
     if time.time() - start > a.seconds:

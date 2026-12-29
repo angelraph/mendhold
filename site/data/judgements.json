@@ -1,5 +1,11 @@
 {
   "fa99a21461": { "right": true, "why": "The change deliberately removed handling that an earlier fix had added. The author meant it, so they would add an allow line." },
-  "30294b48c3": { "right": false, "why": "A library upgrade renamed a type. The code went back to how it looked before the fix, but the fix's purpose was not lost." },
-  "b8dc4d7dc9": { "right": false, "why": "The fix moved into a new helper function and was shortened on the way, so Mendhold did not recognise it." }
+  "e38188e9e2": { "right": true, "why": "The project dropped Python 3.10, so its workaround for Python 3.10 went too. The author meant it, so they would add an allow line." },
+  "c3535905c7": { "right": true, "why": "The earlier fix had broken something else. This change removed it and fixed the problem another way." },
+  "d959898db2": { "right": true, "why": "The change deliberately turned off by default what the earlier fix had added. The author meant it, so they would add an allow line." },
+  "fd628095d7": { "right": true, "why": "The change deliberately removed the earlier fix, so that extra slashes at the start of a path are kept." },
+  "e2b508de36": { "right": true, "why": "The earlier fix was a workaround. This change solved the cause and removed it on purpose." },
+  "e86bdaf4c9": { "right": false, "why": "This change was itself a repair. It put back the fix that #5636 had removed, and Mendhold took that for undoing #5636." },
+  "2b030fc311": { "right": false, "why": "The fix was moved within the same function and rewritten to cover more cases. Mendhold did not recognise it." },
+  "30294b48c3": { "right": false, "why": "A library upgrade renamed a type. The code went back to how it looked before the fix, but the fix's purpose was not lost." }
 }

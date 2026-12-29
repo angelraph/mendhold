@@ -1,0 +1,806 @@
+{
+ "repo": "caddyserver/caddy",
+ "asked": 100,
+ "changes": [
+  {
+   "sha": "4c0e855641",
+   "date": "2026-12-29",
+   "subject": "httpcaddyfile: escape placeholder values in the redir html page (#8416)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d9c996c286",
+   "date": "2026-12-29",
+   "subject": "caddyhttp: expose negotiated TLS curve as placeholder and log field (#8407)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "24cfdbe854",
+   "date": "2026-12-29",
+   "subject": "Fix http3 unregistered network (#8600)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5df620acab",
+   "date": "2026-12-29",
+   "subject": "fileserver: skip globbing literal try_files paths (#8552)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b69c3b0be4",
+   "date": "2026-12-29",
+   "subject": "logging: apply set_cookie filter when Go rejects the cookie value (#8429)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "75f23a800e",
+   "date": "2026-12-28",
+   "subject": "caddyhttp: parse bracketed IPv6 entries in client IP headers (#8472)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2b4e8f708e",
+   "date": "2026-12-29",
+   "subject": "reverseproxy: forward ResponseWriter to fallback in query and header selection policies (#8561)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cf1b9374e4",
+   "date": "2026-12-28",
+   "subject": "fastcgi: don't redirect scripts matched through directory index (#8588)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5d7ae8cad6",
+   "date": "2026-12-24",
+   "subject": "templates: Track httpInclude recursion depth in request context (#8501)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "6c1513f4e6",
+   "date": "2026-12-24",
+   "subject": "caddyfile: close heredocs only on a line-initial marker (#8332)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0d0d8ee24b",
+   "date": "2026-12-24",
+   "subject": "reverseproxy: clear TransferEncoding when request body is fully buffered (#8489)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d1655b2fb1",
+   "date": "2026-12-24",
+   "subject": "caddyconfig: fix panic on Set after WithoutFile (#8448)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "999a9287d6",
+   "date": "2026-12-24",
+   "subject": "fastcgi: look up the directory index only once (#8582)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1971eb8bca",
+   "date": "2026-12-24",
+   "subject": "caddyhttp: fix escaped path matcher edge cases (#8584)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "83f9e86eeb",
+   "date": "2026-12-24",
+   "subject": "logging: apply log filters to all OTLP fields (#8586)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ae8002e355",
+   "date": "2026-12-24",
+   "subject": "reverseproxy: don't copy Content-Length in copy_response_headers (#8310)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fe0886e46e",
+   "date": "2026-12-24",
+   "subject": "caddyfile: avoid panic importing block-placeholder snippet (#8517)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "1a4febb9ca",
+   "date": "2026-12-24",
+   "subject": "caddyauth: reject argon2id hashes with t=0 or p=0 (#8433)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ea85fc5cc8",
+   "date": "2026-12-24",
+   "subject": "caddyhttp: build http_redirect Location from RequestURI (#8293) (#8455)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "be8104acc5",
+   "date": "2026-12-24",
+   "subject": "logging: export logs with OpenTelemetry (#8385)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "924072a1ea",
+   "date": "2026-12-24",
+   "subject": "caddyhttp: resolve escaped dot segments and slashes in path matcher (#8547)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fca10e4c9a",
+   "date": "2026-12-24",
+   "subject": "caddyhttp: reject dot segments in root values (#8548)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "90e7e09895",
+   "date": "2026-12-24",
+   "subject": "fileserver: add regression tests for backslash in canonical redirect (#8443)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0d4b065194",
+   "date": "2026-12-24",
+   "subject": "caddyhttp: fold only ASCII in the strict SNI-Host check (#8538)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "17e50205ef",
+   "date": "2026-12-24",
+   "subject": "caddyhttp: report missing cookie placeholders as null (#8482)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cfffef0320",
+   "date": "2026-12-24",
+   "subject": "caddyhttp: report hijacked responses from FlushError (#8425)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5e8b49ad6f",
+   "date": "2026-12-20",
+   "subject": "caddytls: add secp256r1mlkem768 and secp384r1mlkem1024 curve names (#8497)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e3688c69f5",
+   "date": "2026-12-20",
+   "subject": "ci: Use pull_request for the release proposal tracker (#8565)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1fdb3d9547",
+   "date": "2026-12-20",
+   "subject": "cmd: Fix envfile parsing of quoted values containing '#' (#8563)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c36cd0918d",
+   "date": "2026-12-20",
+   "subject": "Use the running test executable for the systemd integration helper (#8493)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e3716ae16d",
+   "date": "2026-12-19",
+   "subject": "chore: upgrade smallstep/certificates to v0.31.0 and go.step.sm/crypto to v0.96.0 (#8551)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "93a4eda3ce",
+   "date": "2026-12-18",
+   "subject": "update quic-go to v0.66.0 (#8456)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fd83c543f0",
+   "date": "2026-12-18",
+   "subject": "go.mod: update golang.org/x/net to v0.64.0 (#8546)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "14ba53996a",
+   "date": "2026-12-18",
+   "subject": "caddyhttp, caddytls: annotate gosec G602 and G402 false positives (#8555)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "23ef0d17ec",
+   "date": "2026-12-02",
+   "subject": "headers: copy values before replacing (#8491)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "679806f92d",
+   "date": "2026-11-24",
+   "subject": "CONTRIBUTING: fix stale CLA link (#8453)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "edcdfa0ed8",
+   "date": "2026-11-19",
+   "subject": "fix: v2.11.9: clearing a handler read deadline installs read_body as a hard deadline, truncating responses of requests l",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "16618f454c",
+   "date": "2026-11-18",
+   "subject": "caddytls: restore SNI conn-policy fast-path, keep first-match order (#8373)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7ce9f08237",
+   "date": "2026-11-14",
+   "subject": "cmd: normalize storage archive paths on Windows (#8410)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "098cc69fe4",
+   "date": "2026-11-14",
+   "subject": "reverseproxy: pick the health check scheme by the port it connects to (#8395)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7591cff1fb",
+   "date": "2026-11-11",
+   "subject": "rewrite: escape regexp captures in rewritten paths",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f4c634f0ed",
+   "date": "2026-11-11",
+   "subject": "rewrite: canonicalize paths changed by URI rewrites",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7a58576d34",
+   "date": "2026-11-11",
+   "subject": "reverseproxy: keep empty unknown-length request bodies retryable",
+   "undone": 0,
+   "noted": 3,
+   "fixes": []
+  },
+  {
+   "sha": "0c7629e52b",
+   "date": "2026-11-11",
+   "subject": "caddyhttp: verify CEL pattern provenance and satisfy lint",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9fca4b8ab8",
+   "date": "2026-11-11",
+   "subject": "caddyhttp: keep runtime CEL matcher arguments literal",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "13ae3457cf",
+   "date": "2026-11-11",
+   "subject": "caddyhttp: reject opaque targets before routing and proxying",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2ee6bdf837",
+   "date": "2026-11-11",
+   "subject": "reverseproxy: align trailer tests with consumed-stream retry safety",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d52d097109",
+   "date": "2026-11-11",
+   "subject": "reverseproxy: fix buffered body ownership and unsafe retries",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "7cc0460738",
+   "date": "2026-11-11",
+   "subject": "httpcaddyfile: update nested-route fixture to retain all handlers",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "09630fa5fa",
+   "date": "2026-11-11",
+   "subject": "caddyhttp: sanitize header aliases before request validation",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7593fd002f",
+   "date": "2026-11-11",
+   "subject": "rewrite: clean paths before regexp replacement changes depth",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9461da6583",
+   "date": "2026-11-11",
+   "subject": "caddytls: preserve regexp quantifiers during placeholder expansion",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b0731f7d2a",
+   "date": "2026-11-11",
+   "subject": "httpcaddyfile: allocate route groups across named and site routes",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "ec849f542c",
+   "date": "2026-11-11",
+   "subject": "httpcaddyfile: preserve all handlers in simplified named routes",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "13d000e010",
+   "date": "2026-11-11",
+   "subject": "fileserver: anchor file-match paths relative to root",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "32bb6603b2",
+   "date": "2026-11-11",
+   "subject": "caddytls: normalize automation policy selection",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7ed32623a6",
+   "date": "2026-11-11",
+   "subject": "caddytls: handle absent on-demand permission",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "6346f043fc",
+   "date": "2026-11-11",
+   "subject": "caddytls: block unprotected manager fallback",
+   "undone": 0,
+   "noted": 3,
+   "fixes": []
+  },
+  {
+   "sha": "0c37a20697",
+   "date": "2026-11-11",
+   "subject": "caddytls: honor CA-pool TLS server name",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "48bf07591a",
+   "date": "2026-11-11",
+   "subject": "caddy: run OnCancel callbacks and restore std logger on reload",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cffa6a0e8a",
+   "date": "2026-11-11",
+   "subject": "logging: filter typed string and certificate SAN arrays",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ebfc03a7b6",
+   "date": "2026-11-11",
+   "subject": "caddyhttp: preserve invalid UTF-8 bytes throughout path matching",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "c3fab6576f",
+   "date": "2026-11-11",
+   "subject": "caddyhttp: keep escaped path cursor at wildcard span start",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3c65959560",
+   "date": "2026-11-11",
+   "subject": "rewrite: escape decoded original and component path placeholders",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fc6c202ea6",
+   "date": "2026-11-11",
+   "subject": "rewrite: canonicalize paths after substring and regexp replacement",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fe69f5da2d",
+   "date": "2026-11-11",
+   "subject": "caddyhttp: enforce bounded host metric labels on HTTPS",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "927eb48c21",
+   "date": "2026-11-11",
+   "subject": "headers: compile dynamic replacement regexes once per operation",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "a6af063626",
+   "date": "2026-11-11",
+   "subject": "caddyauth: cache only successful password comparisons",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3fea1cc800",
+   "date": "2026-11-11",
+   "subject": "cmd: validate storage archive entries before import",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f458aa0081",
+   "date": "2026-11-10",
+   "subject": "caddyhttp: fix min_rate credit overflow on transfers over 9.2 GB (#8396)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a97bc460cf",
+   "date": "2026-11-10",
+   "subject": "fileserver: hide the config directory when it is relative (#8398)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8a6ab2b7bb",
+   "date": "2026-11-10",
+   "subject": "caddytls: require a trust pool for client cert verification modes (#8394)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3e05c4ddf0",
+   "date": "2026-11-10",
+   "subject": "fileserver: preserve root directory matching in try_files (#8391)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9ea3108377",
+   "date": "2026-11-09",
+   "subject": "testing: remove temp file + stylistic edits (#8389)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fcfdef43c5",
+   "date": "2026-11-09",
+   "subject": "fileserver: apply slash rules to fallback entry (#8387)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8822b60863",
+   "date": "2026-11-08",
+   "subject": "fastcgi: rewrite to index.php only if it exists (#8372)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b30c019341",
+   "date": "2026-11-08",
+   "subject": "fastcgi: split script path at segment boundary (#8386)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "af4d0c37d4",
+   "date": "2026-11-08",
+   "subject": "fileserver: ignore case for literal hide entries (#8378)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b426776cc7",
+   "date": "2026-11-09",
+   "subject": "filesystems: forward optional fs interfaces (#8388)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5bd0b9355d",
+   "date": "2026-11-09",
+   "subject": "fileserver: reject regular files addressed with a trailing separator (#8379)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e3271947ee",
+   "date": "2026-11-08",
+   "subject": "reverseproxy: preserve weights among available upstreams (#8380)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "daa74db1d1",
+   "date": "2026-11-08",
+   "subject": "caddytls: sync ech publication history to the ech configs (#8376)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2563d48326",
+   "date": "2026-11-08",
+   "subject": "caddyfile: reject site blocks with unbalanced braces (#8375)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "553b62c3f3",
+   "date": "2026-11-08",
+   "subject": "reverseproxy: send every close message before closing tunnel connections (#8371)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9b07062e9b",
+   "date": "2026-11-07",
+   "subject": "fileserver: test hide against Windows trailing dot and space aliases (#8377)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "31f9f0cb99",
+   "date": "2026-11-07",
+   "subject": "build(deps): update vulnerable deps (#8368)",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "b3d67c861d",
+   "date": "2026-11-06",
+   "subject": "reverseproxy: set a write deadline on websocket close messages (#8309)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0da7b08e81",
+   "date": "2026-11-06",
+   "subject": "reverseproxy: remove unreachable isBidirectionalStream (#8366)",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "f4d9826bf2",
+   "date": "2026-11-05",
+   "subject": "reverseproxy: simplify WebSocket header handling (#8365)",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "abde11bc1f",
+   "date": "2026-11-05",
+   "subject": "tests: stabilise HTTP/2 idle timeout test (#8351)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a0cb97b322",
+   "date": "2026-11-05",
+   "subject": "reverseproxy: preserve RFC WebSocket key casing (#8363)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "dcad5b2359",
+   "date": "2026-11-05",
+   "subject": "reverseproxy: remove parsed client key during extended CONNECT downgrade (#8297) (#8360)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3d005442e4",
+   "date": "2026-11-04",
+   "subject": "fastcgi: reject paths whose escaped form selects another script (#8357)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "70dca34a36",
+   "date": "2026-11-04",
+   "subject": "fastcgi: let configured env variables override request headers (#8358)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c8492563ee",
+   "date": "2026-11-04",
+   "subject": "caddyhttp: presize buffers in hot paths to reduce allocations (#7842)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7145e5eba8",
+   "date": "2026-11-04",
+   "subject": "fastcgi: reject Win 8.3 aliases and alt data streams paths (#8356)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "bd56cc1748",
+   "date": "2026-11-04",
+   "subject": "fastcgi: take HTTP_HOST from the routed host only (#8355)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "cf1b1121e7",
+   "date": "2026-11-04",
+   "subject": "httpcaddyfile: add Helper.IsNamedRoute (#8354)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b5d67d6540",
+   "date": "2026-11-04",
+   "subject": "fileserver: only match a dir when the pattern ends by / (#8352)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fbfc061e70",
+   "date": "2026-11-04",
+   "subject": "caddyhttp: detach streams at the server writer boundary (#8346)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  }
+ ]
+}

@@ -1,0 +1,806 @@
+{
+ "repo": "tornadoweb/tornado",
+ "asked": 100,
+ "changes": [
+  {
+   "sha": "e58d19ff02",
+   "date": "2026-12-23",
+   "subject": "Merge pull request #4005 from bdarnell/security-md",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e57c0f3128",
+   "date": "2026-12-22",
+   "subject": "Merge pull request #4003 from bdarnell/claude/project-thread-2nv366",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "535cf02a3e",
+   "date": "2026-12-22",
+   "subject": "Merge pull request #3998 from bdarnell/claude/project-thread-2nv366",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "b0da0118cd",
+   "date": "2026-12-21",
+   "subject": "Merge pull request #3999 from bdarnell/claude/project-thread-zm3uuj",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e8e2eaef52",
+   "date": "2026-12-15",
+   "subject": "Merge pull request #3991 from bdarnell/claude/project-thread-3zv8os",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b9c445c889",
+   "date": "2026-12-14",
+   "subject": "Merge pull request #3989 from bdarnell/claude/project-thread-m2cftw",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3e051be75c",
+   "date": "2026-12-09",
+   "subject": "Merge pull request #3981 from bdarnell/claude/project-thread-4f9xnx-tls-groups",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "124cc0aad8",
+   "date": "2026-12-09",
+   "subject": "Merge pull request #3980 from bdarnell/claude/project-thread-4f9xnx-defaults-body-producer",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a0dd0063dd",
+   "date": "2026-12-09",
+   "subject": "Merge pull request #3979 from bdarnell/claude/project-thread-4f9xnx-routing-docs",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "70d16e8492",
+   "date": "2026-12-09",
+   "subject": "Merge pull request #3978 from bdarnell/claude/project-thread-4f9xnx-tcpserver-leak",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3317596d55",
+   "date": "2026-12-09",
+   "subject": "Merge pull request #3977 from bdarnell/claude/project-thread-4f9xnx-xsrf-deprecation",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "97792fe183",
+   "date": "2026-12-09",
+   "subject": "Merge pull request #3976 from bdarnell/claude/project-thread-4f9xnx-request-args",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "7bb79a9360",
+   "date": "2026-12-08",
+   "subject": "Merge pull request #3973 from bdarnell/claude/project-thread-9ehvc0",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d179883f36",
+   "date": "2026-12-07",
+   "subject": "Merge pull request #3972 from bdarnell/claude/project-thread-4cu5ut",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1c62eb5267",
+   "date": "2026-12-06",
+   "subject": "Merge pull request #3969 from bdarnell/claude/project-thread-6vra6v",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4a6a98dfd1",
+   "date": "2026-12-06",
+   "subject": "Merge pull request #3963 from bdarnell/claude/project-thread-afdaky",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "3dd772bc4c",
+   "date": "2026-12-06",
+   "subject": "Merge pull request #3968 from tornadoweb/dependabot/pip/filelock-4.3.0",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "378bb5b97d",
+   "date": "2026-12-03",
+   "subject": "Merge pull request #3964 from tornadoweb/dependabot/github_actions/actions-major-81b4c7c469",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ff863f38b0",
+   "date": "2026-12-02",
+   "subject": "Merge pull request #3960 from bdarnell/license-classifier",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7b9fcc7a39",
+   "date": "2026-12-02",
+   "subject": "Merge pull request #3962 from bdarnell/claude/project-thread-w30den",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a6adcb1bd9",
+   "date": "2026-12-02",
+   "subject": "Merge pull request #3961 from bdarnell/claude/project-thread-w30den",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "104fdd1907",
+   "date": "2026-12-02",
+   "subject": "Merge pull request #3957 from bdarnell/claude/project-thread-oanb9o",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "dfb0d0b01b",
+   "date": "2026-12-02",
+   "subject": "Merge pull request #3959 from bdarnell/claude/project-thread-79g7cv",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "06b2c23613",
+   "date": "2026-12-02",
+   "subject": "Merge pull request #3958 from bdarnell/claude/project-thread-lehcgj-master",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "14e5cac9cf",
+   "date": "2026-11-30",
+   "subject": "Merge pull request #3951 from bdarnell/claude/project-thread-qifevp",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "832a16c975",
+   "date": "2026-11-30",
+   "subject": "Merge pull request #3949 from bdarnell/claude/project-thread-u6d3gl",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "dbaa6c5bc9",
+   "date": "2026-11-27",
+   "subject": "Merge pull request #3940 from bdarnell/claude/project-thread-oc50jn",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c43fb52ee8",
+   "date": "2026-11-25",
+   "subject": "Merge pull request #3939 from bdarnell/claude/project-thread-vrr3ex",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3b912542d8",
+   "date": "2026-11-25",
+   "subject": "Merge pull request #3938 from bdarnell/claude/project-thread-tw5f9a",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8a4e5a12cb",
+   "date": "2026-11-25",
+   "subject": "Merge pull request #3937 from bdarnell/claude/project-thread-eoml46",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4dfd6a5092",
+   "date": "2026-11-25",
+   "subject": "Merge pull request #3935 from bdarnell/claude/project-thread-qd0906",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d0e4d79c5e",
+   "date": "2026-11-25",
+   "subject": "Merge pull request #3936 from bdarnell/claude/project-thread-eoml46",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8131e14cfe",
+   "date": "2026-11-25",
+   "subject": "Merge pull request #3934 from bdarnell/claude/project-thread-8zv3r0",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "749ab20829",
+   "date": "2026-11-24",
+   "subject": "Merge pull request #3933 from bdarnell/claude/project-thread-fa7dii",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "61e89367ae",
+   "date": "2026-11-24",
+   "subject": "Merge pull request #3932 from bdarnell/contributing",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b7c60d797c",
+   "date": "2026-11-24",
+   "subject": "Merge pull request #3925 from xhl123XHL352/xhl/explain-event-loop-cleanup-3292",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4f71b97f06",
+   "date": "2026-11-24",
+   "subject": "Merge pull request #3910 from ansh-rohilla/iostream-downgrade-server-tls-alert-log-3347",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a72a343abd",
+   "date": "2026-11-24",
+   "subject": "Merge pull request #3907 from BlueX888/contrib/ws-client-handshake-validation",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "73823edafa",
+   "date": "2026-11-23",
+   "subject": "Merge pull request #3924 from bdarnell/claude/project-thread-xk2sto",
+   "undone": 0,
+   "noted": 4,
+   "fixes": []
+  },
+  {
+   "sha": "463ba30f54",
+   "date": "2026-11-23",
+   "subject": "Merge pull request #3809 from bdarnell/cross-origin-default",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c7afbeaa15",
+   "date": "2026-11-23",
+   "subject": "Merge pull request #3909 from ansh-rohilla/deprecate-signed-value-v1-3908",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "25ffc01842",
+   "date": "2026-11-23",
+   "subject": "Merge pull request #3853 from ansh-rohilla/validate-headers-reason-phrase",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "2bef3a503f",
+   "date": "2026-11-23",
+   "subject": "Merge pull request #3920 from bdarnell/claude/project-thread-49qyyr",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a6d0b2e7fc",
+   "date": "2026-11-20",
+   "subject": "Merge pull request #3912 from Ganesh1729-ui/fix-static-file-no-mtime",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "871dfdc2b1",
+   "date": "2026-11-20",
+   "subject": "Merge pull request #3914 from Ganesh1729-ui/fix-periodic-callback-timedelta",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4c67c6e32b",
+   "date": "2026-11-20",
+   "subject": "Merge pull request #3760 from mokashang/refactor/read-until-close-partial-loop",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "9d303eb4db",
+   "date": "2026-11-20",
+   "subject": "Merge pull request #3843 from pei711/contrib/fix-urlencoded-prefix-match",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c234696207",
+   "date": "2026-11-20",
+   "subject": "Merge pull request #3902 from BlueX888/contrib/httpheaders-setitem-validation",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "494aee6cd8",
+   "date": "2026-11-20",
+   "subject": "Merge pull request #3911 from bdarnell/claude/project-thread-6r0uin",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3bdace81ef",
+   "date": "2026-11-19",
+   "subject": "asyncio: Handle removed event loop policy in Python 3.16",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4ed17ba796",
+   "date": "2026-11-19",
+   "subject": "web: verify version 1 signed values with key version 1 when cookie_secret is a dict",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "78e44a8e31",
+   "date": "2026-11-19",
+   "subject": "Merge pull request #3770 from widechaos/fix-cancelled-context-acquisition",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9f1473b0b6",
+   "date": "2026-11-18",
+   "subject": "Merge pull request #3904 from bdarnell/claude/project-thread-qoatyy",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7e747ebc2a",
+   "date": "2026-11-18",
+   "subject": "Merge pull request #3789 from sergioperezcheco/fix/absolute-parent-template-directives",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b3fcb15c28",
+   "date": "2026-11-18",
+   "subject": "Merge pull request #3815 from sergioperezcheco/fix/b-client-tls-warning-20261016",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fd975347f5",
+   "date": "2026-11-18",
+   "subject": "Merge pull request #3903 from bdarnell/claude/project-thread-x60blm",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8819e1c7a5",
+   "date": "2026-11-18",
+   "subject": "Merge pull request #3864 from mmporong/fix-xheaders-bracketed-ipv6",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8c9c8d3a86",
+   "date": "2026-11-18",
+   "subject": "Merge pull request #3899 from bdarnell/claude/project-thread-5vh4lc",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "346e8f2e8d",
+   "date": "2026-11-18",
+   "subject": "Merge pull request #3898 from bdarnell/claude/project-thread-5vh4lc-fuzz",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "54ef9fb6f1",
+   "date": "2026-11-17",
+   "subject": "Merge pull request #3875 from mohsinaliwork686-rgb/gzip-vary-after-content-type",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b19c2851c4",
+   "date": "2026-11-17",
+   "subject": "Merge pull request #3865 from mohsinaliwork686-rgb/wsgi-host-port",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2bc285444b",
+   "date": "2026-11-17",
+   "subject": "Merge pull request #3895 from farisbasha/docs-pycurl-link",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "af5868637a",
+   "date": "2026-11-17",
+   "subject": "docs: fix Sphinx directives in OAuth2Mixin.oauth2_request (#3856)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5466398b1f",
+   "date": "2026-11-17",
+   "subject": "Merge pull request #3855 from DresdenGman/fix-902-allow-header",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "52a6b9ecad",
+   "date": "2026-11-17",
+   "subject": "Merge pull request #3896 from bdarnell/claude/project-thread-34srvm",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4757078f3b",
+   "date": "2026-11-17",
+   "subject": "Merge pull request #3841 from wleeaf/static-file-if-range",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3e2af68c5e",
+   "date": "2026-11-17",
+   "subject": "Merge pull request #3837 from nk-batman21/fix-url-credentials-decoding",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "2965a72706",
+   "date": "2026-11-16",
+   "subject": "Merge pull request #3894 from bdarnell/raw-redirect-test",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "37fdac755d",
+   "date": "2026-11-16",
+   "subject": "Merge pull request #3892 from bdarnell/claude/testing-plan-7dwxbg",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "259a03a47c",
+   "date": "2026-11-16",
+   "subject": "Merge pull request #3891 from bdarnell/security-md",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fb86c67ceb",
+   "date": "2026-11-16",
+   "subject": "Merge pull request #3888 from bdarnell/claude/testing-plan-7dwxbg",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "48f6645edf",
+   "date": "2026-11-13",
+   "subject": "Merge pull request #3873 from bdarnell/claude/project-thread-rdyj8b",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ae48b7b460",
+   "date": "2026-11-13",
+   "subject": "Merge pull request #3887 from bdarnell/claude/redirect-errors-3692",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e2769cfa33",
+   "date": "2026-11-13",
+   "subject": "Merge pull request #3886 from bdarnell/claude/project-thread-9e6n62",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "66f7a15ae5",
+   "date": "2026-11-13",
+   "subject": "Merge pull request #3882 from bdarnell/windows-test",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d323b160bd",
+   "date": "2026-11-13",
+   "subject": "Merge pull request #3885 from bdarnell/claude/project-thread-sg9ysa",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1d790afd31",
+   "date": "2026-11-12",
+   "subject": "Merge pull request #3880 from ansh-rohilla/fix/circlerefs-close-connections-3879",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6ef5ce8ee5",
+   "date": "2026-11-09",
+   "subject": "Merge pull request #3878 from bdarnell/claude/project-thread-q0ul96",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "60f4141394",
+   "date": "2026-11-08",
+   "subject": "Merge pull request #3872 from bdarnell/claude/project-thread-qixmoz",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6530be98e3",
+   "date": "2026-11-06",
+   "subject": "Merge pull request #3863 from bdarnell/claude/project-thread-u5fd9v",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6be21b4503",
+   "date": "2026-11-06",
+   "subject": "Merge pull request #3836 from JackyHsu-X/fix/form-content-type-case",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d64098ff75",
+   "date": "2026-11-06",
+   "subject": "Merge pull request #3830 from b84330808/wsgi-head-body",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b785a7b226",
+   "date": "2026-11-06",
+   "subject": "Merge pull request #3862 from bdarnell/claude/pickle-http-errors",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e2a0e32d13",
+   "date": "2026-11-06",
+   "subject": "Merge pull request #3861 from bdarnell/claude/project-thread-9piupy",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "66652401e8",
+   "date": "2026-11-06",
+   "subject": "Merge pull request #3860 from bdarnell/claude/project-thread-rdyj8b",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "f0c030b5f1",
+   "date": "2026-11-06",
+   "subject": "Merge pull request #3849 from b84330808/autoreload-find-spec",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d75a2c4097",
+   "date": "2026-11-06",
+   "subject": "Merge pull request #3842 from pei711/contrib/fix-set-cookie-space",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "eee016f1d2",
+   "date": "2026-11-06",
+   "subject": "Merge pull request #3859 from bdarnell/locale-encoding",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "771fb7cf41",
+   "date": "2026-11-06",
+   "subject": "Merge pull request #3808 from sergioperezcheco/fix/locale-aware-date-formatting",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "02016db0ca",
+   "date": "2026-11-06",
+   "subject": "Merge pull request #3693 from Sanjays2402/fix/static-file-growth-content-length",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3ab3a34ec4",
+   "date": "2026-11-06",
+   "subject": "Merge pull request #3800 from CAOShurong/codex/close-completed-cancelled-connections",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4b1cd6bef2",
+   "date": "2026-11-06",
+   "subject": "Merge pull request #3752 from Shubham-Padkonde/fix/reverse-url-percent-literals",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "57deb98e96",
+   "date": "2026-10-26",
+   "subject": "Merge pull request #3848 from bdarnell/claude/project-thread-642yjk",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7749c69ca1",
+   "date": "2026-10-26",
+   "subject": "Merge pull request #3847 from tornadoweb/dependabot/pip/black-26.10.1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1e65eb4199",
+   "date": "2026-10-26",
+   "subject": "Merge pull request #3846 from tornadoweb/dependabot/pip/filelock-4.2.1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1d496529ce",
+   "date": "2026-10-26",
+   "subject": "Merge pull request #3839 from tornadoweb/dependabot/pip/virtualenv-21.14.13",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "441e6db6fb",
+   "date": "2026-10-21",
+   "subject": "Merge pull request #3835 from bdarnell/claude/project-thread-c6mtcc",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "b38be50bc5",
+   "date": "2026-10-21",
+   "subject": "Merge pull request #3834 from bdarnell/relnotes-date",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f96b115c1d",
+   "date": "2026-10-21",
+   "subject": "Merge pull request #3833 from bdarnell/claude/fix-flaky-ssl-error-logging-14fmid",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a485f020a7",
+   "date": "2026-10-21",
+   "subject": "Merge pull request #3832 from bdarnell/claude/project-thread-ox3ld1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  }
+ ]
+}

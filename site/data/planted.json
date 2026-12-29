@@ -1,0 +1,325 @@
+[
+ {
+  "project": "axios",
+  "caught": 25,
+  "noted": 0,
+  "missed": 0,
+  "not_caught": []
+ },
+ {
+  "project": "caddy",
+  "caught": 24,
+  "noted": 0,
+  "missed": 1,
+  "not_caught": [
+   {
+    "fix": "fbc88ae232",
+    "subject": "internal: fix `MaxSizeSubjectsListForLog` off-by-one when `maxToDisplay` is `0` (#7970)",
+    "verdict": "missed"
+   }
+  ]
+ },
+ {
+  "project": "clap",
+  "caught": 21,
+  "noted": 0,
+  "missed": 4,
+  "not_caught": [
+   {
+    "fix": "b8e60e2c4c",
+    "subject": "fix(derive): avoid unused result for optional flatten",
+    "verdict": "missed"
+   },
+   {
+    "fix": "0e6ba89ff2",
+    "subject": "fix(derive): Improve invalid attribute errors",
+    "verdict": "missed"
+   },
+   {
+    "fix": "bd005654a1",
+    "subject": "fix(derive): Improve attribute/category mismatch errors",
+    "verdict": "missed"
+   },
+   {
+    "fix": "3a980a8360",
+    "subject": "fix(derive): Improve invalid subcommand type error",
+    "verdict": "missed"
+   }
+  ]
+ },
+ {
+  "project": "click",
+  "caught": 22,
+  "noted": 0,
+  "missed": 0,
+  "not_caught": []
+ },
+ {
+  "project": "cobra",
+  "caught": 14,
+  "noted": 0,
+  "missed": 2,
+  "not_caught": [
+   {
+    "fix": "3a7eb146ba",
+    "subject": "fix grammatical error in command.go (#626)",
+    "verdict": "missed"
+   },
+   {
+    "fix": "7d22e77cce",
+    "subject": "Fix incorrect merge of pflag.CommandLine to cmd.Flags()",
+    "verdict": "missed"
+   }
+  ]
+ },
+ {
+  "project": "express",
+  "caught": 7,
+  "noted": 0,
+  "missed": 3,
+  "not_caught": [
+   {
+    "fix": "62336717bf",
+    "subject": "fix: added a missing semicolon in css styles in examples/auth (#6297)",
+    "verdict": "missed"
+   },
+   {
+    "fix": "b4550fbe7a",
+    "subject": "Use ejs instead of jade within engine jsdoc",
+    "verdict": "missed"
+   },
+   {
+    "fix": "2ccb6cf350",
+    "subject": "Fix res.redirect double-calling res.end for HEAD requests",
+    "verdict": "missed"
+   }
+  ]
+ },
+ {
+  "project": "fastify",
+  "caught": 25,
+  "noted": 0,
+  "missed": 0,
+  "not_caught": []
+ },
+ {
+  "project": "fd",
+  "caught": 19,
+  "noted": 0,
+  "missed": 6,
+  "not_caught": [
+   {
+    "fix": "b1c6c2e560",
+    "subject": "fix: Zsh completion syntax",
+    "verdict": "missed"
+   },
+   {
+    "fix": "15417fbb7f",
+    "subject": "fix(completion): suggest the accepted --type alias dir in the zsh completion",
+    "verdict": "missed"
+   },
+   {
+    "fix": "ec5f8eb00c",
+    "subject": "fix(completion): the Gi size unit is gibibytes, not gigibytes",
+    "verdict": "missed"
+   },
+   {
+    "fix": "c7f023eff7",
+    "subject": "Fix punctuation in --no-ignore help text",
+    "verdict": "missed"
+   },
+   {
+    "fix": "cd8fedc183",
+    "subject": "Fix Windows hyperlinks for paths with spaces",
+    "verdict": "missed"
+   },
+   {
+    "fix": "424d6efcc0",
+    "subject": "fix: Remove unnecessary collection into a vec.",
+    "verdict": "missed"
+   }
+  ]
+ },
+ {
+  "project": "flask",
+  "caught": 9,
+  "noted": 0,
+  "missed": 0,
+  "not_caught": []
+ },
+ {
+  "project": "gin",
+  "caught": 25,
+  "noted": 0,
+  "missed": 0,
+  "not_caught": []
+ },
+ {
+  "project": "hono",
+  "caught": 25,
+  "noted": 0,
+  "missed": 0,
+  "not_caught": []
+ },
+ {
+  "project": "httpx",
+  "caught": 11,
+  "noted": 0,
+  "missed": 0,
+  "not_caught": []
+ },
+ {
+  "project": "jekyll",
+  "caught": 16,
+  "noted": 0,
+  "missed": 3,
+  "not_caught": [
+   {
+    "fix": "f63a68bedd",
+    "subject": "fix: acknowledge livereload_port from site config too (#9606)",
+    "verdict": "missed"
+   },
+   {
+    "fix": "67ab1be220",
+    "subject": "Fix History entry for v4.3.2",
+    "verdict": "missed"
+   },
+   {
+    "fix": "975c091d14",
+    "subject": "Fix IRB error \"ubygems\" (#8199) (#8312)",
+    "verdict": "missed"
+   }
+  ]
+ },
+ {
+  "project": "mux",
+  "caught": 9,
+  "noted": 0,
+  "missed": 1,
+  "not_caught": [
+   {
+    "fix": "79f2f457ca",
+    "subject": "Clarify documentation examples of Route methods (#672)",
+    "verdict": "missed"
+   }
+  ]
+ },
+ {
+  "project": "phux",
+  "caught": 25,
+  "noted": 0,
+  "missed": 0,
+  "not_caught": []
+ },
+ {
+  "project": "pinia",
+  "caught": 23,
+  "noted": 0,
+  "missed": 2,
+  "not_caught": [
+   {
+    "fix": "72ce7e24bd",
+    "subject": "fix(nuxt): keep line numbers of stores with automatic HMR (#3269)",
+    "verdict": "missed"
+   },
+   {
+    "fix": "b0249de0bd",
+    "subject": "fix(types): avoid reserved .vue at the end of name",
+    "verdict": "missed"
+   }
+  ]
+ },
+ {
+  "project": "rack",
+  "caught": 23,
+  "noted": 0,
+  "missed": 2,
+  "not_caught": [
+   {
+    "fix": "c608b267a4",
+    "subject": "Merge commit from fork",
+    "verdict": "missed"
+   },
+   {
+    "fix": "9a79ed3d20",
+    "subject": "Remove unnecessary `:startdoc:`. Fixes #2306.",
+    "verdict": "missed"
+   }
+  ]
+ },
+ {
+  "project": "requests",
+  "caught": 4,
+  "noted": 0,
+  "missed": 0,
+  "not_caught": []
+ },
+ {
+  "project": "ripgrep",
+  "caught": 25,
+  "noted": 0,
+  "missed": 0,
+  "not_caught": []
+ },
+ {
+  "project": "sinatra",
+  "caught": 11,
+  "noted": 0,
+  "missed": 6,
+  "not_caught": [
+   {
+    "fix": "025e8c5ead",
+    "subject": "Fix malformed Content-Type headers (#2081)",
+    "verdict": "missed"
+   },
+   {
+    "fix": "6ddd6b63bf",
+    "subject": "Fix incorrect documentation for Sinatra::IndifferentHash (#1951)",
+    "verdict": "missed"
+   },
+   {
+    "fix": "b2287409ec",
+    "subject": "fix: refer to rack/protection directly",
+    "verdict": "missed"
+   },
+   {
+    "fix": "e030256d70",
+    "subject": "Fix missing def keyword at Sinatra::Namespace document",
+    "verdict": "missed"
+   },
+   {
+    "fix": "270ab97e17",
+    "subject": "Fix permissions back to 0644",
+    "verdict": "missed"
+   },
+   {
+    "fix": "242f7a096c",
+    "subject": "fixed tiny documentation error.",
+    "verdict": "missed"
+   }
+  ]
+ },
+ {
+  "project": "tornado",
+  "caught": 22,
+  "noted": 1,
+  "missed": 2,
+  "not_caught": [
+   {
+    "fix": "dacd9e7c95",
+    "subject": "iostream: Log SSL errors at INFO except SSLSyscallError (#3347)",
+    "verdict": "noted"
+   },
+   {
+    "fix": "00642c7dfd",
+    "subject": "demos/blog: fix XML well-formedness in feed.xml template",
+    "verdict": "missed"
+   },
+   {
+    "fix": "a76a58d655",
+    "subject": "options: Fix RST syntax",
+    "verdict": "missed"
+   }
+  ]
+ }
+]

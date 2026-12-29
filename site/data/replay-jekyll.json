@@ -1,0 +1,806 @@
+{
+ "repo": "jekyll/jekyll",
+ "asked": 100,
+ "changes": [
+  {
+   "sha": "97c3bdc822",
+   "date": "2026-10-13",
+   "subject": "docs: add BootForm to resources (#10025)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "541d8b2ee7",
+   "date": "2026-09-17",
+   "subject": "docs: Update Getform branding to Forminit (#10006)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "78aac81e69",
+   "date": "2026-09-17",
+   "subject": "fix(core): avoid mutating document data for fallback dates (#9981)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "20ea323055",
+   "date": "2026-09-17",
+   "subject": "docs: Add harvis to third-party deployment docs (#10009)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "65042363ac",
+   "date": "2026-09-17",
+   "subject": "build: soft deprecate old rubies (#10016)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "578d65b8ee",
+   "date": "2026-09-17",
+   "subject": "build: update allowed cc types from the spec summary (#10017)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d2650e8d28",
+   "date": "2026-09-17",
+   "subject": "docs: remove the stale duplicate Code of Conduct page (#10010)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "74d751339d",
+   "date": "2026-08-03",
+   "subject": "fix: update clean command to take account of the keep_files option (#10007)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7697d24979",
+   "date": "2026-06-22",
+   "subject": "docs: add DeployHQ to third-party deployment providers (#9991)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "202df57131",
+   "date": "2026-04-22",
+   "subject": "docs: update wsl installation procedure (#9968)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d68f76e160",
+   "date": "2026-04-22",
+   "subject": "fix: Run release-please workflow only in jekyll/jekyll repo (#9969)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5cf05d7d09",
+   "date": "2026-04-17",
+   "subject": "feat!: Streamline the release process for Jekyll (#9760)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "08c22eefb3",
+   "date": "2026-04-14",
+   "subject": "Update history to reflect merge of #9960 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3ed83f6450",
+   "date": "2026-04-14",
+   "subject": "Add GitCMS to resources docs (#9960)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ff0d4dd78d",
+   "date": "2026-03-29",
+   "subject": "Update history to reflect merge of #9954 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "65d534a701",
+   "date": "2026-03-29",
+   "subject": "build: fix broken CI on newer rubies (#9954)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "baab7bf785",
+   "date": "2026-03-11",
+   "subject": "Update history to reflect merge of #9925 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f07d4f77bc",
+   "date": "2026-03-11",
+   "subject": "Allow configuring future metadata for individual collections (#9925)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d0cf1791f6",
+   "date": "2026-02-13",
+   "subject": "Update history to reflect merge of #9914 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3c45d9e377",
+   "date": "2026-02-13",
+   "subject": "Add .ruby-lsp to default excludes (#9914)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "26ec089058",
+   "date": "2026-02-13",
+   "subject": "Update history to reflect merge of #9920 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7e79e461f4",
+   "date": "2026-02-13",
+   "subject": "Add logger to Gemfile for Ruby 4.0 (#9920)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b49aa9b707",
+   "date": "2026-01-05",
+   "subject": "Update history to reflect merge of #9923 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ebe567c1d2",
+   "date": "2026-01-05",
+   "subject": "Bump supported versions (#9923)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4d3db3a83d",
+   "date": "2025-12-21",
+   "subject": "Update history to reflect merge of #9897 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6da6739952",
+   "date": "2025-12-21",
+   "subject": "Update WDM (0.1.1 → 0.2.0) in the Windows docs (#9897)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "161f654409",
+   "date": "2025-12-21",
+   "subject": "Update history to reflect merge of #9912 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e1b5fd6a15",
+   "date": "2025-12-21",
+   "subject": "docs: Update contributor badge in README to include avatar height and limit parameters (#9912)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2fe6977e8d",
+   "date": "2025-11-07",
+   "subject": "Update history to reflect merge of #9889 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e91ed76d97",
+   "date": "2025-11-07",
+   "subject": "Fix flaky test that depends on current minute (#9889)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a1a42bdb5c",
+   "date": "2025-10-14",
+   "subject": "Update history to reflect merge of #9882 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a2c27b70ec",
+   "date": "2025-10-14",
+   "subject": "Add jekyllup.com to themes documentation (#9882)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0760420670",
+   "date": "2025-08-27",
+   "subject": "Update history to reflect merge of #9867 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3934fc3184",
+   "date": "2025-08-27",
+   "subject": "Fix servlet do_GET header logic (#9867)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "40ac06ed3e",
+   "date": "2025-07-11",
+   "subject": "Update history to reflect merge of #9850 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "76982c73c0",
+   "date": "2025-07-11",
+   "subject": "Do not treat colons in `url_placeholders` as URI delimiters (#9850)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "55024b37ae",
+   "date": "2025-06-05",
+   "subject": "Update history to reflect merge of #9832 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "59d5d9ae62",
+   "date": "2025-06-05",
+   "subject": "Add ruby-erb prerequisite for Arch Linux installations (#9832)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a2330bb3b3",
+   "date": "2025-06-05",
+   "subject": "Update history to reflect merge of #9776 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "79a8e16f22",
+   "date": "2025-06-05",
+   "subject": "feat: Allowing post_url tag to receive liquid variables (#9776)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e2e1ee8eaa",
+   "date": "2025-06-02",
+   "subject": "Update history to reflect merge of #9829 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2a37caac83",
+   "date": "2025-06-02",
+   "subject": "Improve readability of `post_url` tag (#9829)",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "84437a5052",
+   "date": "2025-04-24",
+   "subject": "Update history to reflect merge of #9813 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "01781355ef",
+   "date": "2025-04-24",
+   "subject": "Fix logs containing IPv6 URLs (#9813)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fa5575c806",
+   "date": "2025-04-23",
+   "subject": "Configure spell-check to allow `azion`",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cc583c218c",
+   "date": "2025-04-22",
+   "subject": "Update history to reflect merge of #9811 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5f877c347b",
+   "date": "2025-04-22",
+   "subject": "Add Azion to the 3rd party deployment docs (#9811)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "dfbd86db50",
+   "date": "2025-04-09",
+   "subject": "Edit History doc to reflect updated pull request titles [skip ci]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1b617d7281",
+   "date": "2025-04-08",
+   "subject": "Updated note on Gemfiles in 10-deployment.md (#9805)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f6d9f86e04",
+   "date": "2025-04-08",
+   "subject": "Update spelling allow list after merging 9786 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "148c1d395c",
+   "date": "2025-04-08",
+   "subject": "Update history to reflect merge of #9784 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "07a01b0bc9",
+   "date": "2025-04-08",
+   "subject": "Avoid caching resource when called via `include_relative` tag (#9784)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "82efcc4c51",
+   "date": "2025-04-08",
+   "subject": "Update history to reflect merge of #9786 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1e4696457d",
+   "date": "2025-04-08",
+   "subject": "Add Supranode to third-party deployment guide (#9786)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f320d0d5d7",
+   "date": "2025-04-08",
+   "subject": "Update history to reflect merge of #9802 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "193d2eca7f",
+   "date": "2025-04-08",
+   "subject": "Update resources.md (#9802)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0db8443b41",
+   "date": "2025-04-08",
+   "subject": "Update history to reflect merge of #9803 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e4f0c58395",
+   "date": "2025-04-08",
+   "subject": "Small documentation update for 09-collections.md (#9803)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1f319fb273",
+   "date": "2025-01-29",
+   "subject": "Release :gem: v4.4.1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c5cd1fb04f",
+   "date": "2025-01-29",
+   "subject": "Restore globbed path behavior in front matter defaults  (#9762)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "33e8a84a00",
+   "date": "2025-01-29",
+   "subject": "Add unrecognized words to expected spelling data [skip ci]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cda8c3a402",
+   "date": "2025-01-27",
+   "subject": "Release :gem: v4.4.0",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5431c0945b",
+   "date": "2025-01-27",
+   "subject": "Update history to reflect merge of #9759 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e68b3e3e16",
+   "date": "2025-01-27",
+   "subject": "Add release post for v4.4.0 (#9759)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0cc09f93ca",
+   "date": "2025-01-24",
+   "subject": "Update history to reflect merge of #9758 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "448b8b5540",
+   "date": "2025-01-24",
+   "subject": "Remove unnecessary constraint on gem `mercenary` (#9758)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2cf2665d31",
+   "date": "2025-01-23",
+   "subject": "Update history to reflect merge of #9756 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "efc2a7433c",
+   "date": "2025-01-23",
+   "subject": "Bump `check-spelling/check-spelling` action (#9756)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "021f58506f",
+   "date": "2025-01-23",
+   "subject": "Update history to reflect merge of #9671 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d5e62d0ca5",
+   "date": "2025-01-23",
+   "subject": "Add `json` as runtime_dependency (#9671)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6ea69cae2a",
+   "date": "2025-01-16",
+   "subject": "Update history to reflect merge of #9753 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8b759b9c71",
+   "date": "2025-01-16",
+   "subject": "Remove unnecessary runtime dependency (#9753)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "32c90c5eee",
+   "date": "2025-01-15",
+   "subject": "Update history to reflect merge of #9740 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "76572b421a",
+   "date": "2025-01-15",
+   "subject": "Add Ruby 3.4 to CI matrix (#9740)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "409034449b",
+   "date": "2025-01-15",
+   "subject": "Update history to reflect merge of #9747 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2db7db7c44",
+   "date": "2025-01-15",
+   "subject": "Bump cucumber to v9 (#9747)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "dfa5f036f7",
+   "date": "2025-01-02",
+   "subject": "Improve rendering of site footer",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d20aef3c1c",
+   "date": "2025-01-01",
+   "subject": "Update history to reflect merge of #9745 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "61c9708264",
+   "date": "2025-01-01",
+   "subject": "remove: inaccessible links and their descriptions (#9745)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "964a2689a1",
+   "date": "2024-12-30",
+   "subject": "Update history to reflect merge of #9743 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "98c14c0f2f",
+   "date": "2024-12-30",
+   "subject": "Test `inspect` filter with custom object (#9743)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "74f0c4d079",
+   "date": "2024-12-30",
+   "subject": "Update history to reflect merge of #9742 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3689b5bd97",
+   "date": "2024-12-30",
+   "subject": "Add an optional `:rdoc` group of gems (#9742)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "092010703f",
+   "date": "2024-12-29",
+   "subject": "Trigger memprof workflow manually [skip ci]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1ffce1ed6b",
+   "date": "2024-12-27",
+   "subject": "Update history to reflect merge of #9737 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7072c65f6e",
+   "date": "2024-12-27",
+   "subject": "Fix expected markup per WAI-ARIA requirements (#9737)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "094fc89d70",
+   "date": "2024-12-16",
+   "subject": "Update history to reflect merge of #9704 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "70e4e87945",
+   "date": "2024-12-16",
+   "subject": "Fix broken link on third-party.md (#9704)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0e4182aefa",
+   "date": "2024-11-20",
+   "subject": "Update history to reflect merge of #9715 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6a4a630bdf",
+   "date": "2024-11-20",
+   "subject": "Link to GitHub Pages Dependency versions page instead of explicitly specifying Jekyll version (#9715)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8e378c0615",
+   "date": "2024-10-20",
+   "subject": "Update history to reflect merge of #9699 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6b0af7144d",
+   "date": "2024-10-20",
+   "subject": "Fix missing `url` configuration option documentation (#9699)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f93928ab2c",
+   "date": "2024-10-20",
+   "subject": "Update history to reflect merge of #9697 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0c4a453e2c",
+   "date": "2024-10-20",
+   "subject": "Fix missing glob matching pattern support description in the documentation of the `include` and `exclude` configuration ",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "44fc6803d2",
+   "date": "2024-10-17",
+   "subject": "Update history to reflect merge of #9688 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5e1b6d3fae",
+   "date": "2024-10-17",
+   "subject": "Configure some new cops (#9688)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fce1966b3a",
+   "date": "2024-10-10",
+   "subject": "Update history to reflect merge of #9695 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8ba078f95d",
+   "date": "2024-10-10",
+   "subject": "Fix HTML attribute separation whitespace placement in the Navigation include code of Assets step of the Step by Step Tut",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "94192a3ab4",
+   "date": "2024-09-22",
+   "subject": "Update history to reflect merge of #9666 [ci skip]",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f8a456d16e",
+   "date": "2024-09-22",
+   "subject": "Render HTML tables at `/docs/permalinks/` using a data file (#9666)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  }
+ ]
+}

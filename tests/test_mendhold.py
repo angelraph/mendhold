@@ -91,6 +91,37 @@ class Undone(Case):
         self.commit("cleanup", cart__py=grown.replace("    if cart is None:\n        return 0\n", ""))
         self.assertEqual(self.verdicts(), ["fix-undone"])
 
+    def test_unrelated_edit_beside_the_fix(self):
+        self.history()
+        self.commit("refactor: decimals", cart__py=BUGGY.replace("amount = 0\n", "amount = 0.0\n"))
+        self.assertEqual(self.verdicts(), ["fix-undone"])
+        self.git("apply", "-", stdin=self.kept[0].patch)
+        self.assertEqual(self.git("diff", self.base, "--", "cart.py").count("\n-    "), 1)
+        with open(os.path.join(self.dir.name, "cart.py")) as f:
+            self.assertEqual(f.read(), FIXED.replace("amount = 0\n", "amount = 0.0\n"))
+
+    def test_fix_in_two_neighbouring_parts(self):
+        fixed = SWAPPED.replace("    return amount\n", "    return max(amount, 0)\n").replace(
+            "    amount = 0\n", "    if cart is None:\n        return 0\n    amount = 0\n")
+        self.history(fixed=fixed)
+        self.commit("cleanup", cart__py=BUGGY)
+        self.assertEqual(self.verdicts(), ["fix-undone"] * 2)
+
+    def test_same_line_exists_elsewhere(self):
+        guard = "    if cart is None:\n        return 0\n"
+        other = "\n\ndef count(cart):\n" + guard + "    return len(cart.items)\n"
+        self.history(start=BUGGY + other, fixed=FIXED + other)
+        self.commit("cleanup", cart__py=BUGGY + other)
+        self.assertEqual(self.verdicts(), ["fix-undone"])
+
+    def test_line_endings_changed_too(self):
+        self.history()
+        self.commit("cleanup", cart__py=BUGGY.replace("\n", "\r\n"))
+        self.assertEqual(self.verdicts(), ["fix-undone"])
+        self.git("apply", "--ignore-whitespace", "-", stdin=self.kept[0].patch)
+        self.git("commit", "-qam", "restore")
+        self.assertEqual(self.verdicts(), [])
+
     def test_file_renamed_since(self):
         self.history()
         self.base = self.commit("move", cart__py=None, basket__py=FIXED)
@@ -151,8 +182,69 @@ class Innocent(Case):
         self.check("fix-touched", cart__py=FIXED.replace(
             "    if cart is None:\n        return 0\n", "    if not cart:\n        return EMPTY\n"))
 
+    def test_guard_moved_to_a_new_helper_and_edited(self):
+        self.check("fix-touched", cart__py=BUGGY.replace("    amount = 0\n", "    cart = safe(cart)\n    amount = 0\n"))
+
+    def test_replaced_line_put_back_with_new_code(self):
+        self.history(fixed=SWAPPED)
+        self.commit("fix: cents", cart__py=BUGGY.replace(
+            "item.count\n", "item.count\n        amount = to_cents(amount, item.price)\n"))
+        self.assertEqual(self.verdicts(), ["fix-touched"])
+
+    def test_call_swapped_for_another(self):
+        called = BUGGY.replace("    amount = 0\n", "    refresh()\n    amount = 0\n")
+        self.history(fixed=called)
+        self.commit("perf: refresh less", cart__py=called.replace("refresh()", "retire()"))
+        self.assertEqual(self.verdicts(), ["fix-touched"])
+
+    def test_only_a_trailing_comment_removed(self):
+        ended = BUGGY.replace("    return amount\n", "    return amount\n    pass  # total\n")
+        self.history(fixed=ended)
+        self.commit("style", cart__py=BUGGY)
+        self.assertEqual(self.verdicts(), [])
+
+    def test_two_copies_become_one_helper(self):
+        guard = "    if cart is None:\n        return 0\n"
+        other = "\n\ndef count(cart):\n" + guard + "    return len(cart.items)\n"
+        self.history(start=BUGGY + other, fixed=FIXED + other)
+        self.commit("refactor: one guard", cart__py=(FIXED + other).replace(guard, "    cart = safe(cart)\n")
+                    + "\n\ndef safe(cart):\n" + guard)
+        self.assertNotIn("fix-undone", self.verdicts())
+
+    def test_reverted_work_lands_again(self):
+        self.check()
+        self.git("revert", "--no-edit", self.fix)
+        self.base = self.git("rev-parse", "HEAD")
+        self.commit("feat: guard again", cart__py=FIXED)
+        self.assertEqual(self.verdicts(), [])
+
+    def test_import_list_entry(self):
+        old, new = "use {\n    bstr::{ByteSlice, ByteVec},\n};\n", "use {\n    bstr::ByteVec,\n};\n"
+        self.commit("start", lib__rs=old)
+        self.base = self.commit("fix: links crash", lib__rs=new)
+        self.commit("feat: more", lib__rs=old)
+        self.assertEqual(self.verdicts(), [])
+
+    def test_licence_text(self):
+        self.commit("start", LICENSE="Copyright one two three\n")
+        self.base = self.commit("Fixes #12", LICENSE="Copyright one two three four\n")
+        self.commit("again", LICENSE="Copyright one two three\n")
+        self.assertEqual(self.verdicts(), [])
+
+    def test_bare_declaration(self):
+        self.commit("start", a__js="run(1);\nrun(2);\n")
+        self.base = self.commit("fix: crash", a__js="run(1);\nlet parsed;\nrun(2);\n")
+        self.commit("tidy", a__js="run(1);\nrun(2);\n")
+        self.assertEqual(self.verdicts(), [])
+
+    def test_dependency_dropped(self):
+        self.commit("start", Gemfile="gem 'rack'\n")
+        self.base = self.commit("fix: crash with new pool", Gemfile="gem 'rack'\ngem 'pool', '~> 0.16.0'\n")
+        self.commit("feat: no pool", Gemfile="gem 'rack'\n")
+        self.assertEqual(self.verdicts(), [])
+
     def test_commit_was_not_a_fix(self):
-        for message in ("feat: guard", "fix typo in cart", "style: fix lint", "docs: fix example"):
+        for message in ("feat: guard", "fix typo in cart", "style: fix lint", "docs: fix example", "fix tsconfig.build.json"):
             with self.subTest(message):
                 self.setUp()
                 self.history(message=message)
@@ -171,6 +263,17 @@ class Declared(Case):
         self.git("revert", "--no-edit", self.fix)
         self.assertEqual(self.verdicts(), [])
         self.assertEqual(self.excused[0][1], "declared revert")
+
+    def test_revert_that_quotes_the_title(self):
+        self.history(message="fix: empty cart crashes checkout (#12)")
+        self.commit('revert: "fix: empty cart crashes checkout" (#13)', cart__py=BUGGY)
+        self.assertEqual(self.verdicts(), [])
+        self.assertEqual(self.excused[0][1], "declared revert")
+
+    def test_revert_that_quotes_another_title(self):
+        self.history()
+        self.commit('revert: "feat: gift cards"', cart__py=BUGGY)
+        self.assertEqual(self.verdicts(), ["fix-undone"])
 
     def test_allow_line_needs_a_reason(self):
         self.history()

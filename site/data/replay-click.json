@@ -1,0 +1,812 @@
+{
+ "repo": "pallets/click",
+ "asked": 100,
+ "changes": [
+  {
+   "sha": "fb0a8e1a62",
+   "date": "2026-12-26",
+   "subject": "Organize tests 1 (#3942)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5e7fe86fc6",
+   "date": "2026-12-25",
+   "subject": "Parser rewrite followup (#3940)",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "600d7720ea",
+   "date": "2026-12-25",
+   "subject": "Remove the unused private stream helpers (#3941)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "433aba86a6",
+   "date": "2026-12-24",
+   "subject": "Uncap `flit_core` version requirement (#3936)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "656c391b60",
+   "date": "2026-12-09",
+   "subject": "Remove deprecations 9.0 (#3929)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4f776f287a",
+   "date": "2026-12-09",
+   "subject": "Parser rewrite 2 (#3924)",
+   "undone": 0,
+   "noted": 5,
+   "fixes": []
+  },
+  {
+   "sha": "08b803cf32",
+   "date": "2026-11-16",
+   "subject": "Python 3.11 cleanups (#3921)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "e38188e9e2",
+   "date": "2026-11-12",
+   "subject": "Drop support for Python 3.10 (#3920)",
+   "undone": 1,
+   "noted": 2,
+   "fixes": [
+    "9a2d169fcf fix generic typed dict `TypeError` on Python 3.10"
+   ]
+  },
+  {
+   "sha": "8d0cd41bb5",
+   "date": "2026-11-12",
+   "subject": "The parameter receives an open file object, not a path (#3918)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a46a95c733",
+   "date": "2026-11-12",
+   "subject": "Help pages no longer break a line within a hyphenated word (#3902)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8abb77a843",
+   "date": "2026-11-06",
+   "subject": "Merge stable into main (#3911)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fdb65f4809",
+   "date": "2026-11-06",
+   "subject": "Add `context_settings` parameter to `CliRunner.invoke` (#3896)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "dd149eb312",
+   "date": "2026-11-06",
+   "subject": "Merge stable into main (#3910)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "ac0e297ec2",
+   "date": "2026-11-05",
+   "subject": "Print `\\x04` and `\\x1a` input bytes as `^D` and `^Z` in `CliRunner` (#3878)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2247b35ea1",
+   "date": "2026-10-04",
+   "subject": "Add `Parameter.spec` and deprecate `human_readable_name` (#3877)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "06b2a67874",
+   "date": "2026-09-22",
+   "subject": "Deprecate parameter names that are: not a Python identifier, or a Python Keyword, or not lower-cased (#3866)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3cbaa76b60",
+   "date": "2026-09-21",
+   "subject": "Merge stable into main (#3876)",
+   "undone": 0,
+   "noted": 7,
+   "fixes": []
+  },
+  {
+   "sha": "6aabf099bf",
+   "date": "2026-09-05",
+   "subject": "Stable (#3851)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "36baa15ff8",
+   "date": "2026-08-26",
+   "subject": "Start 8.5.1. (#3801)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "68e7ea7228",
+   "date": "2026-08-24",
+   "subject": "Release version 8.5.0 (#3787)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2c8cd3ac95",
+   "date": "2026-08-20",
+   "subject": "Add FAQ entry about `UnicodeEncodeError` on Windows (#3778)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e1fd5946ab",
+   "date": "2026-08-19",
+   "subject": "Add support of `pathlib.Path` to `edit` (#3781)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2103e15768",
+   "date": "2026-08-19",
+   "subject": "Forward all user's parameters set in `PAGER` and improve flag detection (#3777)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "61b69e967e",
+   "date": "2026-08-18",
+   "subject": "Resolve the pager command once, in `_pager_contextmanager` (#3776)",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "f36d58bbd7",
+   "date": "2026-08-17",
+   "subject": "Refactor pager stream handling (#3767)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cbd7a4109d",
+   "date": "2026-08-16",
+   "subject": "Run Flask's test suite in the nightly workflow (#3768)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fc5c7f45da",
+   "date": "2026-08-16",
+   "subject": "Fix error reporting on Windows when an error is raised in the pager  (#3764)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "150d1071d6",
+   "date": "2026-08-15",
+   "subject": "Settles progress bar on its final position (#3769)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8b44edfff7",
+   "date": "2026-08-14",
+   "subject": "Changed `tempfile.NamedTemporaryFile` mode to `w` (#3739)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9c4dfdaebe",
+   "date": "2026-08-09",
+   "subject": "Sort help args to make them reproducible (#3728)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "00e592cea7",
+   "date": "2026-07-24",
+   "subject": "Pre-8.5.0 release changelog and doc fixes (#3697)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "5aa8ac4352",
+   "date": "2026-07-23",
+   "subject": "Update all GitHub actions (#3721)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "42235de05e",
+   "date": "2026-07-23",
+   "subject": "Fix `sdist` include to ship `CHANGES.md` after changelog rename (#3685)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "398f915431",
+   "date": "2026-07-22",
+   "subject": "Parametrize deprecation tests and check targets (#3715)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5e906a8afb",
+   "date": "2026-07-22",
+   "subject": "`click.prompt` typing clarifications / improvements (#3407)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "cfa01eeb78",
+   "date": "2026-07-20",
+   "subject": "Deprecate `isolated_filesystem` and document its limits (#3704)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "333c28d79c",
+   "date": "2026-07-17",
+   "subject": "Mark clearly functions private status. Deprecated Python 2 utilities. (#3695)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7df2f82305",
+   "date": "2026-07-16",
+   "subject": "Add built-in PowerShell shell completion support (#3637)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b551fe8571",
+   "date": "2026-07-15",
+   "subject": "Streamline option flag management (#3641)",
+   "undone": 0,
+   "noted": 3,
+   "fixes": []
+  },
+  {
+   "sha": "b67832c216",
+   "date": "2026-07-09",
+   "subject": "Fix parsing when a parameter is named `help` (#3678)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8c1a0a7abb",
+   "date": "2026-07-09",
+   "subject": "Strip all ANSI sequences (#3681)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8a4ce84256",
+   "date": "2026-07-08",
+   "subject": "Validate `style()` color arguments (#3677)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8dd4d60eb5",
+   "date": "2026-07-08",
+   "subject": "Restore `test_echo_color_flag` from #3505 (#3676)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7925a3410d",
+   "date": "2026-07-07",
+   "subject": "Merge stable into main.  (#3674)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a44e9f05ed",
+   "date": "2026-07-07",
+   "subject": "Update documentation following Colorama removal (#3671)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "94c191ca6c",
+   "date": "2026-07-07",
+   "subject": "Add `@custom_version_option`, freeze `@version_option` (#3581)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "16fc00e2f4",
+   "date": "2026-07-02",
+   "subject": "Do not trigger a `BytesWarning` under `python -bb` (#3642)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fe3ad76e58",
+   "date": "2026-07-02",
+   "subject": "Strip ANSI from `confirm()` and `prompt()` (#3653)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6ec99f8926",
+   "date": "2026-07-01",
+   "subject": "Don't parameterize tests using non-Collection iterables (#3656)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "240603f240",
+   "date": "2026-07-01",
+   "subject": "Merge remote-tracking branch 'upstream/stable' into merge-stable-into-main",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "679a7a0ecc",
+   "date": "2026-06-23",
+   "subject": "Optimize `split_arg_string` with `extend(...)` instead of a for loop system. (#3627)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8a1b1a33d7",
+   "date": "2026-06-07",
+   "subject": "Merge `stable` into `main` after `CHANGES` rST to Markdown conversion (#3563)",
+   "undone": 0,
+   "noted": 3,
+   "fixes": []
+  },
+  {
+   "sha": "4fc0e90e1c",
+   "date": "2026-06-05",
+   "subject": "Move changes to markdown (#3560)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c48021040a",
+   "date": "2026-05-28",
+   "subject": "Add help parameter to arguments (#3473)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1a994adbb1",
+   "date": "2026-05-27",
+   "subject": "Merge stable into main (#3521)",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "6a141c3681",
+   "date": "2026-05-24",
+   "subject": "remove colorama (#3505)",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "3a40e43e8f",
+   "date": "2026-05-23",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c3535905c7",
+   "date": "2026-05-23",
+   "subject": "Fix broken fish completion and multiline help string",
+   "undone": 2,
+   "noted": 0,
+   "fixes": [
+    "19fd4d6e18 Fix: Ensure fish completion handles multiline help strings correctly (#3126)"
+   ]
+  },
+  {
+   "sha": "bc36cd1a2b",
+   "date": "2026-05-21",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "dbf4d14c71",
+   "date": "2026-05-19",
+   "subject": "Merge stable into main (#3479)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4e869f3a17",
+   "date": "2026-05-18",
+   "subject": "start version 8.5.0",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "a9a218cd52",
+   "date": "2026-05-18",
+   "subject": "Merge branch 'stable'",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c9e94136b3",
+   "date": "2026-05-17",
+   "subject": "Fix dev version 8.4.1 (#3446)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c938ac0a96",
+   "date": "2026-05-16",
+   "subject": "Release 8.4.0 (#3436)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e3e69e3bf8",
+   "date": "2026-05-16",
+   "subject": "Add type annotations for instance attributes in `utils` (#3422)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3bb230dcd5",
+   "date": "2026-05-16",
+   "subject": "WIP: Fix `HelpFormatter.write_usage` producing spurious characters (#3434)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "63274a79d0",
+   "date": "2026-05-16",
+   "subject": "`click.get_pager_file`: add tests (#1572 followup) (#3405)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7c99ebe23b",
+   "date": "2026-05-15",
+   "subject": "Make `TextWrapper` ANSI-aware (#3420)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d959898db2",
+   "date": "2026-05-15",
+   "subject": "Add capture mode to `CliRunner` and revert default `fileno` exposure (#3391)",
+   "undone": 2,
+   "noted": 4,
+   "fixes": [
+    "8762c7752c Expose original file descriptor in `CliRunner`"
+   ]
+  },
+  {
+   "sha": "ba745ac640",
+   "date": "2026-05-15",
+   "subject": "Cleanup documentation for `8.4.0` (#3393)",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "ec8226954e",
+   "date": "2026-05-15",
+   "subject": "Dual-option value arbitration: `first` vs. `last` vs. `most explicit` policy (#3404)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "3619563d9b",
+   "date": "2026-05-15",
+   "subject": "Deduplicate deprecated label translation (#3430)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "63daae27b1",
+   "date": "2026-05-15",
+   "subject": "Document short option stacking behavior (#3431)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0039359443",
+   "date": "2026-05-15",
+   "subject": "Add missing space between option help text and deprecation label (#3423)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c943271a26",
+   "date": "2026-05-13",
+   "subject": "Show custom error message in prompt with `hide_input=True` (#3256)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fc6c7c47ed",
+   "date": "2026-05-08",
+   "subject": "`FuncParamType` should use `ValueError` message in `self.fail()` (#3211)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5b9630f50f",
+   "date": "2026-05-08",
+   "subject": "Localisation of more strings (#2902)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "73e1550065",
+   "date": "2026-05-04",
+   "subject": "Fix sentinel typing and its uses in parser (#3396)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fed9049f7a",
+   "date": "2026-04-30",
+   "subject": "Move #1572 changelog entry to correct version entry (8.4.0).",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "831c8f0948",
+   "date": "2026-04-30",
+   "subject": "Add NoSuchCommand exception with suggestions for misspelled commands (#3228)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "19fd4d6e18",
+   "date": "2026-04-30",
+   "subject": "Fix: Ensure fish completion handles multiline help strings correctly (#3126)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c69643b60c",
+   "date": "2026-04-30",
+   "subject": "Add file-like pager: `click.get_pager_file()` (#1572)",
+   "undone": 0,
+   "noted": 3,
+   "fixes": []
+  },
+  {
+   "sha": "c5cced7b30",
+   "date": "2026-04-30",
+   "subject": "fix: `_termui_impl.open_url()` — 'start' on Windows is a cmd built-in, not an executable (#3186)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2468b70997",
+   "date": "2026-04-30",
+   "subject": "Fix readline backspace/line-wrapping on linux (#2969)",
+   "undone": 0,
+   "noted": 3,
+   "fixes": []
+  },
+  {
+   "sha": "ddede2147c",
+   "date": "2026-04-30",
+   "subject": "`Parameter` typing improvements (#2805)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d2e4a42ff4",
+   "date": "2026-04-30",
+   "subject": "Extract `_guess_type` from `convert_type` and add overloads (#3372)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "25edc1e313",
+   "date": "2026-04-29",
+   "subject": "Add parametrized tests for `should_strip_ansi` (#2731)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0cd28d6548",
+   "date": "2026-04-29",
+   "subject": "fix help hint showing shadowed option name (#3208)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8d3449517a",
+   "date": "2026-04-28",
+   "subject": "Fix bad merge in changes (#3390)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b03f211e60",
+   "date": "2026-04-28",
+   "subject": "Auto-detect `type=UNPROCESSED` when `flag_value` has non-basic types (#3363)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c8da1fcc2c",
+   "date": "2026-04-28",
+   "subject": "Split string values from `default_map` for multi-value parameters (#3364)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8a2b48901a",
+   "date": "2026-04-28",
+   "subject": "`ParamType` and other typing improvements (#3371)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "30a7f7c8e6",
+   "date": "2026-04-28",
+   "subject": "Merge stable into main.  (#3389)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8bd8b4a074",
+   "date": "2026-04-22",
+   "subject": "add codespell pre-commit hook (#3373)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d777956105",
+   "date": "2026-04-22",
+   "subject": "Release 8.3.3 (#3350)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f1f191ecd2",
+   "date": "2026-04-17",
+   "subject": "Apply format guidelines to commits since latest 8.3.2 release (#3343)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4a352253c9",
+   "date": "2026-04-16",
+   "subject": "Reduce blast-radius of `UNSET` in `default_map` (#3240)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c7e1ba8448",
+   "date": "2026-04-16",
+   "subject": "Reorder `ParameterSource` (#3248)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "76552ff1e8",
+   "date": "2026-04-16",
+   "subject": "Show default string in prompt (#3328)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8c95c73bd5",
+   "date": "2026-04-16",
+   "subject": "Reconcile default value passing and default activation (#3239)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  }
+ ]
+}

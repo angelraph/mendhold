@@ -1,0 +1,806 @@
+{
+ "repo": "vuejs/pinia",
+ "asked": 100,
+ "changes": [
+  {
+   "sha": "dd9292add5",
+   "date": "2026-12-28",
+   "subject": "docs(zh): fix pinia injection mistranslation and missing plugin heading anchor (#3271)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "72ce7e24bd",
+   "date": "2026-12-26",
+   "subject": "fix(nuxt): keep line numbers of stores with automatic HMR (#3269)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "da10e8a256",
+   "date": "2026-12-26",
+   "subject": "docs(state): clarify how assigning $state patches the store (#3270)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "963a3cf4ec",
+   "date": "2026-12-24",
+   "subject": "build: align release script",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "da92231058",
+   "date": "2026-12-24",
+   "subject": "ci: align workflows",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "30d52dc96d",
+   "date": "2026-12-24",
+   "subject": "build: use the pnpm global virtual store (#3266)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7392ad315d",
+   "date": "2026-12-24",
+   "subject": "fix(store): ignore __proto__ keys when merging patches and hydrating state (#3262)",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "f2077c78fa",
+   "date": "2026-12-18",
+   "subject": "docs: fix namespaced Vuex getter access in the migration guide (#3260)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6f24c9b19b",
+   "date": "2026-12-18",
+   "subject": "docs(plugins): match option types to the right store kind (#3259)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fd007fb559",
+   "date": "2026-12-16",
+   "subject": "release: pinia@4.1.1 @pinia/testing@2.0.3 @pinia/nuxt@1.0.4",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ae06a68ff5",
+   "date": "2026-12-16",
+   "subject": "chore: up deps",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "924e1f11c9",
+   "date": "2026-12-16",
+   "subject": "chore: ignore skills folder",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e904965f39",
+   "date": "2026-12-16",
+   "subject": "chore: update Nuxt compatibility version to include pre-releases (#3255)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7965a1e909",
+   "date": "2026-12-15",
+   "subject": "fix(nuxt): use the plugin's own nuxtApp in app:rendered (#3253)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "aca59b8e52",
+   "date": "2026-12-14",
+   "subject": "docs: make the getter arguments example work with its component (#3249)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d185ae1a93",
+   "date": "2026-12-14",
+   "subject": "docs: use the counter state in the mapState example (#3252)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8eba58fea5",
+   "date": "2026-12-13",
+   "subject": "docs: fix Nuxt config examples in the v1 to v2 migration guide (#3251)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "315eafad99",
+   "date": "2026-12-13",
+   "subject": "docs: name the Codecov link beside the CI badge (#3250)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6a42c76b95",
+   "date": "2026-12-08",
+   "subject": "chore(deps): update dependencies (#3246)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a1ffd1c146",
+   "date": "2026-12-07",
+   "subject": "docs: add missing defineComponent imports in core-concepts examples (#3242)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "31fdcddb63",
+   "date": "2026-12-04",
+   "subject": "docs: fix hydrated local storage example types (#3239)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b287e43eb1",
+   "date": "2026-12-04",
+   "subject": "docs(plugins): import the types used in examples (#3238)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fdc6bccdbe",
+   "date": "2026-12-04",
+   "subject": "docs(ssr): round-trip Pinia state with devalue (#3237)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f9b05def89",
+   "date": "2026-12-03",
+   "subject": "docs(testing): preserve getter types in mockedStore (#3234)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "990d5a1738",
+   "date": "2026-12-01",
+   "subject": "docs: rewording",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3bf0505d3f",
+   "date": "2026-12-01",
+   "subject": "docs: document $dispose and disposePinia (#3231)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9eb47e998b",
+   "date": "2026-12-01",
+   "subject": "docs: drop the @vue/composition-api note for Vue <2.7 (#3232)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "855b71be1a",
+   "date": "2026-11-29",
+   "subject": "fix(testing): restore overridden getters that have subscribers (#3201)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3369b968d4",
+   "date": "2026-11-29",
+   "subject": "fix(types): only expose selected actions in mapActions (#3209)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5e17f85586",
+   "date": "2026-11-28",
+   "subject": "chore: update sponsors",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a8e826b068",
+   "date": "2026-11-27",
+   "subject": "chore: update sponsors",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cc4f2bc9b0",
+   "date": "2026-11-26",
+   "subject": "fix(devtools): prevent prototype pollution on import (#3207)",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "23e12f4e78",
+   "date": "2026-11-23",
+   "subject": "docs(cookbook): include missing guides in cookbook index (#3225)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b383e4c2cc",
+   "date": "2026-11-23",
+   "subject": "docs: avoid shadowing the src ref in the composables example (#3223)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a8309991ef",
+   "date": "2026-11-23",
+   "subject": "build(docs): resolve typedoc paths cross-platform (#3224)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "017b6b1ef5",
+   "date": "2026-11-22",
+   "subject": "docs: fix typo (#3222)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4023d12337",
+   "date": "2026-11-18",
+   "subject": "docs: fix links",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4817135a25",
+   "date": "2026-11-10",
+   "subject": "docs(zh): sync Chinese docs with English (#3217)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "05ece25e56",
+   "date": "2026-11-10",
+   "subject": "docs: upgrade Vite documentation links to canonical vite.dev destination (#3213)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c198730be2",
+   "date": "2026-11-10",
+   "subject": "docs(ssr): upgrade devalue and Vitesse repository links to canonical destinations (#3214)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "99ac6d1c6b",
+   "date": "2026-11-09",
+   "subject": "docs: remove Korean language option from config (#3212)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e6ea7ba230",
+   "date": "2026-11-09",
+   "subject": "docs: hasOwn polyfill mention",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8e8dab19ea",
+   "date": "2026-11-04",
+   "subject": "fix(types): exclude once from subscription options (#3205)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "19821839c7",
+   "date": "2026-11-03",
+   "subject": "fix(hmr): handle properties that change kind (#3203)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cd4bbbda3e",
+   "date": "2026-10-20",
+   "subject": "docs: fix build",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f6cd52d353",
+   "date": "2026-10-18",
+   "subject": "fix(store): truncate reactive arrays on setup store hydration (#3179)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "01121f840a",
+   "date": "2026-10-14",
+   "subject": "docs: comment out RuleKit banner",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e38ea9e4ba",
+   "date": "2026-10-14",
+   "subject": "fix: resolve @typescript-eslint/unbound-method false positive for store actions (#3195)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b297cd1a1e",
+   "date": "2026-10-14",
+   "subject": "docs: add a testing section to the Nuxt guide (#3197)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5e71a880fd",
+   "date": "2026-10-14",
+   "subject": "chore: upgrade pnpm to 12.11.2 (#3196)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "270a217851",
+   "date": "2026-10-14",
+   "subject": "release: pinia@4.1.0 @pinia/testing@2.0.2 @pinia/nuxt@1.0.3",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "bf7ea46846",
+   "date": "2026-10-14",
+   "subject": "feat: warn when disposing a replaced store (#3193)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fddd7c5535",
+   "date": "2026-10-12",
+   "subject": "test: unused",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "52fc965fec",
+   "date": "2026-10-12",
+   "subject": "feat: add `getStores()` (#3194)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f48737e9aa",
+   "date": "2026-10-09",
+   "subject": "docs: fix links to heading anchors that use the wrong case (#3189)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "668e881313",
+   "date": "2026-10-09",
+   "subject": "refactor(nuxt): upgrade module for Nuxt 4.6 (#3188)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a1581860ec",
+   "date": "2026-10-07",
+   "subject": "fix(testing): notify shallow refs on initial state (#3187)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "98587ca465",
+   "date": "2026-09-26",
+   "subject": "fix(nuxt): resolve default storesDirs against each layer (#3185)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f4e0cb7a81",
+   "date": "2026-09-06",
+   "subject": "docs: fix dead Vue Devtools installation link (#3181)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a4eb2c581a",
+   "date": "2026-08-28",
+   "subject": "fix: trigger shallow refs patched via object syntax (fix #2861) (#3177)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "eef53d770d",
+   "date": "2026-08-27",
+   "subject": "chore: remove zlib dependency",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9ed5acf750",
+   "date": "2026-08-27",
+   "subject": "test(nuxt): re-enable integration tests",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "31c24e9edd",
+   "date": "2026-08-27",
+   "subject": "build(playground): support native vite config",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c3de81eca7",
+   "date": "2026-08-27",
+   "subject": "chore: up oxfmt",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "db7dc181d5",
+   "date": "2026-08-27",
+   "subject": "chore: up nuxt test utils",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "287947bee8",
+   "date": "2026-08-27",
+   "subject": "chore: up vue-router",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3d9a1853f6",
+   "date": "2026-08-27",
+   "subject": "chore: up vite",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e1c227e710",
+   "date": "2026-08-27",
+   "subject": "chore: up repo tooling",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e5f044a722",
+   "date": "2026-08-27",
+   "subject": "chore: up size tooling",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9dacb9db3b",
+   "date": "2026-08-27",
+   "subject": "chore: up docs tooling",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cf4e70e49e",
+   "date": "2026-08-27",
+   "subject": "chore: up nostics",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "76037e3e06",
+   "date": "2026-08-27",
+   "subject": "chore: up build tooling",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9b57da1d00",
+   "date": "2026-08-27",
+   "subject": "chore: up vue tooling",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f399f2d57c",
+   "date": "2026-08-27",
+   "subject": "chore: up nuxt",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "74b14b60c9",
+   "date": "2026-08-27",
+   "subject": "chore: up vitest",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "063ce278dc",
+   "date": "2026-08-27",
+   "subject": "chore: up vue",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6a359e935b",
+   "date": "2026-08-27",
+   "subject": "fix(hmr): preserve runtime state of empty placeholder objects (fix #2931) (#3175)",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "5d6ac5b864",
+   "date": "2026-08-12",
+   "subject": "ci: let pnpm version come from packageManager",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "35c334ba45",
+   "date": "2026-08-12",
+   "subject": "release: pinia@4.0.3 @pinia/nuxt@1.0.2",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6d5da4954f",
+   "date": "2026-08-11",
+   "subject": "chore: pnpm version",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f09d89422f",
+   "date": "2026-08-10",
+   "subject": "test: dedupe",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "3714487166",
+   "date": "2026-08-10",
+   "subject": "fix: guard __VUE_PROD_DEVTOOLS__ in dist output (#3168)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b10e7037ba",
+   "date": "2026-08-10",
+   "subject": "ci: fix branches",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "94ec8b1c18",
+   "date": "2026-08-10",
+   "subject": "ci: fix branches",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9db71974a2",
+   "date": "2026-07-27",
+   "subject": "docs: add robots.txt and sitemap.xml (#3171)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a94de27577",
+   "date": "2026-07-24",
+   "subject": "feat(nuxt): declare Nuxt 5 compatibility (#3166)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b19f9ba8b6",
+   "date": "2026-07-17",
+   "subject": "feat(playground): update to @vue/repl v4 (#3163)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "5bdf26c702",
+   "date": "2026-07-17",
+   "subject": "fix(ssr): replace reactive Set/Map state on hydration instead of unioning it (#3162)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ee1a590d82",
+   "date": "2026-07-16",
+   "subject": "release: @pinia/nuxt@1.0.1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "62a624e601",
+   "date": "2026-07-16",
+   "subject": "build: fix release script",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b0249de0bd",
+   "date": "2026-07-16",
+   "subject": "fix(types): avoid reserved .vue at the end of name",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "49c0b7a8e6",
+   "date": "2026-07-16",
+   "subject": "chore: comment",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e4f6d663df",
+   "date": "2026-07-15",
+   "subject": "refactor: playground fixes",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "ae4e3b2ba6",
+   "date": "2026-07-15",
+   "subject": "release: pinia@4.0.2 @pinia/testing@2.0.1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0203b2d021",
+   "date": "2026-07-15",
+   "subject": "ci: fix size check",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "39aae41b9a",
+   "date": "2026-07-15",
+   "subject": "refactor: build configuration (#3158)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "75009b03e7",
+   "date": "2026-07-15",
+   "subject": "release: pinia@4.0.1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2ed563c01a",
+   "date": "2026-07-15",
+   "subject": "chore: update pinia readme",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fb21766683",
+   "date": "2026-07-15",
+   "subject": "fix: Re-add missing types exports field (#3154)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d797385b11",
+   "date": "2026-07-14",
+   "subject": "fix(ci): pin pnpm to 11.7.0 to match action-setup bootstrap",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  }
+ ]
+}

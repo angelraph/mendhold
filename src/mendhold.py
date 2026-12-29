@@ -22,19 +22,27 @@ FIX = re.compile(
 FIX_BODY = re.compile(r"\b(fix(es|ed)?|close[sd]?|resolve[sd]?)\s+#\d+|\bCVE-\d{4}-\d+|\bGHSA-\w", re.I)
 # Commits that say "fix" but don't repair behaviour.
 NOT_FIX = re.compile(
-    r"^(docs?|tests?|style|chore|build|ci|refactor|feat|perf|release|bump)\b(\([^)]*\))?!?:|"
+    r"^fix (package\.json|tsconfig)|^(docs?|tests?|style|chore|build|ci|refactor|feat|perf|release|bump)\b(\([^)]*\))?!?:|"
     r"\b(typos?|lint(er|ing)?|format(ting)?|spelling|grammar|whitespace|clippy|eslint|codespell|mypy|pyright|"
     r"prettier|readme|changelog|docs?|docstrings?|comments?|flaky|flakes?|tests?|ci)\b", re.I)
 SKIP_PATH = re.compile(
     r"(^|/)(node_modules|vendor|third_party|dist|build|generated|__snapshots__|"
     r"tests?|__tests__|spec|testdata|fixtures|docs?|\.github|\.chainguard)/|"
-    r"(^|/)(test_[^/]*|[^/]*[_.-](test|tests|spec)\.[^/]+|CHANGELOG[^/]*|conftest\.py)$|"
+    r"(^|/)(test_[^/]*|[^/]*[_.-](test|tests|spec)\.[^/]+|CHANGELOG[^/]*|LICEN[CS]E[^/]*|NOTICE|conftest\.py)$|"
     r"(^|/)\.[^/]+$|"
     r"\.(lock|lockb|sum|md|mdx|rst|txt|svg|snap|map|csv|po)$|"
     r"(-lock\.(json|yaml)|\.min\.[a-z]+|\.pb\.go|_pb2\.py|\.g\.dart)$", re.I)
 COMMENT = re.compile(r"^(//|/\*|\*|--\s|<!--|#(?!\s*(include|if|define|endif)|\[))")
 IMPORT = re.compile(r"^(import|from|use|using|package|require|#\s*include|export \* from)\b")
+# One entry of an import list that spans several lines, such as "bstr::{ByteSlice, ByteVec},".
+ENTRY = re.compile(r"^[\w*]+(::[\w*]+)*(::\{[\w:*, ]+\}|\s+as\s+\w+)?,$")
+DECLARED = re.compile(r"^(let|var)( mut)? \w+;$")  # A name with no value yet.
 STRING = re.compile(r"""^(\w+ )?(["'])[^"']*\2,?$""")  # Go imports and plain list entries.
+MANIFEST = re.compile(r"(^|/)(Gemfile|package\.json|go\.mod|Cargo\.toml|pyproject\.toml|composer\.json|[^/]*\.gemspec)$")
+NEARBY = 5             # Lines around a fix where new code can be its replacement.
+KEYWORDS = {"if", "else", "elif", "for", "while", "in", "is", "not", "and", "or", "return", "let", "const", "var",
+            "def", "fn", "func", "function", "end", "none", "nil", "null", "true", "false", "self", "this", "new",
+            "await", "async", "try", "catch", "throw", "raise", "mut", "pub", "static", "std", "err", "ok"}
 TRIVIAL = {"else", "return", "break", "continue", "end", "begin", "try", "finally",
            "pass", "do", "then", "fi", "done", "default"}
 
@@ -60,9 +68,9 @@ def squash(lines):
 @functools.lru_cache(maxsize=200_000)
 def significant(line):
     text = norm(line)
-    if COMMENT.match(text) or IMPORT.match(text) or STRING.match(text):
+    if COMMENT.match(text) or IMPORT.match(text) or STRING.match(text) or ENTRY.match(text) or DECLARED.match(text):
         return False
-    words = re.findall(r"\w+", text)
+    words = re.findall(r"\w+", re.sub(r"\s(#|//)\s?.*", "", text))
     return sum(map(len, words)) >= 4 and not all(w in TRIVIAL for w in words)
 
 
@@ -139,7 +147,7 @@ class Repo:
         """{new path: (old path, [Hunk])} for changed and renamed files."""
         if (old, new) not in self._diffs:
             self._diffs[old, new] = parse_diff(self.git(
-                "diff", "--no-ext-diff", "--no-textconv", "--no-color", "-U0", "-M",
+                "diff", "--no-ext-diff", "--no-textconv", "--no-color", "-U0", "-M", "--ignore-cr-at-eol",
                 "--src-prefix=a/", "--dst-prefix=b/", old, new))
         return self._diffs[old, new]
 
@@ -149,7 +157,7 @@ class Repo:
         if not shas:
             return
         out = self.git("log", "--no-walk", "--stdin", "-p", "-m", "--first-parent", "--format=%x1e%H %P",
-                       "--no-ext-diff", "--no-textconv", "--no-color", "-U0", "-M",
+                       "--no-ext-diff", "--no-textconv", "--no-color", "-U0", "-M", "--ignore-cr-at-eol",
                        "--src-prefix=a/", "--dst-prefix=b/", stdin="\n".join(shas))
         for entry in re.split(r"(?m)^\x1e", out)[1:]:
             head, _, body = entry.partition("\n")
@@ -207,7 +215,8 @@ def parse_diff(text):
 
 
 def is_fix(commit):
-    if NOT_FIX.search(commit.subject):
+    # Landing reverted work again is normal, and the quoted title isn't the revert's own.
+    if NOT_FIX.search(commit.subject) or commit.subject.startswith('Revert "'):
         return False
     return bool(FIX.search(commit.subject) or FIX_BODY.search(commit.body))
 
@@ -245,8 +254,9 @@ def judge(fix, pr, base, base_text, head_text, added):
     dropped = [x for x in gained if x in pr_old and x not in pr_new]
     if not dropped:
         return None
-    # Still there, but moved or laid out differently.
-    if squash(dropped) in squash(pr.new) or squash(dropped) in head_text:
+    # Still there, but moved or laid out differently. An identical line elsewhere doesn't count.
+    text = squash(dropped)
+    if text in squash(pr.new) or (text in head_text and head_text.count(text) >= base_text.count(text)):
         return None
     if sum(1 for x in dropped if x in added) * 2 >= len(dropped):
         return None
@@ -258,11 +268,33 @@ def judge(fix, pr, base, base_text, head_text, added):
         return "undone" if all(x in pr_new for x in lost) else "touched"
     # The fix only added code, and nothing took its place.
     rest = Counter(pr_new) - Counter(pr_old)
-    if rest:
-        return "touched"
-    # Removing a whole block of other code around the fix is a deletion, not an undo.
     others = Counter(pr_old) - Counter(after) - Counter(pr_new)
-    return None if sum(others.values()) > 0 else "undone"
+    if rest:
+        # Fine if each new line stands for an old one beside the fix, not for the fix itself.
+        beside = after in (pr_old[:len(after)], pr_old[-len(after):])
+        return "undone" if beside and sum(others.values()) == sum(rest.values()) else "touched"
+    # Removing a whole block of other code around the fix is a deletion, not an undo.
+    return None if others else "undone"
+
+
+def names(lines):
+    return {w for x in lines for w in re.findall(r"[A-Za-z_]\w+", x) if w.lower() not in KEYWORDS}
+
+
+def replaced(fix, pr, hunks, undoing):
+    """True when the pull request writes new code around the fix that uses the same names.
+
+    That is a rewrite for a person to read, not a return to the old code. undoing holds the
+    lines from before the whole fix commit: putting those back is not new code.
+    """
+    if not Counter(sig(fix.new)) - Counter(sig(fix.old)):
+        return False
+    lo, hi = pr.old_start - NEARBY, pr.old_start + len(pr.old) + NEARBY
+    near = [h for h in hunks if h.old_start <= hi and h.old_start + len(h.old) >= lo]
+    gone = {squash([x]) for h in near for x in sig(h.old)} | undoing
+    fresh = [x for h in near for x in sig(h.new) if squash([x]) not in gone]
+    changed = Counter(sig(fix.new)) - Counter(sig(fix.old))
+    return bool(names(changed) & names(fresh))
 
 
 def restore_patch(path, fix, pr, head):
@@ -271,6 +303,10 @@ def restore_patch(path, fix, pr, head):
     if sig(fix.old):
         at = find_block(head, fix.old, start, start + len(pr.new) + 1)
         at, old = (start, pr.new) if at is None else (at, head[at:at + len(fix.old)])
+    elif sig(pr.new):
+        # The lines beside the fix were edited: keep them, and add the fix on its own side.
+        first = sig(pr.old)[:len(sig(fix.new))] == sig(fix.new)
+        at, old = start if first else start + len(pr.new), []
     else:
         at, old = start, pr.new
     pre, post = head[max(0, at - 3):at], head[at + len(old):at + len(old) + 3]
@@ -291,6 +327,9 @@ def allowances(repo, base, head):
     for entry in repo.git("log", "--format=%s%n%b%x00", f"{base}..{head}").split("\0"):
         allowed += [(m[1].lower(), "declared revert") for m in
                     re.finditer(r"This reverts commit ([0-9a-f]{7,40})", entry, re.I)]
+        # Other tools write: revert: "the fix's own title" (#12)
+        allowed += [(m[1].strip(), "declared revert") for m in
+                    re.finditer(r'^revert:?\s+"(.{8,})"', entry, re.I | re.M)]
         allowed += [(m[1].lower(), m[2].strip()) for m in
                     re.finditer(r"^Mendhold-Allow:\s*([0-9a-f]{7,40})[ \t]+(\S.*)$", entry, re.I | re.M)]
     return allowed
@@ -327,18 +366,31 @@ def analyze(repo, base, head):
         before, after = repo.lines(base, old), repo.lines(head, path)
         before_text, after_text = squash(before), squash(after)
         for sha, then in suspects[path].items():
-            for fix in repo.fix_diff(sha).get(then, (None, None))[1] or []:
+            parts = repo.fix_diff(sha).get(then, (None, None))[1] or []
+            undoing = {squash([x]) for part in parts for x in sig(part.old) + sig(part.new)}
+            for fix in parts:
                 for pr in hunks:
                     verdict = judge(fix, pr, before, before_text, after_text, added)
+                    if verdict == "undone" and MANIFEST.search(path) and not sig(fix.old):
+                        continue  # The dependency is gone, so its version no longer matters.
+                    if verdict == "undone" and replaced(fix, pr, hunks, undoing):
+                        verdict = "touched"
                     key = (sha, path, fix.new_start)
                     if verdict and key not in seen:
                         seen.add(key)
                         findings.append(Finding(
                             "fix-" + verdict, path, max(1, pr.new_start + (1 if pr.new else 0)),
                             repo.commit(sha), sig(fix.new), sig(fix.old), restore_patch(path, fix, pr, after)))
+    # A piece right beside a rewritten piece of the same fix belongs to the same rewrite.
+    rewritten = [f for f in findings if f.rule == "fix-touched"]
+    findings = [f._replace(rule="fix-touched") if any(
+        f.commit.sha == r.commit.sha and f.path == r.path and abs(f.line - r.line) <= NEARBY
+        for r in rewritten) else f for f in findings]
     allowed, kept, excused = allowances(repo, base, head), [], []
     for f in findings:
-        why = next((why for sha, why in allowed if f.commit.sha.startswith(sha)), None)
+        title = re.sub(r"\s*\(#\d+\)$", "", f.commit.subject)
+        why = next((why for what, why in allowed
+                    if f.commit.sha.startswith(what) or re.sub(r"\s*\(#\d+\)$", "", what) == title), None)
         (excused.append((f, why)) if why else kept.append(f))
     return kept, excused
 
@@ -360,13 +412,18 @@ def report(kept, excused, shallow=False):
     touched = [f for f in kept if f.rule != "fix-undone"]
     for f in undone:
         print(f"\nPut this fix back in {quote(f.path, 200)} (from {f.commit.sha[:10]}, {f.commit.date}).")
-        print("Save the lines between the markers to a file and run: git apply <file>")
+        print("Save the lines between the markers to a file and run: git apply --ignore-whitespace <file>")
         print("----- patch -----")
         # A leading space would break the patch, so only defuse lines that start a command.
         print("\n".join(x if not x.startswith("::") else " " + x for x in f.patch.split("\n")), end="")
         print("----- end patch -----")
     # Rewriting old code is normal work, so it goes in the log and not on the pull request.
+    blocked = {f.commit.sha for f in undone}
     for f in touched:
+        if f.commit.sha in blocked:
+            print(f"Another part of the same fix changed in {quote(f.path, 200)} line {f.line}. "
+                  f"Check it too: git show {f.commit.sha[:10]}")
+            continue
         print(f"Note: {quote(f.path, 200)} line {f.line} rewrites part of a fix from {f.commit.sha[:10]}, "
               f"\"{quote(f.commit.subject)}\"")
     for f in undone[:MAX_ANNOTATIONS]:

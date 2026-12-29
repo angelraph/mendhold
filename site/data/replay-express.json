@@ -1,0 +1,806 @@
+{
+ "repo": "expressjs/express",
+ "asked": 100,
+ "changes": [
+  {
+   "sha": "2b40687138",
+   "date": "2026-12-28",
+   "subject": "refactor: use spread syntax, name functions and simplify helpers (#6136)",
+   "undone": 0,
+   "noted": 3,
+   "fixes": []
+  },
+  {
+   "sha": "7fca6d4379",
+   "date": "2026-12-28",
+   "subject": "examples: add SSL and TypeScript examples (#4680)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d2bf34ffa8",
+   "date": "2026-12-28",
+   "subject": "build: switch to neostandard (#3538)",
+   "undone": 0,
+   "noted": 87,
+   "fixes": []
+  },
+  {
+   "sha": "8d3860859a",
+   "date": "2026-12-28",
+   "subject": "examples: fix input validation, escaping and error handling (#6689)",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "df1d3f5ff2",
+   "date": "2026-12-28",
+   "subject": "fix: replace deprecated module.parent with require.main === module in examples (#7092)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9d208cbd7c",
+   "date": "2026-12-28",
+   "subject": "deps: bump mocha to ^12 and raise minimum dependency versions (#7557)",
+   "undone": 0,
+   "noted": 6,
+   "fixes": []
+  },
+  {
+   "sha": "e03a219083",
+   "date": "2026-12-28",
+   "subject": "docs: remove the generator from the readme (#7593)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d72f2f41eb",
+   "date": "2026-12-28",
+   "subject": "test: add missing coverage and fix mistakes in existing tests (#7572)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2af69245fd",
+   "date": "2026-12-28",
+   "subject": "build(deps): bump the github-actions group across 1 directory with 5 updates (#7678)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e1464d8adf",
+   "date": "2026-12-28",
+   "subject": "ci: build with node v27 (#7573)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1be42d7bf4",
+   "date": "2026-12-28",
+   "subject": "build(deps-dev): bump supertest to ^7.3.2 (#7600)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "dc356f9ce2",
+   "date": "2026-12-28",
+   "subject": "docs: fix and lint JSDoc, and fix outdated comments (#7668)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "4c2121fd08",
+   "date": "2026-12-28",
+   "subject": "Security: upgrade nyc to 18.0.0 (#7677)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "30356b294d",
+   "date": "2026-12-28",
+   "subject": "docs: fix outdated comments in JSDoc and examples (#7666)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e64d9fe8a5",
+   "date": "2026-12-28",
+   "subject": "docs: remove unnecessary Redis setup instructions from session example (#7670)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "43fca52d28",
+   "date": "2026-11-02",
+   "subject": "deps: body-parser@^2.4.0 (#7563)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "6389ae5e39",
+   "date": "2026-11-02",
+   "subject": "build(deps): bump the github-actions group with 7 updates (#7575)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "bcc0551cb7",
+   "date": "2026-11-02",
+   "subject": "build(deps-dev): bump hbs from 4.3.1 to 4.4.0 (#7580)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1c6f1b0fe4",
+   "date": "2026-10-23",
+   "subject": "test: expand coverage for request, response and view behavior (#7112)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0dee2c52c7",
+   "date": "2026-10-17",
+   "subject": "docs: correct crossed names in the emeritus triagers list (#7529)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a419aa7350",
+   "date": "2026-10-09",
+   "subject": "Revert \"build(deps-dev): bump supertest from 6.3.0 to 7.3.0 (#7494)\" (#7518)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6d2df035a9",
+   "date": "2026-10-09",
+   "subject": "build(deps-dev): bump supertest from 6.3.0 to 7.3.0 (#7494)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "cf6722bf89",
+   "date": "2026-10-09",
+   "subject": "5.3.0 (#7468)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8c2fcfcb7d",
+   "date": "2026-10-09",
+   "subject": "docs: fix typos and a stale API reference in lib comments (#7512)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9efc29e280",
+   "date": "2026-10-06",
+   "subject": "docs: fix pass-through typos (#7509)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2717ae3cbf",
+   "date": "2026-10-06",
+   "subject": "build(deps): bump the github-actions group with 3 updates (#7499)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "de777714df",
+   "date": "2026-10-06",
+   "subject": "build(deps-dev): bump hbs from 4.3.0 to 4.3.1 (#7500)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9169cbe112",
+   "date": "2026-10-06",
+   "subject": "docs: add missing apostrophe in example (#7483)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7ef98448f8",
+   "date": "2026-09-28",
+   "subject": "build(deps-dev): bump morgan from 1.12.0 to 1.12.1 (#7493)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3b7e39fe74",
+   "date": "2026-09-28",
+   "subject": "deps: bump qs minimum to 6.16.0 (#7478)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "98bd4cd96b",
+   "date": "2026-09-28",
+   "subject": "deps: proxy-addr@^2.0.8 (#7474)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9a34acf03c",
+   "date": "2026-09-15",
+   "subject": "fix(res.send): preserve ETag generation with Transfer-Encoding (#7459)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "3ce6d0eb86",
+   "date": "2026-09-13",
+   "subject": "ci: add npm staged publication with dist-tag support (#7464)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "53d4a0d606",
+   "date": "2026-09-11",
+   "subject": "docs: fix capitalization of GitHub Discussions in Readme (#7426)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "bed501c695",
+   "date": "2026-09-08",
+   "subject": "build(deps-dev): bump morgan from 1.11.0 to 1.12.0 (#7461)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4e65ec983d",
+   "date": "2026-09-08",
+   "subject": "build(deps): bump the github-actions group with 5 updates (#7462)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4fe723dad4",
+   "date": "2026-09-08",
+   "subject": "build(deps-dev): bump hbs from 4.2.1 to 4.3.0 (#7450)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c35284ee7a",
+   "date": "2026-09-08",
+   "subject": "chore: group github actions updates (#7460)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "023767fe98",
+   "date": "2026-08-22",
+   "subject": "build(deps): bump github/codeql-action/upload-sarif (#7400)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2574a53bbc",
+   "date": "2026-08-22",
+   "subject": "build(deps): bump coverallsapp/github-action from 2.3.7 to 2.3.8 (#7399)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "91d333b4cf",
+   "date": "2026-08-22",
+   "subject": "docs(res.location): clean up deprecated back string references (#7406)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "28f732e98f",
+   "date": "2026-08-22",
+   "subject": "build(deps): bump actions/checkout from 7.0.0 to 7.0.1 (#7403)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8ba0c07fdc",
+   "date": "2026-08-22",
+   "subject": "deps: bump body-parser to ^2.3.0 to fix CVE-2026-12590 (#7390)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "a3714473fe",
+   "date": "2026-07-27",
+   "subject": "build(deps-dev): bump hbs from 4.2.0 to 4.2.1 (#7152)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ae6dd37680",
+   "date": "2026-07-12",
+   "subject": "feat: allow conditional revalidation for QUERY requests (#7366)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ba006766fb",
+   "date": "2026-07-06",
+   "subject": "build(deps-dev): bump morgan from 1.10.1 to 1.11.0 (#7353)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5175d2f357",
+   "date": "2026-07-06",
+   "subject": "build(deps): bump actions/checkout from 6.0.2 to 7.0.0 (#7345)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "66878d3e70",
+   "date": "2026-07-05",
+   "subject": "docs: use the new logo (#7316)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "18e5985b8a",
+   "date": "2026-06-15",
+   "subject": "fix(res.send): add Content-Length header only if Transfer-Encoding is not present (#4893)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "59e205a57a",
+   "date": "2026-06-15",
+   "subject": "Upgrade `content-disposition` (#7233)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "b3004cb8c8",
+   "date": "2026-06-15",
+   "subject": "build(deps): bump github/codeql-action from 4.35.2 to 4.36.0 (#7297)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9d8223d92e",
+   "date": "2026-06-15",
+   "subject": "fix: replace deprecated trimRight() with trimEnd() (#7265)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "90ec6206d3",
+   "date": "2026-06-15",
+   "subject": "Improve error logging by logging full error object (#6464)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cb19f04170",
+   "date": "2026-06-15",
+   "subject": "Upgrade `content-type` (#7234)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "a08da78e64",
+   "date": "2026-06-14",
+   "subject": "deps: bump qs minimum to 6.15.2 (#7305)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "dae209ae65",
+   "date": "2026-05-17",
+   "subject": "build(deps): bump github/codeql-action from 4.35.1 to 4.35.2 (#7212)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "777001a0f5",
+   "date": "2026-05-17",
+   "subject": "build(deps): bump actions/upload-artifact from 7.0.0 to 7.0.1 (#7211)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "64576bde91",
+   "date": "2026-05-17",
+   "subject": "build(deps): bump actions/setup-node from 6.3.0 to 6.4.0 (#7210)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f5c159b112",
+   "date": "2026-05-17",
+   "subject": "ci: build express with node.js v26 (#7218)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "2eae22b1e1",
+   "date": "2026-05-17",
+   "subject": "chore: ensure safe config in the npmrc (#7144)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f873ac2312",
+   "date": "2026-05-04",
+   "subject": "fixed typo in history.md (#7191)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6340c1eaae",
+   "date": "2026-04-23",
+   "subject": "build(deps): bump github/codeql-action from 4.32.4 to 4.35.1 (#7150)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8cc3afa8e3",
+   "date": "2026-04-23",
+   "subject": "build(deps): bump actions/setup-node from 6.2.0 to 6.3.0 (#7149)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e7fd63a387",
+   "date": "2026-04-23",
+   "subject": "build(deps): bump actions/download-artifact from 8.0.0 to 8.0.1 (#7148)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8e022edc91",
+   "date": "2026-04-06",
+   "subject": "docs: update npm install docs URL in Readme.md (#7159)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e5099198b2",
+   "date": "2026-03-30",
+   "subject": "docs: remove dead link from Readme (#7136)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6c4249feec",
+   "date": "2026-03-01",
+   "subject": "docs: replace dummy with placeholder in example comments (#7064)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "06e2367f91",
+   "date": "2026-03-01",
+   "subject": "build(deps): bump actions/upload-artifact from 6.0.0 to 7.0.0 (#7074)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e3b962c558",
+   "date": "2026-03-01",
+   "subject": "build(deps): bump actions/download-artifact from 7.0.0 to 8.0.0 (#7073)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "411061d94e",
+   "date": "2026-03-01",
+   "subject": "build(deps): bump github/codeql-action from 4.32.0 to 4.32.4 (#7072)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b4ab7d65d7",
+   "date": "2026-02-23",
+   "subject": "test: include edge case tests for `res.type()` (#7037)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c4cc78bdf5",
+   "date": "2026-02-21",
+   "subject": "docs: fix README security policy link (#7029)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "925a1dff1e",
+   "date": "2026-02-21",
+   "subject": "fix: bump qs minimum to ^6.14.2 for CVE-2026-2391 (#7057)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9c85a25c02",
+   "date": "2026-02-14",
+   "subject": "Remove duplicate tests in res.location and res.jsonp (#6996)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1140301f6a",
+   "date": "2026-02-10",
+   "subject": "build(deps): bump github/codeql-action from 4.31.9 to 4.32.0 (#7013)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c76ed5ae05",
+   "date": "2026-02-10",
+   "subject": "build(deps): bump actions/setup-node from 6.1.0 to 6.2.0 (#7012)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2d4192ebb3",
+   "date": "2026-02-10",
+   "subject": "build(deps): bump actions/checkout from 6.0.1 to 6.0.2 (#7011)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "66404b347a",
+   "date": "2026-02-01",
+   "subject": "docs: Add @GroophyLifefor to the triage team (#6995)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d12772393c",
+   "date": "2026-01-31",
+   "subject": "fix: search example to support Redis v4+ and Express 4/5 (#6274)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6b7ccfcf12",
+   "date": "2026-01-31",
+   "subject": "test: add test for normalizeType fallback when mime lookup fails (#6894)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c9ecf7b658",
+   "date": "2026-01-31",
+   "subject": "feat: Allow passing null or undefined as the value for options in app.render (#6903)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a479419b16",
+   "date": "2026-01-19",
+   "subject": "feat: do not modify the Content-Type twice when sending strings (#6991)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5a4568abfe",
+   "date": "2026-01-17",
+   "subject": "chore: remove benchmarks directory (#6992)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "912893c07c",
+   "date": "2026-01-16",
+   "subject": "test: added unit tests for utils.compileETag to cover valid and invalid inputs (#6534)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ae265a90c7",
+   "date": "2026-01-16",
+   "subject": "docs: fix JSDoc for req.accepts() return value and parameter format (#6936)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9a3f7ff412",
+   "date": "2026-01-16",
+   "subject": "Polish HTML structure of the response in the res.redirect() function (#5167)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "2cd372e34c",
+   "date": "2026-01-12",
+   "subject": "docs: add @krzysdz to the triage team (#6482)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "04d3a49976",
+   "date": "2026-01-07",
+   "subject": "build(deps): bump actions/setup-node from 6.0.0 to 6.1.0 (#6962)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "bc7d155f53",
+   "date": "2026-01-07",
+   "subject": "build(deps): bump actions/checkout from 6.0.0 to 6.0.1 (#6963)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "00bb633ca6",
+   "date": "2026-01-07",
+   "subject": "deps: qs@^6.14.1",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "3c0ad4e8dc",
+   "date": "2026-01-07",
+   "subject": "build(deps): bump github/codeql-action from 4.31.6 to 4.31.9 (#6964)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4ae96bdf5e",
+   "date": "2026-01-07",
+   "subject": "build(deps): bump actions/upload-artifact from 5.0.0 to 6.0.0 (#6965)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6cd404eb28",
+   "date": "2026-01-07",
+   "subject": "fix: enhance req.acceptsCharsets method (#6088)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3e81873b52",
+   "date": "2026-01-07",
+   "subject": "build(deps): bump actions/download-artifact from 6.0.0 to 7.0.0 (#6961)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b5aae87594",
+   "date": "2026-01-05",
+   "subject": "doc: fix security.md link to point to security tab",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b8fc000f31",
+   "date": "2026-01-05",
+   "subject": "docs: use global Security policy",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c2fb76e99f",
+   "date": "2025-12-19",
+   "subject": "docs: add @rxmarbles to triagers (#6953)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9eb700151b",
+   "date": "2025-12-09",
+   "subject": "📝 add note to history",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "dbac741a49",
+   "date": "2025-12-01",
+   "subject": "5.2.1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "697547cde6",
+   "date": "2025-12-01",
+   "subject": "Revert \"sec: security patch for CVE-2024-51999\"",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  }
+ ]
+}

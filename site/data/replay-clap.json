@@ -1,0 +1,806 @@
+{
+ "repo": "clap-rs/clap",
+ "asked": 100,
+ "changes": [
+  {
+   "sha": "275db34ea9",
+   "date": "2026-11-30",
+   "subject": "Merge pull request #6587 from clap-rs/template-update",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d966121e34",
+   "date": "2026-12-01",
+   "subject": "chore(deps): Update compatible (dev) (#6589)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2f917aaf5d",
+   "date": "2026-12-01",
+   "subject": "chore(deps): Update compatible (actions) (#6588)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f733b73a1c",
+   "date": "2026-11-26",
+   "subject": "Merge pull request #6583 from pei711/fix/6580-unused-results",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4201754a40",
+   "date": "2026-11-24",
+   "subject": "Merge pull request #6582 from wetneb/patch-1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "54fac10c7b",
+   "date": "2026-11-24",
+   "subject": "chore: Release",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "547f59d214",
+   "date": "2026-11-24",
+   "subject": "docs: Update changelog",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "406918d795",
+   "date": "2026-11-24",
+   "subject": "Merge pull request #6575 from g4lb/perf-remove-overrides-one-pass",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "487474f013",
+   "date": "2026-11-19",
+   "subject": "chore: Release",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "92330aa457",
+   "date": "2026-11-19",
+   "subject": "docs: Update changelog",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ccaeed534c",
+   "date": "2026-11-19",
+   "subject": "Merge pull request #6581 from epage/assert",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "db2ba03320",
+   "date": "2026-11-19",
+   "subject": "Merge pull request #6576 from epage/template",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "db86ef6ecc",
+   "date": "2026-11-16",
+   "subject": "chore: Release",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "416d0b0e60",
+   "date": "2026-11-16",
+   "subject": "docs: Update changelog",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "bebd2fdf6d",
+   "date": "2026-11-16",
+   "subject": "Merge pull request #6569 from kpreid/derive-stack-usage",
+   "undone": 0,
+   "noted": 5,
+   "fixes": []
+  },
+  {
+   "sha": "552461024b",
+   "date": "2026-11-16",
+   "subject": "chore(deps): Update Rust Stable to v1.100 (#6572)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "61d7b6f190",
+   "date": "2026-11-16",
+   "subject": "Merge pull request #6574 from epage/lints",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "54605ceeee",
+   "date": "2026-11-14",
+   "subject": "Merge pull request #6570 from epage/ci",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ec93e71255",
+   "date": "2026-11-02",
+   "subject": "Merge pull request #6558 from clap-rs/renovate/crate-ci-typos-1.x",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "094f663484",
+   "date": "2026-11-02",
+   "subject": "Merge pull request #6559 from clap-rs/renovate/zizmorcore-zizmor-pre-commit-1.x",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "db30b39a55",
+   "date": "2026-11-01",
+   "subject": "chore(deps): Update compatible (dev) (#6557)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6bda9a50a3",
+   "date": "2026-11-01",
+   "subject": "chore(deps): Update compatible (actions) (#6556)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ccc89b8387",
+   "date": "2026-10-06",
+   "subject": "chore(deps): Update Rust Stable to v1.99 (#6545)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4be56132cf",
+   "date": "2026-10-01",
+   "subject": "chore(deps): Update Rust crate jiff to v0.2.37 (#6541)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2d18654f82",
+   "date": "2026-10-01",
+   "subject": "chore(deps): Update compatible (actions) (#6542)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "89b12436f0",
+   "date": "2026-09-30",
+   "subject": "Merge pull request #6539 from clap-rs/renovate/crate-ci-typos-1.x",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "61f0fad591",
+   "date": "2026-10-01",
+   "subject": "chore(deps): Update Prek to v0.5.3 (#6540)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6cde7384bc",
+   "date": "2026-09-26",
+   "subject": "Merge pull request #6535 from epage/action",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8ab46fe22b",
+   "date": "2026-09-21",
+   "subject": "docs(ai): Explicitly exclude shell script logic",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8542fea5f9",
+   "date": "2026-09-18",
+   "subject": "chore: Rename master to main",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7f26a2553e",
+   "date": "2026-09-17",
+   "subject": "chore(ci): Remove unused bench job",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "83e9a13e47",
+   "date": "2026-09-17",
+   "subject": "chore(ci): Resolve conflict",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2cb76fdf38",
+   "date": "2026-09-15",
+   "subject": "chore: Release",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0b00b8d330",
+   "date": "2026-09-15",
+   "subject": "docs: Update changelog",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "34430008f6",
+   "date": "2026-09-15",
+   "subject": "Merge pull request #6526 from bonnefoa/fix-completion-escape",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "e6adcc21a6",
+   "date": "2026-09-14",
+   "subject": "chore(release): Simplify replacements",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "13f2db5072",
+   "date": "2026-09-14",
+   "subject": "chore: Release",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3304fead40",
+   "date": "2026-09-14",
+   "subject": "docs: Update changelog",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7b2ad34cfd",
+   "date": "2026-09-14",
+   "subject": "Merge pull request #6521 from r-near/feat/derive-deferred-initialization",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "4380302f04",
+   "date": "2026-09-14",
+   "subject": "chore(deps): Update Rust crate trybuild to v1.0.120 (#6509)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a812461690",
+   "date": "2026-09-14",
+   "subject": "Merge pull request #6528 from epage/template",
+   "undone": 0,
+   "noted": 24,
+   "fixes": []
+  },
+  {
+   "sha": "48ed7869b9",
+   "date": "2026-09-09",
+   "subject": "Merge pull request #6519 from epage/debug",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "af3044228b",
+   "date": "2026-09-01",
+   "subject": "Merge pull request #6510 from clap-rs/renovate/crate-ci-typos-1.x",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6982fb1c98",
+   "date": "2026-08-20",
+   "subject": "chore(deps): Update Rust Stable to v1.98 (#6498)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "39f514069e",
+   "date": "2026-08-20",
+   "subject": "Merge pull request #6492 from wahidrizka/scrape-git-example",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5b81f1012d",
+   "date": "2026-08-12",
+   "subject": "chore: Release",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7b02708418",
+   "date": "2026-08-12",
+   "subject": "docs: Update changelog",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6689200988",
+   "date": "2026-08-12",
+   "subject": "Merge pull request #6482 from codeAnqiang-ma/fix/mangen-hidden-positional-synopsis",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8e50ec891e",
+   "date": "2026-08-11",
+   "subject": "chore: Release",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1f7ca4eb9b",
+   "date": "2026-08-11",
+   "subject": "chore: Update transitive clap",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3e790f2cbe",
+   "date": "2026-08-11",
+   "subject": "docs: Update changelog",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0b83f878fc",
+   "date": "2026-08-11",
+   "subject": "Merge pull request #6477 from antoniszymanski/master",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "4a622b4340",
+   "date": "2026-08-06",
+   "subject": "chore: Release",
+   "undone": 0,
+   "noted": 5,
+   "fixes": []
+  },
+  {
+   "sha": "e1f6b90d44",
+   "date": "2026-08-06",
+   "subject": "docs: Update changelog",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a9660f4cc5",
+   "date": "2026-08-06",
+   "subject": "Merge pull request #6467 from sylvestre/mangen-override-usage",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "715b812f3b",
+   "date": "2026-08-06",
+   "subject": "chore: Release",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "89e6e9b59c",
+   "date": "2026-08-06",
+   "subject": "docs: Update changelog",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3918cb4db6",
+   "date": "2026-08-06",
+   "subject": "Merge pull request #6468 from sjh9714/fix-bash-posix-fn-name",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "526c819063",
+   "date": "2026-08-06",
+   "subject": "Merge pull request #6469 from latent-9/docs/fix-derive-reference-link",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4684d7abc5",
+   "date": "2026-08-05",
+   "subject": "chore: Release",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "51d50ad3ae",
+   "date": "2026-08-05",
+   "subject": "docs: Update changelog",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3bc3622205",
+   "date": "2026-08-05",
+   "subject": "Merge pull request #6457 from bl4ck4t/master",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "8a3127be7f",
+   "date": "2026-08-04",
+   "subject": "docs(ci): Remove ambiguity in PR template",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e48aba7bb0",
+   "date": "2026-08-03",
+   "subject": "Merge pull request #6465 from d-a-v-i--/rename-internal-blacklist-field",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "ccc92c3b11",
+   "date": "2026-08-01",
+   "subject": "Merge pull request #6462 from clap-rs/renovate/j178-prek-action-3.x",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "835a9a5f96",
+   "date": "2026-08-01",
+   "subject": "chore(deps): Update compatible (dev) (#6461)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "80e73bfa1d",
+   "date": "2026-07-31",
+   "subject": "Merge pull request #6456 from Guflly/agent/configurable-alias-example",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8d3b2b040f",
+   "date": "2026-07-31",
+   "subject": "chore: Release",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6831ecbc10",
+   "date": "2026-07-31",
+   "subject": "docs: Update changelog",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d0a3980fa7",
+   "date": "2026-07-31",
+   "subject": "Merge pull request #6454 from aashish-thapa/fix/partially-optional-value-names",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "ad8a3f9776",
+   "date": "2026-07-31",
+   "subject": "Merge pull request #6459 from InuDial/docs/help-for-review",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f8ac8c5f1b",
+   "date": "2026-07-27",
+   "subject": "Merge pull request #6453 from nikolauspschuetz/docs-valuerange-empty-range-panics",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d93a00d64e",
+   "date": "2026-07-27",
+   "subject": "chore: Release",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4709d1a391",
+   "date": "2026-07-27",
+   "subject": "docs(complete): Update changelog",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2246e8b0c7",
+   "date": "2026-07-27",
+   "subject": "Merge pull request #6455 from epage/possible",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "466b2be56c",
+   "date": "2026-07-21",
+   "subject": "chore: Release",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "dbc0790060",
+   "date": "2026-07-21",
+   "subject": "docs: Update changelog",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "dd40ed75eb",
+   "date": "2026-07-21",
+   "subject": "Merge pull request #6451 from epage/syn3",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "12e50b3bc8",
+   "date": "2026-07-20",
+   "subject": "chore: Release",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d6267d5497",
+   "date": "2026-07-20",
+   "subject": "docs: Update changelog",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "99a401805e",
+   "date": "2026-07-20",
+   "subject": "Merge pull request #6413 from arihant2math/issue/6412",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0838e824e6",
+   "date": "2026-07-17",
+   "subject": "chore: Release",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f8553c98e1",
+   "date": "2026-07-17",
+   "subject": "docs: Update changelog",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "308f18b1cf",
+   "date": "2026-07-17",
+   "subject": "Merge pull request #6400 from Benjas333/fix/nushell_completions",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "67c5dfbb5a",
+   "date": "2026-07-15",
+   "subject": "chore: Release",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "496398c5d1",
+   "date": "2026-07-15",
+   "subject": "docs: Update changelog",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1d302a9bb4",
+   "date": "2026-07-15",
+   "subject": "Merge pull request #6441 from Its-Just-Nans/alias-singular",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c7c3184f6d",
+   "date": "2026-07-14",
+   "subject": "docs(contrib): Fix broken links",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4a35e3bcab",
+   "date": "2026-07-10",
+   "subject": "chore(deps): Update Rust Stable to v1.97 (#6436)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9f5451d597",
+   "date": "2026-07-09",
+   "subject": "style: Make clippy happy",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fcc0e199fd",
+   "date": "2026-07-09",
+   "subject": "Merge pull request #6438 from maxtaran2010/fix/typos-in-comments",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d3e59a9ab2",
+   "date": "2026-07-01",
+   "subject": "chore: Release",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d997f878c4",
+   "date": "2026-07-01",
+   "subject": "docs: Update changelog",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fb6058cc38",
+   "date": "2026-07-01",
+   "subject": "Merge pull request #6409 from heaths/pwsh-support",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3a4f2d031b",
+   "date": "2026-06-30",
+   "subject": "Merge pull request #6427 from clap-rs/renovate/shlex-2.x",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "67ebaed4ac",
+   "date": "2026-06-30",
+   "subject": "Merge pull request #6426 from clap-rs/renovate/actions-checkout-7.x",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d8ff2cb2b5",
+   "date": "2026-06-30",
+   "subject": "Merge pull request #6425 from clap-rs/renovate/crate-ci-typos-1.x",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3da07b0e4b",
+   "date": "2026-07-01",
+   "subject": "chore(deps): Update compatible (dev) (#6424)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "348cff3fc4",
+   "date": "2026-06-30",
+   "subject": "chore: Release",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d4783779f8",
+   "date": "2026-06-30",
+   "subject": "docs: Update changelog",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  }
+ ]
+}
