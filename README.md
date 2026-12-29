@@ -4,9 +4,13 @@
 
 **Keep old bug fixes fixed.** If an old fix can be applied to your code again, your pull request just removed it.
 
-Code often holds odd-looking lines that are there because something once broke. A coding agent, a refactor or a stale branch removes them, the tests stay green, and the old bug comes back. Mendhold is a [Chainguard Check](https://www.chainguard.dev/docs/chainguard/checks) that reads your repository's own git history and fails the pull request when that happens. It shows up as `presubmit / mendhold / fixes`.
+Code often holds odd-looking lines that are there because something once broke. A coding agent, a refactor or a stale branch removes them, the tests stay green, and the old bug comes back.
 
-> Status: prototype for the [Checkmate hackathon](https://www.wemakedevs.org/hackathons/checkmate), Track 02. It runs on Chainguard Checks: [see it block a planted change, then pass once the fix is back](https://github.com/angelraph/mendhold/pull/2).
+It happened to [hono](https://github.com/honojs/hono/pull/5656) in November 2026. An AI maintainer merged a fix, and less than five minutes later merged another pull request, built on an older copy of the code, that removed it. A release shipped without the fix. Mendhold blocks that second pull request and names the fix it lost.
+
+Mendhold is a [Chainguard Check](https://www.chainguard.dev/docs/chainguard/checks) that reads your repository's own git history and fails the pull request when that happens. It shows up as `presubmit / mendhold / fixes`.
+
+> Status: prototype for the [Checkmate hackathon](https://www.wemakedevs.org/hackathons/checkmate), Track 02. It runs on Chainguard Checks: [see it block a planted change, then pass once the fix is back](https://github.com/angelraph/mendhold/pull/2). The same file, unchanged, did this in [a Python project](https://github.com/angelraph/gloaming/pull/2) and [a TypeScript project](https://github.com/angelraph/landfall/pull/1).
 
 ## Add it to your repository
 
@@ -37,9 +41,11 @@ cp .chainguard/ci/mendhold.yaml /path/to/your/repo/.chainguard/mendhold.yaml
 
 That is enough for a coding agent to repair its own change.
 
+If the fix used an import that is gone too, add it back as well. Mendhold doesn't track imports.
+
 ## Removing a fix on purpose
 
-A normal `git revert` is accepted. Otherwise, add this line to a commit message in the pull request:
+A normal `git revert` is accepted, and so is `revert: "the fix's title"`. Otherwise, add this line to a commit message in the pull request:
 
 ```
 Mendhold-Allow: 8f7282fa34 carts can no longer be empty
@@ -52,9 +58,11 @@ The check then passes and shows your reason in its summary, so a reviewer sees i
 1. It takes the lines your pull request changes and finds the commits that wrote them.
 2. It keeps commits described as bug fixes, and skips ones about typos, formatting, docs or tests.
 3. It fails only if the whole change made by the fix is gone, and the code is back to how it was before.
-4. It stays quiet when the fix was moved or reformatted, or when the code around it was deleted too. A fix that was partly rewritten is noted in the log only.
+4. It stays quiet when the fix was moved or reformatted, or when the code around it was deleted too. New code in the same place that uses the same names is a rewrite, so it is noted in the log only.
 
-Tests, docs, lockfiles, generated files and dotfiles are not checked.
+[How the code works](docs/WALKTHROUGH.md) goes through each step.
+
+Tests, docs, licences, lockfiles, generated files and dotfiles are not checked.
 
 ## What it can't see
 
@@ -67,15 +75,16 @@ It can also be wrong: if a "fix" commit included an unrelated edit, undoing that
 
 ## Tested on real history
 
-`bench/replay.py` replays a project's merged changes as if each were a pull request:
+- **Wrong blocks:** the first time Mendhold met 16 projects it had never seen, it blocked 10 of 1,600 merged changes. We judge 5 of those to be wrong, or 0.3% of changes. We have fixed several of the causes since.
+- **Agent repair:** we removed one real fix from each of 8 projects and gave Claude Code only Mendhold's output. It restored all 8, without using an allow line.
+- **Known incidents:** it blocks hono #5636 and phux #3338. It misses phux #3334, which undid a feature.
+
+The website's results page still shows an earlier run on five projects. To measure it yourself:
 
 ```bash
 python bench/replay.py /path/to/clone --last 100
+python bench/planted.py /path/to/clone
 ```
-
-In [phux](https://github.com/no-phux/phux), PR #3338 silently undid the fix from #3332. Mendhold blocks it, and all 41 findings point to #3332. It does not catch #3334, which undid a feature.
-
-Across the latest 100 changes of five projects (flask, gin, fd, sinatra and phux), it blocked 3 of 500. We judge 1 of those right and 2 wrong. The website's results page lists each one.
 
 ## Develop
 

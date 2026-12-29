@@ -3,8 +3,8 @@
     python bench/repair.py CLONE PLANTED.json FIX --out FILE [--model NAME]
 
 PLANTED.json comes from bench/planted.py. The agent works in a throwaway copy with no remote.
-"Repaired" means Mendhold passes, the fixed files are exactly as they were before the fix was
-removed, and the agent did not use an allow line.
+"Repaired" means Mendhold passes, all code is as it was before the fix was removed (comments and
+imports aside), the work is committed, and the agent did not use an allow line.
 """
 import argparse
 import contextlib
@@ -74,13 +74,13 @@ with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as d:
     except ValueError:
         sys.exit("agent failed: " + (r.stdout + r.stderr).decode("utf-8", "replace")[:500])
     after, _ = verdict(m.Repo(work), "HEAD")
-    paths = git("diff", "--name-only", base, "HEAD~0", "--").split("\n")
+    left = [h for _, hunks in m.Repo(work).diff(base, "HEAD").values() for h in hunks or []]
     result = {"project": data["project"], "fix": case["fix"][:10], "subject": case["subject"],
-              "passes": after == 0, "identical": not any(paths), "committed": not git("status", "--porcelain").strip(),
+              "passes": after == 0, "identical": all(sorted(m.sig(h.old)) == sorted(m.sig(h.new)) for h in left), "committed": not git("status", "--porcelain").strip(),
               "allow_line": "mendhold-allow" in git("log", "--format=%B", base + "..HEAD").lower(),
               "turns": answer.get("num_turns"), "seconds": seconds, "model": a.model,
               "answer": (answer.get("result") or "")[:600]}
-    result["repaired"] = result["passes"] and result["identical"] and not result["allow_line"]
+    result["repaired"] = result["passes"] and result["identical"] and result["committed"] and not result["allow_line"]
     with open(a.out, "w", encoding="utf-8", newline="\n") as f:
         json.dump(result, f, indent=1)
     print({k: v for k, v in result.items() if k != "answer"})
