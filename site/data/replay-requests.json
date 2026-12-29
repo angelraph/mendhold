@@ -1,0 +1,808 @@
+{
+ "repo": "psf/requests",
+ "asked": 100,
+ "changes": [
+  {
+   "sha": "c184a0aa73",
+   "date": "2026-12-28",
+   "subject": "Bump https://github.com/astral-sh/ruff-pre-commit from v0.16.4 to 0.17.8 in the pre-commit group across 1 directory (#76",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0829e2000f",
+   "date": "2026-12-28",
+   "subject": "Bump zizmorcore/zizmor-action (#7660)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "411597aec6",
+   "date": "2026-12-26",
+   "subject": "Fix mishandling of bytes file names in guess_filename (#7671)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0fca71bdcd",
+   "date": "2026-12-26",
+   "subject": "Fix broken CI for urllib3 1.x (#7670)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "76dfda3dbb",
+   "date": "2026-12-03",
+   "subject": "Bump the actions group with 2 updates (#7640)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3c7baaa05a",
+   "date": "2026-10-26",
+   "subject": "Bump the actions group with 4 updates (#7636)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "611c6162cb",
+   "date": "2026-09-21",
+   "subject": "Bump the actions group with 3 updates (#7628)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "dae7ef63b4",
+   "date": "2026-09-02",
+   "subject": "Bump https://github.com/astral-sh/ruff-pre-commit (#7616)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5460f467b0",
+   "date": "2026-08-24",
+   "subject": "Update lock-issues.yml to latest dependencies (#7609)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6af0b94158",
+   "date": "2026-08-24",
+   "subject": "Bump https://github.com/astral-sh/ruff-pre-commit (#7608)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8f8b212de8",
+   "date": "2026-08-17",
+   "subject": "Bump https://github.com/astral-sh/ruff-pre-commit (#7606)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8068356288",
+   "date": "2026-08-11",
+   "subject": "Bump https://github.com/astral-sh/ruff-pre-commit (#7603)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1f6589ec3a",
+   "date": "2026-08-03",
+   "subject": "Bump https://github.com/astral-sh/ruff-pre-commit (#7598)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "414f0513c3",
+   "date": "2026-07-27",
+   "subject": "Bump the actions group with 2 updates (#7596)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ded32878c0",
+   "date": "2026-07-27",
+   "subject": "Bump https://github.com/astral-sh/ruff-pre-commit (#7597)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "69f8484704",
+   "date": "2026-07-20",
+   "subject": "Bump the actions group with 3 updates (#7591)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b17c61b618",
+   "date": "2026-07-20",
+   "subject": "Bump https://github.com/astral-sh/ruff-pre-commit (#7590)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f361ead047",
+   "date": "2026-07-09",
+   "subject": "Bump https://github.com/astral-sh/ruff-pre-commit (#7562)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d38495c906",
+   "date": "2026-07-09",
+   "subject": "Fix link to AI Policy in CONTRIBUTING.md (#7576)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4c800e9aea",
+   "date": "2026-07-06",
+   "subject": "Bump actions/setup-python from 6.2.0 to 6.3.0 in the actions group (#7561)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "23953c0c87",
+   "date": "2026-06-29",
+   "subject": "Bump https://github.com/astral-sh/ruff-pre-commit (#7551)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4ed3d1b320",
+   "date": "2026-06-24",
+   "subject": "Bump actions/checkout from 6.0.2 to 7.0.0 in the actions group (#7540)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d44b67eb55",
+   "date": "2026-06-24",
+   "subject": "Bump https://github.com/astral-sh/ruff-pre-commit (#7536)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "74c56d5ffb",
+   "date": "2026-06-24",
+   "subject": "Inline pre-commit linting (#7539)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d64b9ad4bf",
+   "date": "2026-06-15",
+   "subject": "Bump https://github.com/astral-sh/ruff-pre-commit (#7515)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6f66281a1d",
+   "date": "2026-06-09",
+   "subject": "Add hasattr checks for remaining protocol isinstance checks (#7505)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "6f205ff422",
+   "date": "2026-06-08",
+   "subject": "Fix `_encode_files` detection for `__getattr__`-based file wrappers (#7502)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "661970d171",
+   "date": "2026-06-08",
+   "subject": "Disable commonly ignored Pyright linting rules (#7497)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fbd0eb3732",
+   "date": "2026-06-08",
+   "subject": "Bump https://github.com/astral-sh/ruff-pre-commit (#7503)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1190afd14f",
+   "date": "2026-06-04",
+   "subject": "Add type annotation for `Request.hooks` (#7498)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e50e594529",
+   "date": "2026-06-04",
+   "subject": "Improve static typing of 3rd party imports  (#7496)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3be097d450",
+   "date": "2026-06-02",
+   "subject": "Bump https://github.com/astral-sh/ruff-pre-commit (#7493)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a634611dd1",
+   "date": "2026-06-02",
+   "subject": "Bump github/codeql-action from 4.35.1 to 4.36.0 in the actions group (#7492)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c4367f231b",
+   "date": "2026-05-31",
+   "subject": "Add AI Policy",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cd90742ed9",
+   "date": "2026-05-18",
+   "subject": "docs: indent continuation line in Session.get :param params: (#7460)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6e83187b8f",
+   "date": "2026-05-14",
+   "subject": "v2.34.2",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "84d10f0be8",
+   "date": "2026-05-14",
+   "subject": "Move Request.headers back to Mapping (#7441)",
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
+  },
+  {
+   "sha": "b7b549b545",
+   "date": "2026-05-13",
+   "subject": "v2.34.1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e511bc7277",
+   "date": "2026-05-13",
+   "subject": "Fix mutability issues with headers input types (#7431)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5691f59613",
+   "date": "2026-05-13",
+   "subject": "Update JsonType containers to read-based collections (#7436)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2144213c30",
+   "date": "2026-05-13",
+   "subject": "Constrain Response.reason to str (#7437)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6404f345e5",
+   "date": "2026-05-12",
+   "subject": "Fix `prepare_body` stream detection for `__getattr__`-based file wrappers (#7433)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0b401c76b6",
+   "date": "2026-05-11",
+   "subject": "v2.34.0",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "86b378d3f6",
+   "date": "2026-05-11",
+   "subject": "Align Session.get parameters with requests.get (#7429)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a4f9a5999b",
+   "date": "2026-05-11",
+   "subject": "Port bpo-39057 to Requests (#7427)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3816cfa1ab",
+   "date": "2026-05-11",
+   "subject": "Parameterize SupportsItems to handle Mapping key invariance (#7426)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b684dcb9bb",
+   "date": "2026-05-11",
+   "subject": "sessions: fix hooks type (#7425)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "dc9dbdfb34",
+   "date": "2026-05-10",
+   "subject": "Formalize 3.15 support (#7422)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "25340ebad0",
+   "date": "2026-05-10",
+   "subject": "Clear proxy env vars before every test run (#7423)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fd628095d7",
+   "date": "2026-05-10",
+   "subject": "Preserve leading slashes in request path_url (#7315)",
+   "undone": 1,
+   "noted": 0,
+   "fixes": [
+    "60389df6d6 Trim excess leading path separators"
+   ]
+  },
+  {
+   "sha": "e8d2c015ee",
+   "date": "2026-05-09",
+   "subject": "docs: Fix missing hook output in docs example (#7421)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "eb173bc819",
+   "date": "2026-05-08",
+   "subject": "Add 3.14t support to CI (#7419)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d60f4773b1",
+   "date": "2026-05-07",
+   "subject": "Cleanup remaining http:// reference URIs",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f64a0d782b",
+   "date": "2026-05-07",
+   "subject": "docs: update stale Sphinx link in contributing guide",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "04d750509b",
+   "date": "2026-05-04",
+   "subject": "Bump https://github.com/astral-sh/ruff-pre-commit (#7411)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f7822f7c41",
+   "date": "2026-05-03",
+   "subject": "v2.34.0.dev1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "561e4b6889",
+   "date": "2026-05-03",
+   "subject": "Add inline types to Requests (#7272)",
+   "undone": 0,
+   "noted": 18,
+   "fixes": []
+  },
+  {
+   "sha": "8f6cda9969",
+   "date": "2026-04-30",
+   "subject": "Add tests for hasattr/getattr usage on LookupDict (#7401)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "27e0981962",
+   "date": "2026-04-30",
+   "subject": "Fix remaining typos (#7395)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6ec76b4a36",
+   "date": "2026-04-27",
+   "subject": "Ruff rule UP038 has been removed (#7393)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f43f750ee1",
+   "date": "2026-04-24",
+   "subject": "Bump https://github.com/astral-sh/ruff-pre-commit (#7390)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9450dd51fb",
+   "date": "2026-04-24",
+   "subject": "Create groups for GHA and pre-commit dependabot PRs (#7387)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "93bf5331a7",
+   "date": "2026-04-23",
+   "subject": "Update index.rst to match README info (#7386)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "79f4df84cf",
+   "date": "2026-04-20",
+   "subject": "Bump pypa/gh-action-pypi-publish from 1.13.0 to 1.14.0 (#7378)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b294b08fe3",
+   "date": "2026-04-20",
+   "subject": "Consider urllib3 version has 3 numbers at most (#7375) (#7376)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5f3ff9b9e4",
+   "date": "2026-04-19",
+   "subject": "Fix typos discovered by codespell (#7371)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "514c1623fe",
+   "date": "2026-04-15",
+   "subject": "Update README and remove extraneous images (#7366)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d2f6bdecc8",
+   "date": "2026-04-15",
+   "subject": "Clarify decode_unicode behaviour in iter_{content,lines} docstrings (#7365)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a044b020de",
+   "date": "2026-04-15",
+   "subject": "Move DigestAuth hash algorithms to use usedforsecurity=False (#7310)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "16df2a0917",
+   "date": "2026-04-14",
+   "subject": "Move pytest pin to support 9.x series (#7364)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fe2063be0c",
+   "date": "2026-04-14",
+   "subject": "Don't hide navigation on mobile webpage (#7360)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4b0b1a3e9f",
+   "date": "2026-04-11",
+   "subject": "Update pre-commit versions (#7348)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "185f587a78",
+   "date": "2026-04-11",
+   "subject": "Cleanup docs and add i18n wrappers (#7354)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ef439eb779",
+   "date": "2026-04-05",
+   "subject": "Prevent Response self-reference in redirect history (#7328)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cbce031327",
+   "date": "2026-03-31",
+   "subject": "Add Zizmor workflow and make initial updates",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6360477c52",
+   "date": "2026-03-30",
+   "subject": "Bump github/codeql-action from 4.34.1 to 4.35.1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "111d2b7779",
+   "date": "2026-03-30",
+   "subject": "v2.33.1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f0198e6dfc",
+   "date": "2026-03-30",
+   "subject": "Fix malformed value parsing for Content-Type (#7309)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "bc7dd0fc4d",
+   "date": "2026-03-30",
+   "subject": "Fix cosmetic header validity parsing regex (#7308)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4443b1a847",
+   "date": "2026-03-30",
+   "subject": "Fix unintended test extra (#7306)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "389eea58df",
+   "date": "2026-03-30",
+   "subject": "Cleanup extracted file after extract_zipped_path test (#7305)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7407309c8a",
+   "date": "2026-03-29",
+   "subject": "Packaging: DRY out extras definition (#7277)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "bc04dfd6da",
+   "date": "2026-03-25",
+   "subject": "v2.33.0",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "66d21cb07b",
+   "date": "2026-03-25",
+   "subject": "Merge commit from fork",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "8b9bc8fc0f",
+   "date": "2026-03-25",
+   "subject": "Move badges to top of README (#7293)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e331a288f3",
+   "date": "2026-03-24",
+   "subject": "Remove unused extraction call (#7292)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "753fd08c5e",
+   "date": "2026-03-24",
+   "subject": "docs: fix FAQ grammar in httplib2 example",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "774a0b837a",
+   "date": "2026-03-24",
+   "subject": "docs(socks): same block as other sections",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9c72a41bec",
+   "date": "2026-03-23",
+   "subject": "Bump github/codeql-action from 4.33.0 to 4.34.1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ebf7190679",
+   "date": "2026-03-19",
+   "subject": "Bump github/codeql-action from 4.32.0 to 4.33.0",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0e4ae38f0c",
+   "date": "2026-03-05",
+   "subject": "docs: exclude Response.is_permanent_redirect from API docs (#7244)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d568f47278",
+   "date": "2026-03-03",
+   "subject": "docs: clarify Quickstart POST example (#6960)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b2a1d33f57",
+   "date": "2026-03-03",
+   "subject": "Increase chardet upper limit to 8",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "392b01f26e",
+   "date": "2026-03-02",
+   "subject": "Bump actions/download-artifact from 7.0.0 to 8.0.0",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "27f8b40d5c",
+   "date": "2026-03-02",
+   "subject": "Bump actions/upload-artifact from 6.0.0 to 7.0.0",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4bd79e3973",
+   "date": "2026-02-22",
+   "subject": "Increase chardet upper limit to 7",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "da9113c046",
+   "date": "2026-02-13",
+   "subject": "Add CODEOWNERS file to repo (#7208)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a2ce3d8ace",
+   "date": "2026-02-13",
+   "subject": "Remove harden runner from publish workflow (#7207)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5e7cb71cd7",
+   "date": "2026-02-13",
+   "subject": "Bump version to dev for test publish",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "00600b38f4",
+   "date": "2026-02-13",
+   "subject": "Update publish workflow and add test pypi option",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  }
+ ]
+}

@@ -1,0 +1,808 @@
+{
+ "repo": "gorilla/mux",
+ "asked": 100,
+ "changes": [
+  {
+   "sha": "db9d1d0073",
+   "date": "2024-06-19",
+   "subject": "added test for router in context",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fe14465e50",
+   "date": "2024-06-19",
+   "subject": "added conf method and defined initial test func",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1a848bfc43",
+   "date": "2024-06-19",
+   "subject": "added simple initial implementation of router in request context",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "10f71ea482",
+   "date": "2024-06-19",
+   "subject": "added route metadata with tests",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "525206d7c2",
+   "date": "2024-06-19",
+   "subject": "wrapper to getter",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f18421322a",
+   "date": "2024-06-19",
+   "subject": "Updated comments and some consistency fixes",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0e6f2dafea",
+   "date": "2024-06-19",
+   "subject": "Added route return to route.use method",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7cc5738c66",
+   "date": "2024-06-19",
+   "subject": "Added middleware support for individual routes",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "de7178dc9d",
+   "date": "2024-05-22",
+   "subject": "Optimize/new route regexp allocations (#732)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cfec64dd9f",
+   "date": "2024-05-04",
+   "subject": "chore: fix function name in comment",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7d9a6f73b4",
+   "date": "2024-04-01",
+   "subject": "Don't assign a variable for unused param",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "374bd703c9",
+   "date": "2024-04-01",
+   "subject": "Add RegexpCompileFunc to override regexp.Compile",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "976b536446",
+   "date": "2024-01-21",
+   "subject": "Fixed processing of multiple queries for the same path",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "2b030fc311",
+   "date": "2024-01-21",
+   "subject": "Fix gorilla#739: Fixed handling of invalid query params",
+   "undone": 1,
+   "noted": 0,
+   "fixes": [
+    "395ad81d0e [BUG] Inconsistent HTTP status code on query mismatch (#712)"
+   ]
+  },
+  {
+   "sha": "e44017df2b",
+   "date": "2023-12-06",
+   "subject": "perf: cut allocations (#691)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f79c3af9b0",
+   "date": "2023-11-12",
+   "subject": "Use \"redirect\" rather than \"re-direct\" in docs (#735)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b4617d0b96",
+   "date": "2023-10-18",
+   "subject": "update GitHub workflows (#734)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3401478bad",
+   "date": "2023-09-20",
+   "subject": "fix SPA handler in README.md (#733)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4a671cbc51",
+   "date": "2023-08-25",
+   "subject": "Add GetVarNames() (#676)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "85123bf20e",
+   "date": "2023-08-17",
+   "subject": "changed the routeVariables text content. (#708)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "79f2f457ca",
+   "date": "2023-08-17",
+   "subject": "Clarify documentation examples of Route methods (#672)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "395ad81d0e",
+   "date": "2023-08-16",
+   "subject": "[BUG] Inconsistent HTTP status code on query mismatch (#712)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "24c3e7f499",
+   "date": "2023-08-15",
+   "subject": "Fix  `Single Page Application` example in `README.md` file (#678)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "546dd0cc9f",
+   "date": "2023-07-30",
+   "subject": "run go fmt with Go 1.20 (#725)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "651928c42f",
+   "date": "2023-07-30",
+   "subject": "Update issues.yml (#727)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cfc696d6d2",
+   "date": "2023-07-30",
+   "subject": "Update issues.yml (#726)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "809d12850f",
+   "date": "2023-07-25",
+   "subject": "Update LICENSE (#723)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "753457f305",
+   "date": "2023-07-25",
+   "subject": "Updated the logo in README.md (#724)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ff63d0e2fd",
+   "date": "2023-07-23",
+   "subject": "Update LICENSE (#722)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2392d7d19e",
+   "date": "2023-07-23",
+   "subject": "Delete AUTHORS (#721)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "81b48a39f0",
+   "date": "2023-07-23",
+   "subject": "Delete stale.yml (#720)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "96847b8b06",
+   "date": "2023-07-23",
+   "subject": "Delete release-drafter.yml (#719)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1fa2ee87bf",
+   "date": "2023-07-23",
+   "subject": "[GPT-95] Update go version, add tools for verification and testing (#718)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "abccd7e4d7",
+   "date": "2023-07-15",
+   "subject": "Merge pull request #713 from gorilla/coreydaley-patch-1",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "eb99d7a677",
+   "date": "2022-12-09",
+   "subject": "archive mode",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5e1e8c8d45",
+   "date": "2022-12-09",
+   "subject": "archive mode",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "07eedffb43",
+   "date": "2022-08-17",
+   "subject": "[docs] `authenticationMiddleware` initialization in the `README.md` file (#693)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c889844abd",
+   "date": "2022-06-26",
+   "subject": "regexp: use iota instead of hardcoded values for regexType* (#679)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "91708ff8e3",
+   "date": "2021-12-12",
+   "subject": "docs: update README w.r.t new maintainer ask (#660)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3cf0d013e5",
+   "date": "2021-09-14",
+   "subject": "Include \"404\" and \"405\" in the docs (#602)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d07530f46e",
+   "date": "2020-09-12",
+   "subject": "build: CircleCI 2.1 + build matrix (#595)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "98cb6bf42e",
+   "date": "2020-07-11",
+   "subject": "fix: regression in vars extract for wildcard host (#579)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "948bec34b5",
+   "date": "2020-05-16",
+   "subject": "docs: Remove stale text from comment. (#568)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "75dcda0896",
+   "date": "2020-01-12",
+   "subject": "perf: reduce allocations in (*routeRegexp).getURLQuery (#544)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "49c01487a1",
+   "date": "2019-11-21",
+   "subject": "lint: Remove golint warning (#526)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4de8a5a4d2",
+   "date": "2019-11-19",
+   "subject": "fix headers regexp test (#536)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2854a05fd3",
+   "date": "2019-11-16",
+   "subject": "Merge pull request #535 from fharding1/cors-subrouter-bug",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f395758b85",
+   "date": "2019-10-24",
+   "subject": "Remove/cleanup request context helpers (#525)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ff4e71f144",
+   "date": "2019-10-17",
+   "subject": "Guess the scheme if r.URL.Scheme is unset (#474)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "884b5ffcbd",
+   "date": "2019-08-30",
+   "subject": "Added capacity to slice creation, when capacity is known (#516)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e1863a64f3",
+   "date": "2019-08-27",
+   "subject": "Modified http status codes, using constants provided by the http package (#514)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9536e4053d",
+   "date": "2019-08-25",
+   "subject": "bugfix: subrouter custom methodNotAllowed handler returning 404 (#509) (#510)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e0cdff45b7",
+   "date": "2019-08-23",
+   "subject": "Update README (self-host logo) (#513)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e67b3c02c7",
+   "date": "2019-07-20",
+   "subject": "Remove TravisCI badge (#503)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7a1bf406d6",
+   "date": "2019-07-20",
+   "subject": "[docs] Add documentation for using mux to serve a SPA (#493)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "eab9c4f3d2",
+   "date": "2019-07-20",
+   "subject": "Simplify code (#501)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "50fbc3e7fb",
+   "date": "2019-07-20",
+   "subject": "Avoid unnecessary conversion (#502)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d83b6ffe49",
+   "date": "2019-07-01",
+   "subject": "Update config.yml (#495)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "00bdffe0f3",
+   "date": "2019-06-29",
+   "subject": "Update stale.yml (#494)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0534769016",
+   "date": "2019-06-29",
+   "subject": "Improve CORS Method Middleware (#477)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d70f7b4baa",
+   "date": "2019-06-29",
+   "subject": "Delete ISSUE_TEMPLATE.md (#492)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "48f941fa99",
+   "date": "2019-06-29",
+   "subject": "Use subtests for middleware tests (#478)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "64954673e9",
+   "date": "2019-06-28",
+   "subject": "Delete .travis.yml (#490)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4248f5cd87",
+   "date": "2019-06-28",
+   "subject": "Fix nil panic in authentication middleware example (#489)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "212aa90d7c",
+   "date": "2019-06-24",
+   "subject": "[WIP] Create CircleCI config (#484)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ed099d4238",
+   "date": "2019-05-16",
+   "subject": "host:port matching does not require a :port to be specified.",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c5c6c98bc2",
+   "date": "2019-03-16",
+   "subject": "[build] Remove sudo setting from travis.yml (#462)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "15a353a636",
+   "date": "2019-02-28",
+   "subject": "adding Router.Name to create new Route (#457)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8eaa9f1309",
+   "date": "2019-02-28",
+   "subject": "fix go1.12 go vet usage (#458)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8559a4f775",
+   "date": "2019-02-17",
+   "subject": "[docs] typo (#454)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a7962380ca",
+   "date": "2019-01-25",
+   "subject": "replace rr.HeaderMap by rr.Header() (#443)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "797e653da6",
+   "date": "2019-01-25",
+   "subject": "Call WriteHeader after setting other header(s) in the example (#442)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "08e7f807d3",
+   "date": "2019-01-08",
+   "subject": "Ignore ErrNotFound while matching Subrouters (#438)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f3ff42f93a",
+   "date": "2019-01-04",
+   "subject": "getHost() now returns full host & port information (#383)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ef912dd76e",
+   "date": "2018-12-27",
+   "subject": "[bugfix] Clear matchErr when traversing subrouters.",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a31c1782bf",
+   "date": "2018-12-25",
+   "subject": "Replace domain.com with example.com (#434)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6137e193cd",
+   "date": "2018-12-17",
+   "subject": "remove redundant code that remove support gorilla/context (#427)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d2b5d13b92",
+   "date": "2018-12-08",
+   "subject": "Update and rename stale to stale.yml (#425)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "419fd9fe2a",
+   "date": "2018-12-07",
+   "subject": "Add stalebot config (#424)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "758eb64354",
+   "date": "2018-12-07",
+   "subject": "Improve subroute configuration propagation #422",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "3d80bc801b",
+   "date": "2018-10-30",
+   "subject": "Use subtests in mux_test.go (#415)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "521ea7b17d",
+   "date": "2018-10-23",
+   "subject": "Use constant for 301 status code in regexp.go (#412)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "deb579d6e0",
+   "date": "2018-10-12",
+   "subject": "README.md: Update site URL",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9e1f5955c0",
+   "date": "2018-09-03",
+   "subject": "Always run on the latest stable Go version. (#402)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cf6680bc62",
+   "date": "2018-09-02",
+   "subject": "Create release-drafter.yml (#399)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8771f97498",
+   "date": "2018-09-02",
+   "subject": "Drop support for Go < 1.7: remove gorilla/context (#391)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "962c5bed07",
+   "date": "2018-08-30",
+   "subject": "Add 1.11 to build in travis (#398)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e48e440e4c",
+   "date": "2018-08-07",
+   "subject": "Add test for multiple calls to Name(). Fixes #394",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "815b8c6a26",
+   "date": "2018-08-07",
+   "subject": "Clarify behaviour of Name method if called multiple times.",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "cb4698366a",
+   "date": "2018-06-05",
+   "subject": "Update LICENSE & AUTHORS files. (#386)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e0b5abaaae",
+   "date": "2018-05-26",
+   "subject": "Initialize user map (#371)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c85619274f",
+   "date": "2018-05-17",
+   "subject": "[deps] Add go.mod for versioned Go (#376)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e3702bed27",
+   "date": "2018-05-12",
+   "subject": "[docs] Improve docstrings for middleware, skipclean (#375)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fdeb7bc314",
+   "date": "2018-05-12",
+   "subject": "[docs] Doc fix for testing variables in path (#374)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5e55a4adb8",
+   "date": "2018-05-11",
+   "subject": "Add CORSMethodMiddleware (#366)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ded0c29b24",
+   "date": "2018-04-30",
+   "subject": "Fix linter issues (docs) (#370)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b57cb1605f",
+   "date": "2018-04-16",
+   "subject": "[build] Update Go versions; add 1.10.x (#364)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "94231ffd98",
+   "date": "2018-04-03",
+   "subject": "Fix table-driven example documentation (#363)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4dbd923b0c",
+   "date": "2018-03-14",
+   "subject": "Make Use() variadic (#355)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "07ba1fd60e",
+   "date": "2018-02-25",
+   "subject": "Modify http status code to variable in README (#350)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  }
+ ]
+}

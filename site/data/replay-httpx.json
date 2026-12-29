@@ -1,0 +1,806 @@
+{
+ "repo": "encode/httpx",
+ "asked": 100,
+ "changes": [
+  {
+   "sha": "e347fb5e93",
+   "date": "2026-11-26",
+   "subject": "Fix Python version in publish.yml (#3872)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c894c553db",
+   "date": "2026-11-26",
+   "subject": "Release 0.29 (#3871)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7cff5f79bc",
+   "date": "2026-11-16",
+   "subject": "Add Python 3.14 to the test matrix (#3836)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "08cf535b34",
+   "date": "2026-11-16",
+   "subject": "Update PR template (#3834)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fdc0b4d62b",
+   "date": "2026-11-16",
+   "subject": "Revise contributing guidelines for HTTPX (#3831)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c34809e815",
+   "date": "2026-11-16",
+   "subject": "Version 1.0 (#3832)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b5addb64f0",
+   "date": "2026-02-23",
+   "subject": "Adapt test_response_decode_text_using_autodetect for chardet 6.0 (#3773)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ae1b9f6623",
+   "date": "2025-12-10",
+   "subject": "Expose `FunctionAuth` in `__all__` (#3699)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ca097c96f9",
+   "date": "2025-12-10",
+   "subject": "docs/ssl: fix typo (#3703)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "def4778d62",
+   "date": "2025-10-16",
+   "subject": "Fixed a syntax error in the file upload example (#3692)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "435e1dac89",
+   "date": "2025-10-04",
+   "subject": "Bump actions/setup-python from 5 to 6 (#3677)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4b23574cf8",
+   "date": "2025-09-16",
+   "subject": "Update dependencies (#3665)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "652f051fea",
+   "date": "2025-09-11",
+   "subject": "Documentation for SSL_CERT_FILE and SSL_CERT_DIR (#3579)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3fee27838e",
+   "date": "2025-09-05",
+   "subject": "[docs] Remove load_ssl_context & load_verify_locations DEBUG log (#3589)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "bc00d2bd9f",
+   "date": "2025-09-05",
+   "subject": "Update compatibility.md with documentation of exceptions differences (#3649)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "767cf6baa6",
+   "date": "2025-09-04",
+   "subject": "Bump the python-packages group across 1 directory with 10 updates (#3658)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b55d463570",
+   "date": "2025-09-04",
+   "subject": "Upgrade Python type checker mypy (#3654)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "15e9759e65",
+   "date": "2025-09-04",
+   "subject": "Add `httpx-secure` to third party packages (#3629)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "364697efca",
+   "date": "2025-09-03",
+   "subject": "Upgrade Python formatter ruff (#3651)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "89102021fc",
+   "date": "2025-08-07",
+   "subject": "chore: update sponsorship graphic (#3620)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4fb9528c2f",
+   "date": "2025-06-27",
+   "subject": "Drop Python 3.8 support (#3592)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "336204f012",
+   "date": "2025-06-02",
+   "subject": "Display proxy protocol scheme on error (#3571)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6c7af96773",
+   "date": "2025-05-02",
+   "subject": "Add httpx-retries to third party packages docs (#3552)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9e8ab40369",
+   "date": "2025-03-05",
+   "subject": "Docs: Add `httpx.Proxy` to api.md (#3512)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ce7a6e91fb",
+   "date": "2025-02-27",
+   "subject": "Add `httpdbg` to third party packages. (#3327)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4189b7f051",
+   "date": "2025-02-27",
+   "subject": "fix typo (#3519)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e70d0b08c9",
+   "date": "2025-02-14",
+   "subject": "Sharper CHANGELOG entry. (#3448)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b395e6626b",
+   "date": "2025-02-12",
+   "subject": "Bump cryptography from 44.0.0 to 44.0.1 (#3499)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "10b7295922",
+   "date": "2025-01-17",
+   "subject": "docs: Use `with` to open files in multipart examples (#3478)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "c7c13f18a5",
+   "date": "2024-12-23",
+   "subject": "Add support for Python 3.13 (#3460)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "26d48e0634",
+   "date": "2024-12-06",
+   "subject": "Version 0.28.1 (#3445)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "89599a9541",
+   "date": "2024-12-04",
+   "subject": "Fix `verify=False`, `cert=...` case. (#3442)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8ecb86f0d7",
+   "date": "2024-12-03",
+   "subject": "Add test for request params behavior changes (#3364) (#3440)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0cb7e5a2e7",
+   "date": "2024-12-03",
+   "subject": "Bump the python-packages group with 11 updates (#3434)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "15e21e9ea3",
+   "date": "2024-11-29",
+   "subject": "Updating deprecated docstring Client() class (#3426)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "80960fa319",
+   "date": "2024-11-28",
+   "subject": "Version 0.28.0. (#3419)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a33c87852b",
+   "date": "2024-11-28",
+   "subject": "Fix `extensions` type annotation. (#3380)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ce7e14da27",
+   "date": "2024-11-28",
+   "subject": "Error on verify as str. (#3418)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "47f4a96ffa",
+   "date": "2024-11-22",
+   "subject": "Handle empty zstd responses (#3412)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "189fc4bcbe",
+   "date": "2024-11-20",
+   "subject": "Update CHANGELOG.md, fix typo(s) (#3406)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7b19cd5f4b",
+   "date": "2024-11-15",
+   "subject": "Move utility functions from _utils.py to _client.py (#3389)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b47d94c904",
+   "date": "2024-11-15",
+   "subject": "Avoid private imports in test cases. (#3403)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2ea2286db4",
+   "date": "2024-11-15",
+   "subject": "Import ssl on demand (#3401)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1805ee0d22",
+   "date": "2024-11-12",
+   "subject": "Graceful upgrade path for 0.28. (#3394)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "41597adffa",
+   "date": "2024-11-01",
+   "subject": "Move remaining utility functions from _utils.py to _models.py  (#3387)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6212e8fa3b",
+   "date": "2024-11-01",
+   "subject": "Move utility functions from _utils.py to _multipart.py (#3388)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "83a85189c7",
+   "date": "2024-10-30",
+   "subject": "Move normalize header functions from _utils.py to _models.py (#3382)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6622553979",
+   "date": "2024-10-29",
+   "subject": "Cleanup `Request` method parameter. (#3378)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "12be5c44ca",
+   "date": "2024-10-29",
+   "subject": "add socks5h proxy support (#3178)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e9cabc8e1d",
+   "date": "2024-10-29",
+   "subject": "made dependencies on certifi and httpcore only load when required (#3377)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "eeb5e3c2a3",
+   "date": "2024-10-28",
+   "subject": "Cleanup unneccessary test case (#3375)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5dda2aa306",
+   "date": "2024-10-28",
+   "subject": "Just use default `safe=...` characters for `urlescape` (#3376)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5440381553",
+   "date": "2024-10-28",
+   "subject": "Update CHANGELOG.md (#3374)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "ba2e51215e",
+   "date": "2024-10-28",
+   "subject": "Review urlescape percent-safe set, and use + behavior for form spaces. (#3373)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d293374b66",
+   "date": "2024-10-28",
+   "subject": "Review URL percent escaping sets, from whatwg. (#3371)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "489fef48ba",
+   "date": "2024-10-28",
+   "subject": "Update CHANGELOG.md (#3372)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "9fd6f0ca66",
+   "date": "2024-10-28",
+   "subject": "Ensure JSON representation is compact. #3363 (#3367)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "8e36f2bc68",
+   "date": "2024-10-28",
+   "subject": "Introduce new `SSLContext` API & escalate deprecations. (#3319)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "3f76571d34",
+   "date": "2024-10-25",
+   "subject": "Concise URL instantiation. (#3364)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6f9b50990d",
+   "date": "2024-10-23",
+   "subject": "typo: Reading a response expose response text, not request text (#3359)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1bf1fc0ea8",
+   "date": "2024-10-01",
+   "subject": "Bump the python-packages group with 5 updates (#3329)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "95a9527ed6",
+   "date": "2024-09-27",
+   "subject": "Add `httpx-ws` to third party packages. (#3325)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "3849e1518f",
+   "date": "2024-09-27",
+   "subject": "Add `httpx-socks` to third party packages. (#3326)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "49d74a2e7f",
+   "date": "2024-09-26",
+   "subject": "Clarified error when header value is None (#3312)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2e01aa0075",
+   "date": "2024-09-24",
+   "subject": "Enable TestSuite for PRs to version branches. (#3318)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f06171fd5a",
+   "date": "2024-09-23",
+   "subject": "Revert \"Removed leading $ from cli code blocks\" (#3192)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d4961b9f8e",
+   "date": "2024-09-17",
+   "subject": "Add speakeasy sponsorship (#3305)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0aa20e449e",
+   "date": "2024-09-04",
+   "subject": "Bump cryptography from 43.0.0 to 43.0.1 (#3295)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "d46fa57a6a",
+   "date": "2024-09-01",
+   "subject": "Bump the python-packages group across 1 directory with 8 updates (#3292)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "609df7ecc0",
+   "date": "2024-08-27",
+   "subject": "Reintroduce `URLTypes`. (#3288)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1d6b663433",
+   "date": "2024-08-27",
+   "subject": "Update CHANGELOG for 0.27.1 release date. (#3285)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "1bf1ba5124",
+   "date": "2024-08-22",
+   "subject": "Version 0.27.1 (#3275)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7c0cda153d",
+   "date": "2024-07-26",
+   "subject": "Improve InvalidURL error message. (#3250)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "beb501fc28",
+   "date": "2024-07-23",
+   "subject": "Bump the python-packages group across 1 directory with 8 updates (#3247)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "359f77d4f6",
+   "date": "2024-07-23",
+   "subject": "Clean up URL signature. (#3245)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "b351a44fb6",
+   "date": "2024-07-23",
+   "subject": "Update requirements.txt (#3246)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "db9072f998",
+   "date": "2024-06-13",
+   "subject": "Add URL parsing tests from WHATWG (#3188)",
+   "undone": 0,
+   "noted": 3,
+   "fixes": []
+  },
+  {
+   "sha": "92e9dfb399",
+   "date": "2024-06-06",
+   "subject": "Update asgi.py docstring (#3210)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e186ecc9f8",
+   "date": "2024-06-03",
+   "subject": "Bump the python-packages group with 8 updates (#3213)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "37593c1952",
+   "date": "2024-05-17",
+   "subject": "Fast path returns for normalize_path cases (#3189)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "88a81c5d31",
+   "date": "2024-05-10",
+   "subject": "[fix] Use proxy ssl context consistently (#3175)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fa6dac8383",
+   "date": "2024-05-05",
+   "subject": "Removed leading $ from cli code blocks (#3174)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "a7092af2fd",
+   "date": "2024-05-03",
+   "subject": "Resolve queryparam quoting (#3187)",
+   "undone": 0,
+   "noted": 1,
+   "fixes": []
+  },
+  {
+   "sha": "be56b74735",
+   "date": "2024-05-02",
+   "subject": "Fix doc links for making requests directly to WSGI/ASGI apps (#3186)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "2f5ae50726",
+   "date": "2024-05-01",
+   "subject": "Bump the python-packages group with 6 updates (#3185)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4b85e6c389",
+   "date": "2024-04-12",
+   "subject": "Docs: fix small typos in Extensions doc (#3138)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7354ed70ce",
+   "date": "2024-04-09",
+   "subject": "Bump the python-packages group with 8 updates (#3156)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "5bb2ea0f4e",
+   "date": "2024-04-06",
+   "subject": "Update URL.__init__ signature (#3159)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "45bb65bba1",
+   "date": "2024-04-06",
+   "subject": "Document 'target' extension (#3160)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "392dbe45f0",
+   "date": "2024-03-21",
+   "subject": "Add support for zstd decoding (#3139)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7df47ce4d9",
+   "date": "2024-03-01",
+   "subject": "Bump the python-packages group with 8 updates (#3129)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "0006ed0547",
+   "date": "2024-03-01",
+   "subject": "format (#3131)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "f3eb3c90fd",
+   "date": "2024-02-29",
+   "subject": "Keep clients in sync (#3120)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "7e10342c2a",
+   "date": "2024-02-29",
+   "subject": "Delete `README_chinese.md` (#3122)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "4941b40cbb",
+   "date": "2024-02-29",
+   "subject": "Fix broken links in docs/contributing.md and CHANGELOG.md (#3124)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6045186f7d",
+   "date": "2024-02-28",
+   "subject": "Update /advanced/#<anchor> links -> /advanced/clients/#<anchor> (#3123)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "6d852d319a",
+   "date": "2024-02-26",
+   "subject": "Fix client.send() timeout new Request instance (#3116)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "df5345140e",
+   "date": "2024-02-23",
+   "subject": "fix docs basic authentication typo (#3112)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "fc84f7f6eb",
+   "date": "2024-02-23",
+   "subject": "test `same_origin` via public api (#3062)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  },
+  {
+   "sha": "e745060c75",
+   "date": "2024-02-23",
+   "subject": "test `is_https_redirect` via public api (#3064)",
+   "undone": 0,
+   "noted": 0,
+   "fixes": []
+  }
+ ]
+}

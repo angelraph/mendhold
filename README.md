@@ -75,11 +75,13 @@ It can also be wrong: if a "fix" commit included an unrelated edit, undoing that
 
 ## Tested on real history
 
-- **Wrong blocks:** the first time Mendhold met 16 projects it had never seen, it blocked 10 of 1,600 merged changes. We judge 5 of those to be wrong, or 0.3% of changes. We have fixed several of the causes since.
-- **Agent repair:** we removed one real fix from each of 8 projects and gave Claude Code only Mendhold's output. It restored all 8, without using an allow line.
+- **Wrong blocks:** the first time Mendhold met 16 projects it had never seen, it blocked 10 of 1,600 merged changes. We judge 5 of those to be wrong, or 0.3% of changes. Expect something close to that.
+- **After fixing what we learned:** it blocks 9 of 2,100 changes in 21 projects, 3 of them wrongly.
+- **Removed fixes:** we removed 418 real fixes one at a time. Mendhold blocked 385.
+- **Agent repair:** we removed one real fix from each of 20 projects and gave Claude Code only Mendhold's output. It restored 18, never using an allow line.
 - **Known incidents:** it blocks hono #5636 and phux #3338. It misses phux #3334, which undid a feature.
 
-The website's results page still shows an earlier run on five projects. To measure it yourself:
+[Every block, miss and repair](bench/RESULTS.md) is listed. To measure it yourself:
 
 ```bash
 python bench/replay.py /path/to/clone --last 100
