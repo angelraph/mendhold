@@ -100,6 +100,13 @@ class Undone(Case):
         with open(os.path.join(self.dir.name, "cart.py")) as f:
             self.assertEqual(f.read(), FIXED.replace("amount = 0\n", "amount = 0.0\n"))
 
+    def test_fix_in_two_neighbouring_parts(self):
+        fixed = SWAPPED.replace("    return amount\n", "    return max(amount, 0)\n").replace(
+            "    amount = 0\n", "    if cart is None:\n        return 0\n    amount = 0\n")
+        self.history(fixed=fixed)
+        self.commit("cleanup", cart__py=BUGGY)
+        self.assertEqual(self.verdicts(), ["fix-undone"] * 2)
+
     def test_file_renamed_since(self):
         self.history()
         self.base = self.commit("move", cart__py=None, basket__py=FIXED)
@@ -188,6 +195,13 @@ class Innocent(Case):
         self.commit("feat: guard again", cart__py=FIXED)
         self.assertEqual(self.verdicts(), [])
 
+    def test_import_list_entry(self):
+        old, new = "use {\n    bstr::{ByteSlice, ByteVec},\n};\n", "use {\n    bstr::ByteVec,\n};\n"
+        self.commit("start", lib__rs=old)
+        self.base = self.commit("fix: links crash", lib__rs=new)
+        self.commit("feat: more", lib__rs=old)
+        self.assertEqual(self.verdicts(), [])
+
     def test_dependency_dropped(self):
         self.commit("start", Gemfile="gem 'rack'\n")
         self.base = self.commit("fix: crash with new pool", Gemfile="gem 'rack'\ngem 'pool', '~> 0.16.0'\n")
@@ -195,7 +209,7 @@ class Innocent(Case):
         self.assertEqual(self.verdicts(), [])
 
     def test_commit_was_not_a_fix(self):
-        for message in ("feat: guard", "fix typo in cart", "style: fix lint", "docs: fix example"):
+        for message in ("feat: guard", "fix typo in cart", "style: fix lint", "docs: fix example", "fix tsconfig.build.json"):
             with self.subTest(message):
                 self.setUp()
                 self.history(message=message)
@@ -214,6 +228,17 @@ class Declared(Case):
         self.git("revert", "--no-edit", self.fix)
         self.assertEqual(self.verdicts(), [])
         self.assertEqual(self.excused[0][1], "declared revert")
+
+    def test_revert_that_quotes_the_title(self):
+        self.history(message="fix: empty cart crashes checkout (#12)")
+        self.commit('revert: "fix: empty cart crashes checkout" (#13)', cart__py=BUGGY)
+        self.assertEqual(self.verdicts(), [])
+        self.assertEqual(self.excused[0][1], "declared revert")
+
+    def test_revert_that_quotes_another_title(self):
+        self.history()
+        self.commit('revert: "feat: gift cards"', cart__py=BUGGY)
+        self.assertEqual(self.verdicts(), ["fix-undone"])
 
     def test_allow_line_needs_a_reason(self):
         self.history()
