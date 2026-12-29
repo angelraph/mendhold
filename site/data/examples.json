@@ -27,7 +27,7 @@
   "exit": 1,
   "log": [
    "Put this fix back in session.js (from d7b009bd3b, 2026-03-14).",
-   "Save the lines between the markers to a file and run: git apply <file>",
+   "Save the lines between the markers to a file and run: git apply --ignore-whitespace <file>",
    "----- patch -----",
    "--- a/session.js",
    "+++ b/session.js",

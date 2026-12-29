@@ -28,7 +28,7 @@ NOT_FIX = re.compile(
 SKIP_PATH = re.compile(
     r"(^|/)(node_modules|vendor|third_party|dist|build|generated|__snapshots__|"
     r"tests?|__tests__|spec|testdata|fixtures|docs?|\.github|\.chainguard)/|"
-    r"(^|/)(test_[^/]*|[^/]*[_.-](test|tests|spec)\.[^/]+|CHANGELOG[^/]*|conftest\.py)$|"
+    r"(^|/)(test_[^/]*|[^/]*[_.-](test|tests|spec)\.[^/]+|CHANGELOG[^/]*|LICEN[CS]E[^/]*|NOTICE|conftest\.py)$|"
     r"(^|/)\.[^/]+$|"
     r"\.(lock|lockb|sum|md|mdx|rst|txt|svg|snap|map|csv|po)$|"
     r"(-lock\.(json|yaml)|\.min\.[a-z]+|\.pb\.go|_pb2\.py|\.g\.dart)$", re.I)
@@ -36,6 +36,7 @@ COMMENT = re.compile(r"^(//|/\*|\*|--\s|<!--|#(?!\s*(include|if|define|endif)|\[
 IMPORT = re.compile(r"^(import|from|use|using|package|require|#\s*include|export \* from)\b")
 # One entry of an import list that spans several lines, such as "bstr::{ByteSlice, ByteVec},".
 ENTRY = re.compile(r"^[\w*]+(::[\w*]+)*(::\{[\w:*, ]+\}|\s+as\s+\w+)?,$")
+DECLARED = re.compile(r"^(let|var)( mut)? \w+;$")  # A name with no value yet.
 STRING = re.compile(r"""^(\w+ )?(["'])[^"']*\2,?$""")  # Go imports and plain list entries.
 MANIFEST = re.compile(r"(^|/)(Gemfile|package\.json|go\.mod|Cargo\.toml|pyproject\.toml|composer\.json|[^/]*\.gemspec)$")
 NEARBY = 5             # Lines around a fix where new code can be its replacement.
@@ -67,7 +68,7 @@ def squash(lines):
 @functools.lru_cache(maxsize=200_000)
 def significant(line):
     text = norm(line)
-    if COMMENT.match(text) or IMPORT.match(text) or STRING.match(text) or ENTRY.match(text):
+    if COMMENT.match(text) or IMPORT.match(text) or STRING.match(text) or ENTRY.match(text) or DECLARED.match(text):
         return False
     words = re.findall(r"\w+", re.sub(r"\s(#|//)\s?.*", "", text))
     return sum(map(len, words)) >= 4 and not all(w in TRIVIAL for w in words)
@@ -146,7 +147,7 @@ class Repo:
         """{new path: (old path, [Hunk])} for changed and renamed files."""
         if (old, new) not in self._diffs:
             self._diffs[old, new] = parse_diff(self.git(
-                "diff", "--no-ext-diff", "--no-textconv", "--no-color", "-U0", "-M",
+                "diff", "--no-ext-diff", "--no-textconv", "--no-color", "-U0", "-M", "--ignore-cr-at-eol",
                 "--src-prefix=a/", "--dst-prefix=b/", old, new))
         return self._diffs[old, new]
 
@@ -156,7 +157,7 @@ class Repo:
         if not shas:
             return
         out = self.git("log", "--no-walk", "--stdin", "-p", "-m", "--first-parent", "--format=%x1e%H %P",
-                       "--no-ext-diff", "--no-textconv", "--no-color", "-U0", "-M",
+                       "--no-ext-diff", "--no-textconv", "--no-color", "-U0", "-M", "--ignore-cr-at-eol",
                        "--src-prefix=a/", "--dst-prefix=b/", stdin="\n".join(shas))
         for entry in re.split(r"(?m)^\x1e", out)[1:]:
             head, _, body = entry.partition("\n")
@@ -253,8 +254,9 @@ def judge(fix, pr, base, base_text, head_text, added):
     dropped = [x for x in gained if x in pr_old and x not in pr_new]
     if not dropped:
         return None
-    # Still there, but moved or laid out differently.
-    if squash(dropped) in squash(pr.new) or squash(dropped) in head_text:
+    # Still there, but moved or laid out differently. An identical line elsewhere doesn't count.
+    text = squash(dropped)
+    if text in squash(pr.new) or (text in head_text and head_text.count(text) >= base_text.count(text)):
         return None
     if sum(1 for x in dropped if x in added) * 2 >= len(dropped):
         return None
@@ -410,7 +412,7 @@ def report(kept, excused, shallow=False):
     touched = [f for f in kept if f.rule != "fix-undone"]
     for f in undone:
         print(f"\nPut this fix back in {quote(f.path, 200)} (from {f.commit.sha[:10]}, {f.commit.date}).")
-        print("Save the lines between the markers to a file and run: git apply <file>")
+        print("Save the lines between the markers to a file and run: git apply --ignore-whitespace <file>")
         print("----- patch -----")
         # A leading space would break the patch, so only defuse lines that start a command.
         print("\n".join(x if not x.startswith("::") else " " + x for x in f.patch.split("\n")), end="")

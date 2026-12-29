@@ -33,7 +33,7 @@ cp .chainguard/ci/mendhold.yaml /path/to/your/repo/.chainguard/mendhold.yaml
 
 - The file and line where the fix used to be.
 - The original commit, its date and its description.
-- A patch in the log that puts the fix back. Save it to a file and run `git apply <file>`.
+- A patch in the log that puts the fix back. Save it to a file and run `git apply --ignore-whitespace <file>`.
 
 That is enough for a coding agent to repair its own change.
 

@@ -107,6 +107,21 @@ class Undone(Case):
         self.commit("cleanup", cart__py=BUGGY)
         self.assertEqual(self.verdicts(), ["fix-undone"] * 2)
 
+    def test_same_line_exists_elsewhere(self):
+        guard = "    if cart is None:\n        return 0\n"
+        other = "\n\ndef count(cart):\n" + guard + "    return len(cart.items)\n"
+        self.history(start=BUGGY + other, fixed=FIXED + other)
+        self.commit("cleanup", cart__py=BUGGY + other)
+        self.assertEqual(self.verdicts(), ["fix-undone"])
+
+    def test_line_endings_changed_too(self):
+        self.history()
+        self.commit("cleanup", cart__py=BUGGY.replace("\n", "\r\n"))
+        self.assertEqual(self.verdicts(), ["fix-undone"])
+        self.git("apply", "--ignore-whitespace", "-", stdin=self.kept[0].patch)
+        self.git("commit", "-qam", "restore")
+        self.assertEqual(self.verdicts(), [])
+
     def test_file_renamed_since(self):
         self.history()
         self.base = self.commit("move", cart__py=None, basket__py=FIXED)
@@ -188,6 +203,14 @@ class Innocent(Case):
         self.commit("style", cart__py=BUGGY)
         self.assertEqual(self.verdicts(), [])
 
+    def test_two_copies_become_one_helper(self):
+        guard = "    if cart is None:\n        return 0\n"
+        other = "\n\ndef count(cart):\n" + guard + "    return len(cart.items)\n"
+        self.history(start=BUGGY + other, fixed=FIXED + other)
+        self.commit("refactor: one guard", cart__py=(BUGGY + other).replace(guard, "    cart = safe(cart)\n")
+                    + "\n\ndef safe(cart):\n" + guard)
+        self.assertNotIn("fix-undone", self.verdicts())
+
     def test_reverted_work_lands_again(self):
         self.check()
         self.git("revert", "--no-edit", self.fix)
@@ -200,6 +223,18 @@ class Innocent(Case):
         self.commit("start", lib__rs=old)
         self.base = self.commit("fix: links crash", lib__rs=new)
         self.commit("feat: more", lib__rs=old)
+        self.assertEqual(self.verdicts(), [])
+
+    def test_licence_text(self):
+        self.commit("start", LICENSE="Copyright one two three\n")
+        self.base = self.commit("Fixes #12", LICENSE="Copyright one two three four\n")
+        self.commit("again", LICENSE="Copyright one two three\n")
+        self.assertEqual(self.verdicts(), [])
+
+    def test_bare_declaration(self):
+        self.commit("start", a__js="run(1);\nrun(2);\n")
+        self.base = self.commit("fix: crash", a__js="run(1);\nlet parsed;\nrun(2);\n")
+        self.commit("tidy", a__js="run(1);\nrun(2);\n")
         self.assertEqual(self.verdicts(), [])
 
     def test_dependency_dropped(self):
