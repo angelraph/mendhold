@@ -32,13 +32,52 @@ if (!navigator.connection?.saveData && !document.prerendering) {
 }
 
 /* copy buttons */
-for (const b of $$("[data-copy]")) {
+const copier = (b, text) => {
   const label = b.textContent;
+  let timer;
   b.onclick = async () => {
-    try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = "Copied"; }
-    catch { b.textContent = "Couldn't copy"; }
-    setTimeout(() => { b.textContent = label; }, 1800);
+    let ok = true;
+    try { await navigator.clipboard.writeText(text()); } catch { ok = false; }
+    b.textContent = ok ? "Copied" : "Couldn't copy";
+    b.classList.toggle("done", ok);
+    clearTimeout(timer);
+    timer = setTimeout(() => { b.textContent = label; b.classList.remove("done"); }, 1800);
   };
+};
+for (const b of $$("[data-copy]")) copier(b, () => b.dataset.copy);
+
+/* a docs page as Markdown, for pasting into an agent */
+const markdown = (n) => {
+  if (n.nodeType === 3) return n.textContent.replace(/\s+/g, " ");
+  if (n.nodeType !== 1 || /^(BUTTON|svg)$/.test(n.tagName)) return "";
+  const kids = () => [...n.childNodes].map(markdown).join("");
+  switch (n.tagName) {
+    case "H2": return `\n\n## ${kids().trim()}\n\n`;
+    case "P": return `\n\n${kids().trim()}\n\n`;
+    case "PRE": return `\n\n\`\`\`\n${n.textContent.trim()}\n\`\`\`\n\n`;
+    case "CODE": return `\`${n.textContent}\``;
+    case "A": if (n.className === "runs") return `\n\n${[...n.children].map((x) => x.textContent.replace("ed", "ed: ")).join("\n\n")}\n\n`; return `[${kids().trim()}](${n.href})`;
+    case "LI": if ($("h2", n)) return `\n\n${kids().trim()}\n\n`; return `\n- ${kids().trim().replace(/\n\n+/g, " ")}`;
+    case "TR": return `\n- ${[...n.cells].map((c) => markdown(c).trim()).join(": ")}`;
+    default: return kids() + (n.tagName === "TIME" || n.className === "when" ? "\n" : "");
+  }
+};
+for (const b of $$("[data-page]")) copier(b, () =>
+  `# ${$("h1").textContent}\n\n${$(".page .lead").textContent}\n${markdown($(".text"))}\n\nSource: ${location.origin}${location.pathname}\n`.replace(/[ \t]+\n/g, "\n").replace(/\n[ \t]+(?=\n)/g, "\n").replace(/\n{3,}/g, "\n\n"));
+
+/* "On this page" follows the reader */
+const toc = $$(".toc nav a");
+if (toc.length) {
+  const heads = toc.map((a) => document.getElementById(a.hash.slice(1)));
+  let queued = false;
+  const mark = () => {
+    queued = false;
+    const end = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
+    const at = end ? heads.length - 1 : heads.findLastIndex((h) => h.getBoundingClientRect().top < 140);
+    toc.forEach((a, i) => a.classList.toggle("here", i === Math.max(0, at)));
+  };
+  addEventListener("scroll", () => { if (!queued) { queued = true; requestAnimationFrame(mark); } }, { passive: true });
+  mark();
 }
 
 /* tabs */

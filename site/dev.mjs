@@ -8,7 +8,7 @@ import { readFeeds } from "./api/_feed.js";
 const root = path.resolve(import.meta.dirname, "public");
 const conf = JSON.parse(await readFile(path.join(import.meta.dirname, "vercel.json"), "utf8"));
 const types = { ".html": "text/html; charset=utf-8", ".css": "text/css", ".js": "text/javascript", ".json": "application/json",
-  ".svg": "image/svg+xml", ".woff2": "font/woff2", ".png": "image/png", ".xml": "application/xml", ".txt": "text/plain" };
+  ".svg": "image/svg+xml", ".woff2": "font/woff2", ".png": "image/png", ".webp": "image/webp", ".xml": "application/xml", ".txt": "text/plain" };
 const port = Number(process.argv[2]) || 4173;
 http.createServer(async (req, res) => {
   const url = new URL(req.url, "http://localhost").pathname;
