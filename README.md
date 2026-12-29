@@ -1,6 +1,8 @@
+![Mendhold: keep old bug fixes fixed](site/src/logo/banner.png)
+
 # Mendhold
 
-**Keeps old bug fixes fixed.** If an old fix can be applied to your code again, your pull request just removed it.
+**Keep old bug fixes fixed.** If an old fix can be applied to your code again, your pull request just removed it.
 
 Code often holds odd-looking lines that are there because something once broke. A coding agent, a refactor or a stale branch removes them, the tests stay green, and the old bug comes back. Mendhold is a [Chainguard Check](https://www.chainguard.dev/docs/chainguard/checks) that reads your repository's own git history and fails the pull request when that happens. It shows up as `presubmit / mendhold / fixes`.
 

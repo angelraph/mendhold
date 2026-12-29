@@ -118,7 +118,7 @@ function cloth(canvas, tag, fixes) {
         if (p < 1) busy = true;
       }
       const hot = pulled?.thread === t, on = hover === t;
-      ctx.strokeStyle = hot ? "#ff6a55" : on ? "#ffffff" : t.down ? "#dfe5ff" : "#aebbf0";
+      ctx.strokeStyle = hot ? (pulled.back ? "#46ea74" : "#ff6a55") : on ? "#ffffff" : t.down ? "#dfe5ff" : "#aebbf0";
       ctx.lineWidth = hot || on ? 5 : 3;
       ctx.beginPath();
       for (let k = t.shift; k < n; k += 2) {
@@ -135,7 +135,8 @@ function cloth(canvas, tag, fixes) {
   }
   const ask = () => { if (!frame && visible) frame = requestAnimationFrame(draw); };
   const say = (t, title, bad) => {
-    tag.classList.toggle("bad", !!bad);
+    tag.classList.toggle("bad", bad === true);
+    tag.classList.toggle("good", bad === false);
     tag.replaceChildren(make("b", { textContent: title }), t.fix.subject);
   };
   function cycle() {
@@ -150,7 +151,7 @@ function cloth(canvas, tag, fixes) {
         timer = setTimeout(cycle, 2600);
       } else {
         pulled = { ...pulled, at: performance.now(), back: true };
-        say(pulled.thread, "Mendhold gets it put back");
+        say(pulled.thread, "Mendhold gets it put back", false);
         timer = setTimeout(() => { pulled = null; ask(); timer = setTimeout(cycle, 1600); }, 2200);
       }
       ask();

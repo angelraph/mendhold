@@ -68,8 +68,8 @@ const FAQ = [
 ];
 
 export const pages = [
-{ slug: "index", title: "Mendhold: keeps old bug fixes fixed", desc: "A Chainguard Check that fails a pull request when it removes an old bug fix. One file, no settings, no network access.", live: true, body: `
-<section class="hero dark wrap"><div class="say"><h1>Keeps old bug fixes fixed</h1>
+{ slug: "index", title: "Mendhold: keep old bug fixes fixed", desc: "A Chainguard Check that fails a pull request when it removes an old bug fix. One file, no settings, no network access.", live: true, body: `
+<section class="hero dark wrap"><div class="say"><h1>Keep old bug fixes fixed</h1>
 <p class="lead">If an old fix can be applied to your code again, your pull request just removed it. Mendhold catches that before you merge.</p>
 <div class="row"><a class="btn main" href="/install">Add it to a repository</a><button class="btn ghost" type="button" data-copy="${esc(PROMPT)}">Copy prompt for your agent</button></div>
 <p class="now" data-now>Every thread is a real bug fix from open source</p></div>
@@ -147,7 +147,7 @@ export const pages = [
 
 { slug: "about", title: "About Mendhold", desc: "Why Mendhold exists, who it credits, and what the stitches mean.", body: page("Mending that holds", "Every codebase is full of small repairs. Most of them are never written down anywhere except in git.") + `
 <section class="band wrap"><div class="two"><h2>Why it exists</h2><div class="prose"><p>A line that looks odd is often there because something once broke. Someone tidies it away, the tests stay green, and the old bug comes back.</p><p>Coding agents make this more common. They change many files at once, and they don't remember why a line was added. The history does, so Mendhold makes it speak up at the moment it matters.</p></div></div></section>
-<section class="band tint wrap"><div class="two"><h2>The stitches</h2><div class="prose"><p>The pattern on the front page follows hitomezashi, a Japanese running stitch once used to strengthen worn cloth. Each thread is a simple on and off line, and the pattern appears where they cross.</p><p>Ours is drawn from data. Every thread is a real bug fix from an open source project, and its commit ID decides where the stitches fall. New fixes change the cloth.</p></div></div></section>
+<section class="band tint wrap"><div class="two"><h2>The stitches</h2><div class="prose"><p>The pattern on the front page follows hitomezashi, a Japanese running stitch once used to strengthen worn cloth. Each thread is a simple on and off line, and the pattern appears where they cross.</p><p>Ours is drawn from data. Every thread is a real bug fix from an open source project, and its commit ID decides where the stitches fall. New fixes change the cloth. Red is a fix being removed, and green is one being put back.</p></div></div></section>
 <section class="band wrap"><div class="two"><h2>Credits</h2><div class="prose"><p>Mendhold is being built for <a href="https://www.wemakedevs.org/hackathons/checkmate">Checkmate</a>, a hackathon by WeMakeDevs and Chainguard. It is not a Chainguard product.</p><p>The check follows patterns from <a href="https://github.com/erikaheidi/checks-examples">checks-examples</a> by Erika Heidi. The idea owes a debt to the teams at phux, ifc-lite and agent-bridge, who wrote about losing work this way.</p><p>Type is Hanken Grotesk and Commit Mono, both under the Open Font License.</p></div></div></section>` },
 
 { slug: "404", title: "Page not found", desc: "This page doesn't exist.", body: `<section class="hero dark wrap" style="min-height:calc(100svh - 68px)"><div class="say"><h1>A stitch is missing here</h1><p class="lead">This page doesn't exist, or it has moved.</p><div class="row"><a class="btn main" href="/">Go to the front page</a><a class="btn ghost" href="/install">Read the docs</a></div></div></section>` },

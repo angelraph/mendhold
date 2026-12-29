@@ -1,5 +1,5 @@
 // Turns pages.mjs into plain HTML files in public/. No framework, nothing to load at run time.
-import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync, existsSync } from "node:fs";
+import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import path from "node:path";
 import { pages, liveData, esc, REPO } from "./pages.mjs";
@@ -24,9 +24,9 @@ const css = put("style.css", min(String(read("src/style.css"))).replace("/assets
 const fix = put("fix.js", read("src/fix.js"));
 const js = put("app.js", String(read("src/app.js")).replace("./fix.js", fix));
 
-const mark = (a, b) => `<path d="M4 7h7M15 7h7M4 13h3M11 13h4M19 13h3M4 19h7M15 19h7" stroke="${a}" stroke-width="2.6" stroke-linecap="round"/><path d="M9 3v0M13 10v6" stroke="${b}" stroke-width="2.6" stroke-linecap="round"/>`;
-writeFileSync(path.join(out, "icon.svg"), `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 26 26"><rect width="26" height="26" rx="6" fill="#1d2c66"/>${mark("#fff", "#ff6a55")}</svg>`);
-if (existsSync(path.join(here, "src/og.png"))) cpSync(path.join(here, "src/og.png"), path.join(out, "og.png"));
+for (const [from, to] of [["og.png", "og.png"], ["logo/icon.png", "icon.png"], ["logo/touch.png", "apple-touch-icon.png"]]) cpSync(path.join(here, "src", from), path.join(out, to));
+const emblem = put("emblem.webp", read("src/logo/emblem.webp")), word = put("word.webp", read("src/logo/word.webp"));
+const logo = `<img src="${emblem}" alt="" width="42" height="38"><img src="${word}" alt="Mendhold" width="136" height="20">`;
 
 const nav = pages.filter((p) => p.nav);
 // Pages are fetched as soon as a pointer rests on a link, so a click shows them at once.
@@ -39,14 +39,14 @@ for (const p of pages) {
 <title>${esc(p.title)}</title><meta name="description" content="${esc(p.desc)}"><meta name="theme-color" content="#1d2c66">
 ${p.slug === "404" ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${url}">`}
 <meta property="og:title" content="${esc(p.title)}"><meta property="og:description" content="${esc(p.desc)}"><meta property="og:type" content="website"><meta property="og:url" content="${url}"><meta property="og:image" content="${SITE}/og.png"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/icon.svg" type="image/svg+xml"><link rel="preload" href="${hanken}" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="${css}"><link rel="modulepreload" href="${fix}"><script type="module" src="${js}"></script><script type="speculationrules">${rules}</script></head>
+<link rel="icon" href="/icon.png" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="preload" href="${hanken}" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="${css}"><link rel="modulepreload" href="${fix}"><script type="module" src="${js}"></script><script type="speculationrules">${rules}</script></head>
 <body><a class="skip" href="#main">Skip to content</a>
-<header class="top"><div class="wrap"><a class="logo" href="/"><svg viewBox="0 0 26 26" fill="none" aria-hidden="true">${mark("#fff", "#ff6a55")}</svg>Mendhold</a>
+<header class="top"><div class="wrap"><a class="logo" href="/">${logo}</a>
 <nav id="nav" aria-label="Main">${nav.map((n) => `<a href="/${n.slug}"${here(n)}>${n.nav}</a>`).join("")}<a href="${REPO}">GitHub</a></nav>
 <a class="btn main" href="/install">Add it to a repo</a>
 <button class="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button></div></header>
 <main id="main">${p.body}</main>
-<footer class="end wrap"><div class="cols"><div><b>Mendhold</b><p style="max-width:34ch">Keeps old bug fixes fixed. Free and open source.</p></div>
+<footer class="end wrap"><div class="cols"><div><a class="logo" href="/">${logo}</a><p style="max-width:34ch;margin-top:10px">Keep old bug fixes fixed. Free and open source.</p></div>
 <div><b>Product</b><a href="/how-it-works">How it works</a><a href="/try">Try it</a><a href="/live">Live</a><a href="/results">Results</a></div>
 <div><b>Docs</b><a href="/install">Install</a><a href="/failures">When it fails</a><a href="/security">Security</a><a href="/faq">FAQ</a></div>
 <div><b>Project</b><a href="/about">About</a><a href="/compare">Compare</a><a href="/changelog">Changelog</a><a href="${REPO}">GitHub</a></div></div>
