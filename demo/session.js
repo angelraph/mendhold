@@ -4,6 +4,7 @@ export function readSession(req) {
   const token = req.cookies.session;
   const session = store.get(token);
   if (!session) return null;
+  if (session.expiresAt < Date.now()) return null;
   return session.user;
 }
 
