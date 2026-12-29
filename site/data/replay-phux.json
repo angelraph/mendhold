@@ -728,11 +728,9 @@
    "sha": "b8dc4d7dc9",
    "date": "2026-12-23",
    "subject": "fix(crash): restore the terminal from a signal that comes too early (#3915)",
-   "undone": 1,
-   "noted": 1,
-   "fixes": [
-    "f9bfe2b844 fix(crash): restore the terminal when stderr is a file"
-   ]
+   "undone": 0,
+   "noted": 2,
+   "fixes": []
   },
   {
    "sha": "b4c6fe67be",

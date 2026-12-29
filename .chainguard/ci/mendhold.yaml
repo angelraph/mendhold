@@ -38,9 +38,9 @@ checks:
       FIX_BODY = re.compile(r"\b(fix(es|ed)?|close[sd]?|resolve[sd]?)\s+#\d+|\bCVE-\d{4}-\d+|\bGHSA-\w", re.I)
       # Commits that say "fix" but don't repair behaviour.
       NOT_FIX = re.compile(
-          r"^(docs?|tests?|style|chore|build|ci|refactor|feat|perf|release|bump)\b(\([^)]*\))?!?:|"
+          r"^fix (package\.json|tsconfig)|^(docs?|tests?|style|chore|build|ci|refactor|feat|perf|release|bump)\b(\([^)]*\))?!?:|"
           r"\b(typos?|lint(er|ing)?|format(ting)?|spelling|grammar|whitespace|clippy|eslint|codespell|mypy|pyright|"
-          r"prettier|readme|package\.json|tsconfig[\w.]*|changelog|docs?|docstrings?|comments?|flaky|flakes?|tests?|ci)\b", re.I)
+          r"prettier|readme|changelog|docs?|docstrings?|comments?|flaky|flakes?|tests?|ci)\b", re.I)
       SKIP_PATH = re.compile(
           r"(^|/)(node_modules|vendor|third_party|dist|build|generated|__snapshots__|"
           r"tests?|__tests__|spec|testdata|fixtures|docs?|\.github|\.chainguard)/|"
