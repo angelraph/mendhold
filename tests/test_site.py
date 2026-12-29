@@ -56,7 +56,11 @@ class Site(unittest.TestCase):
     def test_links_and_escaping(self):
         pages = json.loads(node('import {pages} from "./pages.mjs"; console.log(JSON.stringify(pages))'))
         slugs = {"/" + p["slug"] for p in pages} | {"/"}
+        ids = {"/" + p["slug"]: re.findall(r'id="([^"]+)"', p["body"]) for p in pages}
         for p in pages:
+            self.assertEqual(len(ids["/" + p["slug"]]), len(set(ids["/" + p["slug"]])), p["slug"])
+            for path, part in re.findall(r'href="(/[a-z0-9-]+)?#([^"]+)"', p["body"]):
+                self.assertIn(part, ids[path or "/" + p["slug"]], p["slug"])
             for href in re.findall(r'href="(/[^"#]*)', p["body"]):
                 self.assertIn(href, slugs, p["slug"])
             self.assertEqual(p["body"].count("<h1"), 1, p["slug"])

@@ -6,7 +6,7 @@
 
 Code often holds odd-looking lines that are there because something once broke. A coding agent, a refactor or a stale branch removes them, the tests stay green, and the old bug comes back. Mendhold is a [Chainguard Check](https://www.chainguard.dev/docs/chainguard/checks) that reads your repository's own git history and fails the pull request when that happens. It shows up as `presubmit / mendhold / fixes`.
 
-> Status: prototype for the [Checkmate hackathon](https://www.wemakedevs.org/hackathons/checkmate), Track 02. It has been tested locally, but not yet on Chainguard Checks.
+> Status: prototype for the [Checkmate hackathon](https://www.wemakedevs.org/hackathons/checkmate), Track 02. It runs on Chainguard Checks: [see it block a planted change, then pass once the fix is back](https://github.com/angelraph/mendhold/pull/2).
 
 ## Add it to your repository
 
