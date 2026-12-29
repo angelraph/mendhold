@@ -91,6 +91,15 @@ class Undone(Case):
         self.commit("cleanup", cart__py=grown.replace("    if cart is None:\n        return 0\n", ""))
         self.assertEqual(self.verdicts(), ["fix-undone"])
 
+    def test_unrelated_edit_beside_the_fix(self):
+        self.history()
+        self.commit("refactor: decimals", cart__py=BUGGY.replace("amount = 0\n", "amount = 0.0\n"))
+        self.assertEqual(self.verdicts(), ["fix-undone"])
+        self.git("apply", "-", stdin=self.kept[0].patch)
+        self.assertEqual(self.git("diff", self.base, "--", "cart.py").count("\n-    "), 1)
+        with open(os.path.join(self.dir.name, "cart.py")) as f:
+            self.assertEqual(f.read(), FIXED.replace("amount = 0\n", "amount = 0.0\n"))
+
     def test_file_renamed_since(self):
         self.history()
         self.base = self.commit("move", cart__py=None, basket__py=FIXED)
@@ -150,6 +159,40 @@ class Innocent(Case):
     def test_rewritten_is_a_notice(self):
         self.check("fix-touched", cart__py=FIXED.replace(
             "    if cart is None:\n        return 0\n", "    if not cart:\n        return EMPTY\n"))
+
+    def test_guard_moved_to_a_new_helper_and_edited(self):
+        self.check("fix-touched", cart__py=BUGGY.replace("    amount = 0\n", "    cart = safe(cart)\n    amount = 0\n"))
+
+    def test_replaced_line_put_back_with_new_code(self):
+        self.history(fixed=SWAPPED)
+        self.commit("fix: cents", cart__py=BUGGY.replace(
+            "item.count\n", "item.count\n        amount = to_cents(amount, item.price)\n"))
+        self.assertEqual(self.verdicts(), ["fix-touched"])
+
+    def test_call_swapped_for_another(self):
+        called = BUGGY.replace("    amount = 0\n", "    refresh()\n    amount = 0\n")
+        self.history(fixed=called)
+        self.commit("perf: refresh less", cart__py=called.replace("refresh()", "retire()"))
+        self.assertEqual(self.verdicts(), ["fix-touched"])
+
+    def test_only_a_trailing_comment_removed(self):
+        ended = BUGGY.replace("    return amount\n", "    return amount\n    pass  # total\n")
+        self.history(fixed=ended)
+        self.commit("style", cart__py=BUGGY)
+        self.assertEqual(self.verdicts(), [])
+
+    def test_reverted_work_lands_again(self):
+        self.check()
+        self.git("revert", "--no-edit", self.fix)
+        self.base = self.git("rev-parse", "HEAD")
+        self.commit("feat: guard again", cart__py=FIXED)
+        self.assertEqual(self.verdicts(), [])
+
+    def test_dependency_dropped(self):
+        self.commit("start", Gemfile="gem 'rack'\n")
+        self.base = self.commit("fix: crash with new pool", Gemfile="gem 'rack'\ngem 'pool', '~> 0.16.0'\n")
+        self.commit("feat: no pool", Gemfile="gem 'rack'\n")
+        self.assertEqual(self.verdicts(), [])
 
     def test_commit_was_not_a_fix(self):
         for message in ("feat: guard", "fix typo in cart", "style: fix lint", "docs: fix example"):

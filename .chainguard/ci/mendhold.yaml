@@ -51,6 +51,11 @@ checks:
       COMMENT = re.compile(r"^(//|/\*|\*|--\s|<!--|#(?!\s*(include|if|define|endif)|\[))")
       IMPORT = re.compile(r"^(import|from|use|using|package|require|#\s*include|export \* from)\b")
       STRING = re.compile(r"""^(\w+ )?(["'])[^"']*\2,?$""")  # Go imports and plain list entries.
+      MANIFEST = re.compile(r"(^|/)(Gemfile|package\.json|go\.mod|Cargo\.toml|pyproject\.toml|composer\.json|[^/]*\.gemspec)$")
+      NEARBY = 5             # Lines around a fix where new code can be its replacement.
+      KEYWORDS = {"if", "else", "elif", "for", "while", "in", "is", "not", "and", "or", "return", "let", "const", "var",
+                  "def", "fn", "func", "function", "end", "none", "nil", "null", "true", "false", "self", "this", "new",
+                  "await", "async", "try", "catch", "throw", "raise", "mut", "pub", "static", "std", "err", "ok"}
       TRIVIAL = {"else", "return", "break", "continue", "end", "begin", "try", "finally",
                  "pass", "do", "then", "fi", "done", "default"}
 
@@ -78,7 +83,7 @@ checks:
           text = norm(line)
           if COMMENT.match(text) or IMPORT.match(text) or STRING.match(text):
               return False
-          words = re.findall(r"\w+", text)
+          words = re.findall(r"\w+", re.sub(r"\s(#|//)\s?.*", "", text))
           return sum(map(len, words)) >= 4 and not all(w in TRIVIAL for w in words)
 
 
@@ -223,7 +228,8 @@ checks:
 
 
       def is_fix(commit):
-          if NOT_FIX.search(commit.subject):
+          # Landing reverted work again is normal, and the quoted title isn't the revert's own.
+          if NOT_FIX.search(commit.subject) or commit.subject.startswith('Revert "'):
               return False
           return bool(FIX.search(commit.subject) or FIX_BODY.search(commit.body))
 
@@ -274,11 +280,33 @@ checks:
               return "undone" if all(x in pr_new for x in lost) else "touched"
           # The fix only added code, and nothing took its place.
           rest = Counter(pr_new) - Counter(pr_old)
-          if rest:
-              return "touched"
-          # Removing a whole block of other code around the fix is a deletion, not an undo.
           others = Counter(pr_old) - Counter(after) - Counter(pr_new)
-          return None if sum(others.values()) > 0 else "undone"
+          if rest:
+              # Fine if each new line stands for an old one beside the fix, not for the fix itself.
+              beside = after in (pr_old[:len(after)], pr_old[-len(after):])
+              return "undone" if beside and sum(others.values()) == sum(rest.values()) else "touched"
+          # Removing a whole block of other code around the fix is a deletion, not an undo.
+          return None if others else "undone"
+
+
+      def names(lines):
+          return {w for x in lines for w in re.findall(r"[A-Za-z_]\w+", x) if w.lower() not in KEYWORDS}
+
+
+      def replaced(fix, pr, hunks):
+          """True when the pull request writes new code around the fix that uses the same names.
+
+          That is a rewrite for a person to read, not a return to the old code.
+          """
+          known = Counter(sig(fix.old)) + Counter(sig(fix.new))
+          if not Counter(sig(fix.new)) - Counter(sig(fix.old)):
+              return False
+          lo, hi = pr.old_start - NEARBY, pr.old_start + len(pr.old) + NEARBY
+          near = [h for h in hunks if h.old_start <= hi and h.old_start + len(h.old) >= lo]
+          gone = {squash([x]) for h in near for x in sig(h.old)} | {squash([x]) for x in known}
+          fresh = [x for h in near for x in sig(h.new) if squash([x]) not in gone]
+          changed = Counter(sig(fix.new)) - Counter(sig(fix.old))
+          return bool(names(changed) & names(fresh))
 
 
       def restore_patch(path, fix, pr, head):
@@ -287,6 +315,10 @@ checks:
           if sig(fix.old):
               at = find_block(head, fix.old, start, start + len(pr.new) + 1)
               at, old = (start, pr.new) if at is None else (at, head[at:at + len(fix.old)])
+          elif sig(pr.new):
+              # The lines beside the fix were edited: keep them, and add the fix on its own side.
+              first = sig(pr.old)[:len(sig(fix.new))] == sig(fix.new)
+              at, old = start if first else start + len(pr.new), []
           else:
               at, old = start, pr.new
           pre, post = head[max(0, at - 3):at], head[at + len(old):at + len(old) + 3]
@@ -346,12 +378,21 @@ checks:
                   for fix in repo.fix_diff(sha).get(then, (None, None))[1] or []:
                       for pr in hunks:
                           verdict = judge(fix, pr, before, before_text, after_text, added)
+                          if verdict == "undone" and MANIFEST.search(path) and not sig(fix.old):
+                              continue  # The dependency is gone, so its version no longer matters.
+                          if verdict == "undone" and replaced(fix, pr, hunks):
+                              verdict = "touched"
                           key = (sha, path, fix.new_start)
                           if verdict and key not in seen:
                               seen.add(key)
                               findings.append(Finding(
                                   "fix-" + verdict, path, max(1, pr.new_start + (1 if pr.new else 0)),
                                   repo.commit(sha), sig(fix.new), sig(fix.old), restore_patch(path, fix, pr, after)))
+          # A piece right beside a rewritten piece of the same fix belongs to the same rewrite.
+          rewritten = [f for f in findings if f.rule == "fix-touched"]
+          findings = [f._replace(rule="fix-touched") if any(
+              f.commit.sha == r.commit.sha and f.path == r.path and abs(f.line - r.line) <= NEARBY
+              for r in rewritten) else f for f in findings]
           allowed, kept, excused = allowances(repo, base, head), [], []
           for f in findings:
               why = next((why for sha, why in allowed if f.commit.sha.startswith(sha)), None)
