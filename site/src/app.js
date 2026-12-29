@@ -22,6 +22,15 @@ addEventListener("keydown", (e) => {
   if (e.key === "Escape" && top.classList.contains("open")) { menu.click(); menu.focus(); }
 });
 
+/* keep the other pages at hand: they are small, and a click then needs no network */
+if (!navigator.connection?.saveData && !document.prerendering) {
+  const idle = window.requestIdleCallback ?? ((f) => setTimeout(f, 300));
+  addEventListener("load", () => idle(() => {
+    const paths = new Set($$("a[href^='/']").map((a) => a.pathname).filter((x) => x !== location.pathname));
+    for (const path of paths) fetch(path, { priority: "low" }).catch(() => {});
+  }));
+}
+
 /* copy buttons */
 for (const b of $$("[data-copy]")) {
   const label = b.textContent;
